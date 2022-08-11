@@ -280,9 +280,9 @@ print("Next year you will be", age + 1)
 
 ### Function with error checking
 
-Suppose you have a function that should do a task provided there are no errors, like adding a value to a collection if it's valid.  
+Suppose you have a function that should do a task only there are no errors, like adding a value to a collection if it's valid.  
 In this case, you can check for errors first, then do the task if there are no errors... instead of checking it's valid and doing the task if it's valid.   
-The difference is in the nesting level. You want your main task to be at the highest level, not inside an if/else.  
+The difference is in the nesting level. You want your main task to be at the highest (outermost) level, not inside an if/else.  
 Example structure:  
 
     function do_task(input)
@@ -293,6 +293,19 @@ Example structure:
             display error message 2
             return
         do task (knowing we don't have any of the above errors)
+
+### Boolean-returning error-checking function
+
+Similar to the above pattern, but when you want to check if an input is valid using a function.  
+This pattern uses a kind of "innocent until proven guilty" approach. The last line returns True (input is valid), but only if the code reaches there. If any problem is found (you can have as many tests as you need), the function returns False.  
+Note that you do not need else/elif after a return.  
+
+    function is_valid(input)
+        if input has error 1
+            return False
+        if input has error 2
+            return False
+        return True
 
 ### Finding
 
