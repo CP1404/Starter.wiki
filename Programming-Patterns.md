@@ -318,6 +318,27 @@ Note that Python (and many languages) have neat shortcuts for filtering, e.g., u
 
     filtered_items = [item for item in items if item matches what we want]
 
+### Accumulation
+
+The accumulation pattern varies depending on how you need to loop (definite, indefinite) and what it is you are accumulating, but always has common steps, such as: 
+
+- initialising a total (before the loop)
+- accumulating (adding onto the total) (inside the loop)
+- using the value (outside the loop... but you may also want it inside the loop)
+
+The following pseudocode also shows a counter, assuming we don't know how many times the loop will run.
+
+```
+total = 0
+number_of_things = 0
+repeat <somehow>
+    get/determine/generate/calculate value
+    total = total + value
+    number_of_things += 1
+average = total / number_of_things
+print total, average
+```
+
 ## Constants
 
 In some cases, replacing a literal with a named constant can help make your code more **readable** and **maintainable**.  
