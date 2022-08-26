@@ -73,7 +73,8 @@ DRY principle: you have 2 for loops when you only need 1 for printing books.
 Don't convert inputs (strings) to strings.  
 You should store data in its correct format, so year should be stored as an int not a string.  
 Don't use a loop to count books, just the len() function.  
-Don't use "in" to compare things you expect are the same or different; just use "==".  
+Don't use "in" to compare things you expect are the same or different; just use "==". Using "in", you would find "Goanna" when searching for "Go".  
+Don't use "in" to find if something is in a list when you know the position - use == and look in the exact position.  
 Don't use "is" to compare things unless you specially want reference equality, not value equality.  
 Close files as soon as you've finished with them.   
 Separate load/save file handling.  
