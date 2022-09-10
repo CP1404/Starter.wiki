@@ -21,6 +21,7 @@ The main guideline for good identifier naming is **100% of the identifiers in a 
 Following these conventions means any Python programmer reading your code knows when they see a name like `THIS_THING` it must be a constant, and `ThisThing` must be a class. If they see `ThisThing = 3`, that's just wrong... confusing... takes more work to read and see what's different/wrong.
 
 ## Best-practice suggestions:
+- Use words from the **problem domain**. If the question/problem uses a term like "tax rate", then `tax_rate` is probably a good variable name. If the problem states that you need to determine a grade, then `determine_grade` would probably be a good choice for a function.
 - Don't be cute, don’t use abbreviations (What is `atm`?)
 - Avoid names that imply something that isn't true (including: don't reuse names for different things); avoid "disinformation" and inconsistency. E.g., if you use the word "get" to mean "get from input", e.g. `age = get_age()` then don't _also_ use it to mean the thing you got, `get_name = "Monty"` or use the same verb to mean something else, like `bmi = get_bmi(height, weight)` (this should be more like `bmi = calculate_bmi(height, weight)` since we're not "getting").
 - Use pronounceable names (`modymdhms`?)
