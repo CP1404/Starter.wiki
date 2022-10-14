@@ -80,8 +80,8 @@ Seth-Gers-2002 mentions:  LukeForster
 ## Prac 6:
 
 ```
-mattpricedev1        mentions:  hayleeturk
-Connorw-dev          mentions:  clayton-t03
+mattpricedev1        mentions:  LukeForster
+Connorw-dev          mentions:  Seth-Gers-2002
 km-aung560           mentions:  mattpricedev1
 LukeBeraldo          mentions:  Connorw-dev
 Liam-Eime            mentions:  km-aung560
@@ -145,14 +145,22 @@ daynemorris          mentions:  BrodieKirkland
 Jcoggan              mentions:  JoshuaFinch27
 hayleeturk           mentions:  daynemorris
 clayton-t03          mentions:  Jcoggan
+cheyenneIT22         mentions:  hayleeturk
+amberhogarth         mentions:  clayton-t03
+ryanbirbeck          mentions:  cheyenneIT22
+BillyDaMan           mentions:  amberhogarth
+LHolmes35            mentions:  ryanbirbeck
+TrepidShark          mentions:  BillyDaMan
+LukeForster          mentions:  LHolmes35
+Seth-Gers-2002       mentions:  TrepidShark
 ```
 
 ## Prac 7:
 
 ```
-mattpricedev1        mentions:  Jcoggan
-Connorw-dev          mentions:  hayleeturk
-km-aung560           mentions:  clayton-t03
+mattpricedev1        mentions:  TrepidShark
+Connorw-dev          mentions:  LukeForster
+km-aung560           mentions:  Seth-Gers-2002
 LukeBeraldo          mentions:  mattpricedev1
 Liam-Eime            mentions:  Connorw-dev
 Emma-Naumann         mentions:  km-aung560
@@ -215,15 +223,23 @@ daynemorris          mentions:  EthanNolanJCU
 Jcoggan              mentions:  BrodieKirkland
 hayleeturk           mentions:  JoshuaFinch27
 clayton-t03          mentions:  daynemorris
+cheyenneIT22         mentions:  Jcoggan
+amberhogarth         mentions:  hayleeturk
+ryanbirbeck          mentions:  clayton-t03
+BillyDaMan           mentions:  cheyenneIT22
+LHolmes35            mentions:  amberhogarth
+TrepidShark          mentions:  ryanbirbeck
+LukeForster          mentions:  BillyDaMan
+Seth-Gers-2002       mentions:  LHolmes35
 ```
 
 ## Prac 8:
 
 ```
-mattpricedev1        mentions:  daynemorris
-Connorw-dev          mentions:  Jcoggan
-km-aung560           mentions:  hayleeturk
-LukeBeraldo          mentions:  clayton-t03
+mattpricedev1        mentions:  LHolmes35
+Connorw-dev          mentions:  TrepidShark
+km-aung560           mentions:  LukeForster
+LukeBeraldo          mentions:  Seth-Gers-2002
 Liam-Eime            mentions:  mattpricedev1
 Emma-Naumann         mentions:  Connorw-dev
 Connor-Whiteside     mentions:  km-aung560
@@ -285,16 +301,24 @@ daynemorris          mentions:  darcy-kemp
 Jcoggan              mentions:  EthanNolanJCU
 hayleeturk           mentions:  BrodieKirkland
 clayton-t03          mentions:  JoshuaFinch27
+cheyenneIT22         mentions:  daynemorris
+amberhogarth         mentions:  Jcoggan
+ryanbirbeck          mentions:  hayleeturk
+BillyDaMan           mentions:  clayton-t03
+LHolmes35            mentions:  cheyenneIT22
+TrepidShark          mentions:  amberhogarth
+LukeForster          mentions:  ryanbirbeck
+Seth-Gers-2002       mentions:  BillyDaMan
 ```
 
 ## Prac 9:
 
 ```
-mattpricedev1        mentions:  JoshuaFinch27
-Connorw-dev          mentions:  daynemorris
-km-aung560           mentions:  Jcoggan
-LukeBeraldo          mentions:  hayleeturk
-Liam-Eime            mentions:  clayton-t03
+mattpricedev1        mentions:  BillyDaMan
+Connorw-dev          mentions:  LHolmes35
+km-aung560           mentions:  TrepidShark
+LukeBeraldo          mentions:  LukeForster
+Liam-Eime            mentions:  Seth-Gers-2002
 Emma-Naumann         mentions:  mattpricedev1
 Connor-Whiteside     mentions:  Connorw-dev
 rachel-chann         mentions:  km-aung560
@@ -355,17 +379,25 @@ daynemorris          mentions:  JustinFagg
 Jcoggan              mentions:  darcy-kemp
 hayleeturk           mentions:  EthanNolanJCU
 clayton-t03          mentions:  BrodieKirkland
+cheyenneIT22         mentions:  JoshuaFinch27
+amberhogarth         mentions:  daynemorris
+ryanbirbeck          mentions:  Jcoggan
+BillyDaMan           mentions:  hayleeturk
+LHolmes35            mentions:  clayton-t03
+TrepidShark          mentions:  cheyenneIT22
+LukeForster          mentions:  amberhogarth
+Seth-Gers-2002       mentions:  ryanbirbeck
 ```
 
 ## Prac 10:
 
 ```
-mattpricedev1        mentions:  BrodieKirkland
-Connorw-dev          mentions:  JoshuaFinch27
-km-aung560           mentions:  daynemorris
-LukeBeraldo          mentions:  Jcoggan
-Liam-Eime            mentions:  hayleeturk
-Emma-Naumann         mentions:  clayton-t03
+mattpricedev1        mentions:  ryanbirbeck
+Connorw-dev          mentions:  BillyDaMan
+km-aung560           mentions:  LHolmes35
+LukeBeraldo          mentions:  TrepidShark
+Liam-Eime            mentions:  LukeForster
+Emma-Naumann         mentions:  Seth-Gers-2002
 Connor-Whiteside     mentions:  mattpricedev1
 rachel-chann         mentions:  Connorw-dev
 robertgane           mentions:  km-aung560
@@ -425,5 +457,12 @@ daynemorris          mentions:  Blake0982
 Jcoggan              mentions:  JustinFagg
 hayleeturk           mentions:  darcy-kemp
 clayton-t03          mentions:  EthanNolanJCU
+cheyenneIT22         mentions:  BrodieKirkland
+amberhogarth         mentions:  JoshuaFinch27
+ryanbirbeck          mentions:  daynemorris
+BillyDaMan           mentions:  Jcoggan
+LHolmes35            mentions:  hayleeturk
+TrepidShark          mentions:  clayton-t03
+LukeForster          mentions:  cheyenneIT22
+Seth-Gers-2002       mentions:  amberhogarth
 ```
-
