@@ -67,6 +67,14 @@ daynemorris          mentions:  JoshuaFinch27
 Jcoggan              mentions:  daynemorris
 hayleeturk           mentions:  Jcoggan
 clayton-t03          mentions:  hayleeturk
+cheyenneIT22   mentions:  Seth-Gers-2002
+amberhogarth   mentions:  cheyenneIT22
+ryanbirbeck    mentions:  amberhogarth
+BillyDaMan     mentions:  ryanbirbeck
+LHolmes35      mentions:  BillyDaMan
+TrepidShark    mentions:  LHolmes35
+LukeForster    mentions:  TrepidShark
+Seth-Gers-2002 mentions:  LukeForster
 ```
 
 ## Prac 6:
