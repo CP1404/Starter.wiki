@@ -89,6 +89,18 @@ Kae-Young-JCU mentions:  KazukiPJCU
 Ry-anB        mentions:  Kae-Young-JCU
 Jacklly       mentions:  Ry-anB
 KazukiPJCU    mentions:  Jacklly
+
+azariahpundari1   mentions:  KitWiltshire
+Simranm20         mentions:  azariahpundari1
+NathanStevens4527 mentions:  Simranm20
+jaskirat-kaur0987 mentions:  NathanStevens4527
+Bryce-Fern        mentions:  jaskirat-kaur0987
+Jc740631          mentions:  Bryce-Fern
+mblanchard02      mentions:  Jc740631
+TrongNguyenDo     mentions:  mblanchard02
+JakeWade01        mentions:  TrongNguyenDo
+TrongNguyenDo     mentions:  JakeWade01
+KitWiltshire      mentions:  TrongNguyenDo
 ```
 
 Future pracs to come. 
