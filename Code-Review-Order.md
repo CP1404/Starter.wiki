@@ -221,9 +221,9 @@ Msiune               mentions:  j-manio
 ## Prac 7:
 
 ```
-mattpricedev1        mentions:  j-manio
-Connorw-dev          mentions:  Raamthapa1
-km-aung560           mentions:  Msiune
+mattpricedev1        mentions:  Msiune
+Connorw-dev          mentions:  Simranm20
+km-aung560           mentions:  masonmckenzie
 LukeBeraldo          mentions:  mattpricedev1
 Liam-Eime            mentions:  Connorw-dev
 Emma-Naumann         mentions:  km-aung560
@@ -245,10 +245,9 @@ mattglenjackson      mentions:  RhysBush
 CharlotteCorbett     mentions:  KeziahF
 Timosmond            mentions:  ChloeL01
 mitchellpayn         mentions:  mattglenjackson
-RhysErnestSheehan    mentions:  CharlotteCorbett
-WesleyJGilsenan      mentions:  Timosmond
-CobeySmith           mentions:  mitchellpayn
-Brennen12            mentions:  RhysErnestSheehan
+WesleyJGilsenan      mentions:  CharlotteCorbett
+CobeySmith           mentions:  Timosmond
+Brennen12            mentions:  mitchellpayn
 dsantos-lean         mentions:  WesleyJGilsenan
 davidpage2022        mentions:  CobeySmith
 izij                 mentions:  Brennen12
@@ -322,15 +321,17 @@ Jc804458             mentions:  KitWiltshire
 j-manio              mentions:  Harrison-Ogg
 Raamthapa1           mentions:  FlynnCharlwood
 Msiune               mentions:  Jc804458
+Simranm20            mentions:  j-manio
+masonmckenzie        mentions:  Raamthapa1
 ```
 
 ## Prac 8:
 
 ```
-mattpricedev1        mentions:  Jc804458
-Connorw-dev          mentions:  j-manio
-km-aung560           mentions:  Raamthapa1
-LukeBeraldo          mentions:  Msiune
+mattpricedev1        mentions:  Raamthapa1
+Connorw-dev          mentions:  Msiune
+km-aung560           mentions:  Simranm20
+LukeBeraldo          mentions:  masonmckenzie
 Liam-Eime            mentions:  mattpricedev1
 Emma-Naumann         mentions:  Connorw-dev
 Connor-Whiteside     mentions:  km-aung560
@@ -351,11 +352,10 @@ mattglenjackson      mentions:  BrockAllen-au
 CharlotteCorbett     mentions:  RhysBush
 Timosmond            mentions:  KeziahF
 mitchellpayn         mentions:  ChloeL01
-RhysErnestSheehan    mentions:  mattglenjackson
-WesleyJGilsenan      mentions:  CharlotteCorbett
-CobeySmith           mentions:  Timosmond
-Brennen12            mentions:  mitchellpayn
-dsantos-lean         mentions:  RhysErnestSheehan
+WesleyJGilsenan      mentions:  mattglenjackson
+CobeySmith           mentions:  CharlotteCorbett
+Brennen12            mentions:  Timosmond
+dsantos-lean         mentions:  mitchellpayn
 davidpage2022        mentions:  WesleyJGilsenan
 izij                 mentions:  CobeySmith
 danielmcmahon03      mentions:  Brennen12
@@ -428,16 +428,18 @@ Jc804458             mentions:  TrongNguyenDo
 j-manio              mentions:  KitWiltshire
 Raamthapa1           mentions:  Harrison-Ogg
 Msiune               mentions:  FlynnCharlwood
+Simranm20            mentions:  Jc804458
+masonmckenzie        mentions:  j-manio
 ```
 
 ## Prac 9:
 
 ```
-mattpricedev1        mentions:  FlynnCharlwood
-Connorw-dev          mentions:  Jc804458
-km-aung560           mentions:  j-manio
-LukeBeraldo          mentions:  Raamthapa1
-Liam-Eime            mentions:  Msiune
+mattpricedev1        mentions:  j-manio
+Connorw-dev          mentions:  Raamthapa1
+km-aung560           mentions:  Msiune
+LukeBeraldo          mentions:  Simranm20
+Liam-Eime            mentions:  masonmckenzie
 Emma-Naumann         mentions:  mattpricedev1
 Connor-Whiteside     mentions:  Connorw-dev
 rachel-chann         mentions:  km-aung560
@@ -457,12 +459,11 @@ mattglenjackson      mentions:  ChristopherNHorsfall
 CharlotteCorbett     mentions:  BrockAllen-au
 Timosmond            mentions:  RhysBush
 mitchellpayn         mentions:  KeziahF
-RhysErnestSheehan    mentions:  ChloeL01
-WesleyJGilsenan      mentions:  mattglenjackson
-CobeySmith           mentions:  CharlotteCorbett
-Brennen12            mentions:  Timosmond
-dsantos-lean         mentions:  mitchellpayn
-davidpage2022        mentions:  RhysErnestSheehan
+WesleyJGilsenan      mentions:  ChloeL01
+CobeySmith           mentions:  mattglenjackson
+Brennen12            mentions:  CharlotteCorbett
+dsantos-lean         mentions:  Timosmond
+davidpage2022        mentions:  mitchellpayn
 izij                 mentions:  WesleyJGilsenan
 danielmcmahon03      mentions:  CobeySmith
 katlyn-whyte         mentions:  Brennen12
@@ -534,17 +535,19 @@ Jc804458             mentions:  JakeWade01
 j-manio              mentions:  TrongNguyenDo
 Raamthapa1           mentions:  KitWiltshire
 Msiune               mentions:  Harrison-Ogg
+Simranm20            mentions:  FlynnCharlwood
+masonmckenzie        mentions:  Jc804458
 ```
 
 ## Prac 10:
 
 ```
-mattpricedev1        mentions:  Harrison-Ogg
-Connorw-dev          mentions:  FlynnCharlwood
-km-aung560           mentions:  Jc804458
-LukeBeraldo          mentions:  j-manio
-Liam-Eime            mentions:  Raamthapa1
-Emma-Naumann         mentions:  Msiune
+mattpricedev1        mentions:  Jc804458
+Connorw-dev          mentions:  j-manio
+km-aung560           mentions:  Raamthapa1
+LukeBeraldo          mentions:  Msiune
+Liam-Eime            mentions:  Simranm20
+Emma-Naumann         mentions:  masonmckenzie
 Connor-Whiteside     mentions:  mattpricedev1
 rachel-chann         mentions:  Connorw-dev
 robertgane           mentions:  km-aung560
@@ -563,13 +566,12 @@ mattglenjackson      mentions:  Shad-Man99
 CharlotteCorbett     mentions:  ChristopherNHorsfall
 Timosmond            mentions:  BrockAllen-au
 mitchellpayn         mentions:  RhysBush
-RhysErnestSheehan    mentions:  KeziahF
-WesleyJGilsenan      mentions:  ChloeL01
-CobeySmith           mentions:  mattglenjackson
-Brennen12            mentions:  CharlotteCorbett
-dsantos-lean         mentions:  Timosmond
-davidpage2022        mentions:  mitchellpayn
-izij                 mentions:  RhysErnestSheehan
+WesleyJGilsenan      mentions:  KeziahF
+CobeySmith           mentions:  ChloeL01
+Brennen12            mentions:  mattglenjackson
+dsantos-lean         mentions:  CharlotteCorbett
+davidpage2022        mentions:  Timosmond
+izij                 mentions:  mitchellpayn
 danielmcmahon03      mentions:  WesleyJGilsenan
 katlyn-whyte         mentions:  CobeySmith
 heshan8              mentions:  Brennen12
@@ -640,4 +642,6 @@ Jc804458             mentions:  TrongNguyenDo
 j-manio              mentions:  JakeWade01
 Raamthapa1           mentions:  TrongNguyenDo
 Msiune               mentions:  KitWiltshire
+Simranm20            mentions:  Harrison-Ogg
+masonmckenzie        mentions:  FlynnCharlwood
 ```
