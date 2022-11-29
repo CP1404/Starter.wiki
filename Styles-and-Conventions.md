@@ -28,8 +28,8 @@ Following these conventions means any Python programmer reading your code knows 
 - Avoid mental mapping (a = number, b = total). If an identifier name needs a comment to explain it, just improve the name.
 - Make meaningful distinctions (`account`, `account_data`, `account_details`, `account_info` - what's the difference?)
 - Use **nouns for variables** and **verbs for functions**. E.g., `age = get_age()` (`noun = verb()`). `get_result = result()` is confusing.
-- Use the phrase "This function will..." to help you name functions, e.g., "This function will determine_status()`" is a valid sentence, but "This function will status()`" is not. 
-- Use the phrase "This variable stores..." to help you name variables, e.g. "This variable stores a `name`" is a valid sentence, but "This variable stores a `get_name`" is not.
+- Use the phrase "This function will..." to help you name functions, e.g., "This function will determine_status()" is a valid sentence, but "This function will status()" is not. 
+- Use the phrase "This variable stores..." to help you name variables, e.g., "This variable stores a `name`" is a valid sentence, but "This variable stores a `get_name`" is not.
 - Use plurals for collections like lists and avoid plurals for singular values. `for child in children` or `for name in names` works, but if we read `names = "Monty"` or `name = ["Monty", "Python"]`, that's confusing.
 - Boolean variables and functions should be named so conditions are readable and usually start with `is_` or `has_` or similar. E.g., `if is_winner:` is readable, but `if status:` is not.
 - A reasonable way to name dictionaries (aka maps) is the `key_to_value` pattern, e.g., `name_to_phone` or `level_to_reward` (using something like `phones` or `levels` here would imply they are lists/sets/tuples/etc. not dictionaries).
