@@ -31,6 +31,7 @@ Following these conventions means any Python programmer reading your code knows 
 - Use the phrase "This function will..." to help you name functions, e.g., "This function will determine_status()" is a valid sentence, but "This function will status()" is not. 
 - Use the phrase "This variable stores..." to help you name variables, e.g., "This variable stores a `name`" is a valid sentence, but "This variable stores a `get_name`" is not.
 - Use plurals for collections like lists and avoid plurals for singular values. `for child in children` or `for name in names` works, but if we read `names = "Monty"` or `name = ["Monty", "Python"]`, that's confusing.
+- `number_of_` is a good common prefix for variables that represent a number of something. Don't use plurals, like `people`, to store singular values. The "number of people" variable would be better as `number_of_people`. It's unambiguous and no, it's not too long.
 - Boolean variables and functions should be named so conditions are readable and usually start with `is_` or `has_` or similar. E.g., `if is_winner:` is readable, but `if status:` is not.
 - A reasonable way to name dictionaries (aka maps) is the `key_to_value` pattern, e.g., `name_to_phone` or `level_to_reward` (using something like `phones` or `levels` here would imply they are lists/sets/tuples/etc. not dictionaries).
 - There are a number of commonly-used names that you should avoid using for anything else. E.g., `i` is usually an index for a list or similar. `for i in range(n)` makes sense; `for i in children` does not.
