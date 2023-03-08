@@ -27,6 +27,7 @@ Following these conventions means any Python programmer reading your code knows 
 - Use pronounceable names (`modymdhms`?)
 - Avoid mental mapping (a = number, b = total). If an identifier name needs a comment to explain it, just improve the name.
 - Make meaningful distinctions (`account`, `account_data`, `account_details`, `account_info` - what's the difference?)
+- If you have similar concepts, you need to differentiate these. E.g., if you only had one kind of discount, then `discount` would be an OK variable name, but if you had two, you need to differentiate between the `discount_rate` and the `discount_amount`. Don't name one generally (e.g., `tax`) and the other specifically (e.g., `tax_rate`).
 - Use **nouns for variables** and **verbs for functions**. E.g., `age = get_age()` (`noun = verb()`). `get_result = result()` is confusing.
 - Use the phrase "This function will..." to help you name functions, e.g., "This function will determine_status()" is a valid sentence, but "This function will status()" is not. 
 - Use the phrase "This variable stores..." to help you name variables, e.g., "This variable stores a `name`" is a valid sentence, but "This variable stores a `get_name`" is not.
