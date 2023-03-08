@@ -1,15 +1,19 @@
 # References - The official styles for Python
-Here are some useful references for Python style conventions, as expected in CP1404/CP5632  
-(PEP = Python Enhancement Proposal)
+In IT@JCU, we follow the official standards and conventions. Here are some useful references for Python style conventions, as expected in our subjects (PEP = Python Enhancement Proposal).
 
 * The main standard style guide for Python is described in PEP 8 https://www.python.org/dev/peps/pep-0008
 * PEP 257 for docstrings https://www.python.org/dev/peps/pep-0257
 * Here's an example demonstrating PEP 257 docstring styles http://dolphm.com/pep257-good-python-docstrings-by-example
 * This page is a useful collection of naming conventions in some detail https://visualgit.readthedocs.io/en/latest/pages/naming_convention.html
 
-# Naming
+# Identifier Naming
 
-The main guideline for good identifier naming is **100% of the identifiers in a program should be meaningful**. Variable names, function names, class names, constants... Choosing good names is surprisingly important! Poor names commonly lead to errors. Good names save time reading and fixing code. Good naming is also a good habit and attitude to get into for increased code quality.
+The main guideline for good identifier naming is that **100% of the identifiers in a program should be meaningful**.  
+Variable names, function names, class names, constants...  
+Choosing good names is surprisingly important!  
+Poor names commonly lead to errors.  
+Good names save time reading and fixing code.  
+Good naming is also a good habit and attitude to get into for increased code quality.
 
 ## Conventions for Python names
 
