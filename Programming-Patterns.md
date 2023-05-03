@@ -544,4 +544,5 @@ Here are a few things you should _never_ do... You can consider these to be "ant
 * Never programmatically modify a literal. Since they're literals, just use the value you want. So, instead of: `float(0)`, use `0.0`. Don't use `"hello".upper()`, just use `"HELLO"`. Why make the computer work more by using `11 / 2` when it's more efficient to use `5.5`?
 * Never use the verbose (unbound) syntax for method calls unless you need it: You should always prefer the concise (bound) format. E.g., use `"Hello".upper()` not `str.upper("Hello")`.
 * Never use an existing variable as a for loop's target variable. It replaces what the original variable is. The target variable should always be a new variable (i is common).
+* Similarly, never replace the target variable with a different value. If you have something like `for thing in things: thing = something_else` then what's the point of the first `thing`?
 * Never use `while True` loops if you can easily enough use a "standard" while loop. If you have to write an if statement to break out of a loop, that if-condition should probably just be your normal loop condition.
