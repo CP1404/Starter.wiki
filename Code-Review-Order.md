@@ -148,10 +148,8 @@ This group will be updated as new names are provided.
 ## Prac 5:
 
 ```
-xpiyush1701     mentions:  bridgettelayman
-hiayethta       mentions:  xpiyush1701
-Logan252        mentions:  hiayethta
-Kiruba321       mentions:  Logan252
-bridgettelayman mentions:  Kiruba321
+xpiyush1701 mentions:  Kiruba321
+hiayethta   mentions:  xpiyush1701
+Logan252    mentions:  hiayethta
+Kiruba321   mentions:  Logan252
 ```
-
