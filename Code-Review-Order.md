@@ -153,3 +153,16 @@ hiayethta   mentions:  xpiyush1701
 Logan252    mentions:  hiayethta
 Kiruba321   mentions:  Logan252
 ```
+
+## Prac 6:
+
+```
+xpiyush1701     mentions:  aksasusanalias
+hiayethta       mentions:  marys650
+Logan252        mentions:  xpiyush1701
+Kiruba321       mentions:  hiayethta
+bridgettelayman mentions:  Logan252
+aksasusanalias  mentions:  Kiruba321
+marys650        mentions:  bridgettelayman
+```
+
