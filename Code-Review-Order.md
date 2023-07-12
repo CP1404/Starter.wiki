@@ -157,12 +157,12 @@ Kiruba321   mentions:  Logan252
 ## Prac 6:
 
 ```
-xpiyush1701     mentions:  aksasusanalias
-hiayethta       mentions:  marys650
+xpiyush1701     mentions:  marys650
+hiayethta       mentions:  TomAppleyard
 Logan252        mentions:  xpiyush1701
 Kiruba321       mentions:  hiayethta
 bridgettelayman mentions:  Logan252
 aksasusanalias  mentions:  Kiruba321
 marys650        mentions:  bridgettelayman
+TomAppleyard    mentions:  aksasusanalias
 ```
-
