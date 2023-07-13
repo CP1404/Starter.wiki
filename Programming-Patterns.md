@@ -55,7 +55,7 @@ Some beginning programmers use else for no reason, like the following example...
 if score >= 90:
     print("That's exceptional!")
 else:
-    pass
+    pass  # Don't do this :( 
 ```
 
 ### if, else
