@@ -166,3 +166,55 @@ aksasusanalias  mentions:  Kiruba321
 marys650        mentions:  bridgettelayman
 TomAppleyard    mentions:  aksasusanalias
 ```
+
+## Prac 7:
+
+```
+xpiyush1701     mentions:  aksasusanalias
+hiayethta       mentions:  marys650
+Logan252        mentions:  TomAppleyard
+Kiruba321       mentions:  xpiyush1701
+bridgettelayman mentions:  hiayethta
+aksasusanalias  mentions:  Logan252
+marys650        mentions:  Kiruba321
+TomAppleyard    mentions:  bridgettelayman
+```
+
+## Prac 8:
+
+```
+xpiyush1701     mentions:  bridgettelayman
+hiayethta       mentions:  aksasusanalias
+Logan252        mentions:  marys650
+Kiruba321       mentions:  TomAppleyard
+bridgettelayman mentions:  xpiyush1701
+aksasusanalias  mentions:  hiayethta
+marys650        mentions:  Logan252
+TomAppleyard    mentions:  Kiruba321
+```
+
+## Prac 9:
+
+```
+xpiyush1701     mentions:  Kiruba321
+hiayethta       mentions:  bridgettelayman
+Logan252        mentions:  aksasusanalias
+Kiruba321       mentions:  marys650
+bridgettelayman mentions:  TomAppleyard
+aksasusanalias  mentions:  xpiyush1701
+marys650        mentions:  hiayethta
+TomAppleyard    mentions:  Logan252
+```
+
+## Prac 10:
+
+```
+xpiyush1701     mentions:  Logan252
+hiayethta       mentions:  Kiruba321
+Logan252        mentions:  bridgettelayman
+Kiruba321       mentions:  aksasusanalias
+bridgettelayman mentions:  marys650
+aksasusanalias  mentions:  TomAppleyard
+marys650        mentions:  xpiyush1701
+TomAppleyard    mentions:  hiayethta
+```
