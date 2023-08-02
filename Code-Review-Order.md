@@ -196,25 +196,23 @@ TomAppleyard    mentions:  Kiruba321
 ## Prac 9:
 
 ```
-xpiyush1701     mentions:  Kiruba321
-hiayethta       mentions:  bridgettelayman
-Logan252        mentions:  aksasusanalias
-Kiruba321       mentions:  marys650
-bridgettelayman mentions:  TomAppleyard
-aksasusanalias  mentions:  xpiyush1701
-marys650        mentions:  hiayethta
-TomAppleyard    mentions:  Logan252
+xpiyush1701    mentions:  Logan252
+hiayethta      mentions:  Kiruba321
+Logan252       mentions:  aksasusanalias
+Kiruba321      mentions:  marys650
+aksasusanalias mentions:  TomAppleyard
+marys650       mentions:  xpiyush1701
+TomAppleyard   mentions:  hiayethta
 ```
 
 ## Prac 10:
 
 ```
-xpiyush1701     mentions:  Logan252
-hiayethta       mentions:  Kiruba321
-Logan252        mentions:  bridgettelayman
-Kiruba321       mentions:  aksasusanalias
-bridgettelayman mentions:  marys650
-aksasusanalias  mentions:  TomAppleyard
-marys650        mentions:  xpiyush1701
-TomAppleyard    mentions:  hiayethta
+xpiyush1701    mentions:  hiayethta
+hiayethta      mentions:  Logan252
+Logan252       mentions:  Kiruba321
+Kiruba321      mentions:  aksasusanalias
+aksasusanalias mentions:  marys650
+marys650       mentions:  TomAppleyard
+TomAppleyard   mentions:  xpiyush1701
 ```
