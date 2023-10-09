@@ -1,11 +1,12 @@
 This list is subject to change as/if more students submit their usernames.  
 If you are not listed here, please check what your lecturer has asked you to do and do that now.
 
-To be completed for TR3, 2023
+JCUA TR3, 2023
 
 # Group A
 
-## Prac 5:
+
+## Prac 5
 
 ```
 1428-wsx-f1              mentions:  Ya-Jun-Liu
@@ -62,7 +63,7 @@ xpiyush1701              mentions:  triciajune12
 Ya-Jun-Liu               mentions:  xpiyush1701
 ```
 
-## Prac 6:
+## Prac 6
 
 ```
 1428-wsx-f1              mentions:  xpiyush1701
@@ -119,7 +120,7 @@ xpiyush1701              mentions:  ThomasMehes
 Ya-Jun-Liu               mentions:  triciajune12
 ```
 
-## Prac 7:
+## Prac 7
 
 ```
 1428-wsx-f1              mentions:  triciajune12
@@ -176,7 +177,7 @@ xpiyush1701              mentions:  talitha1234
 Ya-Jun-Liu               mentions:  ThomasMehes
 ```
 
-## Prac 8:
+## Prac 8
 
 ```
 1428-wsx-f1              mentions:  ThomasMehes
@@ -233,7 +234,7 @@ xpiyush1701              mentions:  ShaneLind
 Ya-Jun-Liu               mentions:  talitha1234
 ```
 
-## Prac 9:
+## Prac 9
 
 ```
 1428-wsx-f1              mentions:  talitha1234
@@ -290,7 +291,7 @@ xpiyush1701              mentions:  SandiGane
 Ya-Jun-Liu               mentions:  ShaneLind
 ```
 
-## Prac 10:
+## Prac 10
 
 ```
 1428-wsx-f1              mentions:  ShaneLind
