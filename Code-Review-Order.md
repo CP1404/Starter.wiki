@@ -348,8 +348,8 @@ McCabe2402         mentions:  johnedmer-ortiz
 15jwarde           mentions:  McCabe2402
 Camerondavidpalmer mentions:  15jwarde
 camrynlindsay      mentions:  Camerondavidpalmer
-dylan-perk04       mentions:  camrynlindsay
-JarredMuller       mentions:  dylan-perk04
+Dylan-Perkins04    mentions:  camrynlindsay
+JarredMuller       mentions:  Dylan-Perkins04
 Mai-Vang51         mentions:  JarredMuller
 paigevickers       mentions:  Mai-Vang51
 RMabo              mentions:  paigevickers
