@@ -355,4 +355,7 @@ paigevickers       mentions:  Mai-Vang51
 RMabo              mentions:  paigevickers
 Salvin-George      mentions:  RMabo
 SpyrosPolemis      mentions:  Salvin-George
+LatrelHeron    mentions:  aksasusanalias
+Quinn-Stocker  mentions:  LatrelHeron
+aksasusanalias mentions:  Quinn-Stocker
 ```
