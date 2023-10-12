@@ -136,3 +136,22 @@ Then login with your GitHub credentials.
 Enter our starter repo URL: `https://github.com/CP1404/Starter` in the prompt, clone it to a new folder and open this as a new project.  
 
 If you need help, please ask.
+
+# Advanced
+
+If you get an error like the following when using `pylint` with Kivy code:
+
+    Kivy: Instance of 'Button' has no 'bind' member
+
+This means that pylint is not able to find the bind method because it comes from cython code.  
+Set pylint configuration to check this code. See [Stack Overflow Q&A](https://stackoverflow.com/questions/65656782/kivy-instance-of-xxxx-has-no-bind-member)
+
+If you don't have a `.pylintrc` file, create one with the terminal command:
+
+    pylint --generate-rcfile > ~/.pylintrc
+
+
+Edit the file, find the line with 'whitelist', and change it to:
+
+    extension-pkg-whitelist=kivy
+
