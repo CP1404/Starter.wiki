@@ -358,4 +358,34 @@ SpyrosPolemis      mentions:  Salvin-George
 LatrelHeron    mentions:  aksasusanalias
 Quinn-Stocker  mentions:  LatrelHeron
 aksasusanalias mentions:  Quinn-Stocker
+eric-roy05         mentions:  RachelPierotti
+marys003           mentions:  eric-roy05
+RachelPierotti     mentions:  marys003
+```
+
+## Prac 6
+
+```
+qbouet             mentions:  marys003
+ElliotGram         mentions:  RachelPierotti
+KittinanHart       mentions:  qbouet
+NathanOrawi        mentions:  ElliotGram
+johnedmer-ortiz    mentions:  KittinanHart
+McCabe2402         mentions:  NathanOrawi
+15jwarde           mentions:  johnedmer-ortiz
+Camerondavidpalmer mentions:  McCabe2402
+camrynlindsay      mentions:  15jwarde
+Dylan-Perkins04    mentions:  Camerondavidpalmer
+JarredMuller       mentions:  camrynlindsay
+Mai-Vang51         mentions:  Dylan-Perkins04
+paigevickers       mentions:  JarredMuller
+RMabo              mentions:  Mai-Vang51
+Salvin-George      mentions:  paigevickers
+SpyrosPolemis      mentions:  RMabo
+LatrelHeron        mentions:  Salvin-George
+Quinn-Stocker      mentions:  SpyrosPolemis
+aksasusanalias     mentions:  LatrelHeron
+eric-roy05         mentions:  Quinn-Stocker
+marys003           mentions:  aksasusanalias
+RachelPierotti     mentions:  eric-roy05
 ```
