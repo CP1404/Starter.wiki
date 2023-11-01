@@ -385,3 +385,111 @@ eric-roy05         mentions:  Quinn-Stocker
 marys003           mentions:  aksasusanalias
 RachelPierotti     mentions:  eric-roy05
 ```
+
+## Prac 7
+
+```
+qbouet             mentions:  eric-roy05
+ElliotGram         mentions:  marys003
+KittinanHart       mentions:  RachelPierotti
+NathanOrawi        mentions:  qbouet
+johnedmer-ortiz    mentions:  ElliotGram
+McCabe2402         mentions:  KittinanHart
+15jwarde           mentions:  NathanOrawi
+Camerondavidpalmer mentions:  johnedmer-ortiz
+camrynlindsay      mentions:  McCabe2402
+Dylan-Perkins04    mentions:  15jwarde
+JarredMuller       mentions:  Camerondavidpalmer
+Mai-Vang51         mentions:  camrynlindsay
+paigevickers       mentions:  Dylan-Perkins04
+RMabo              mentions:  JarredMuller
+Salvin-George      mentions:  Mai-Vang51
+SpyrosPolemis      mentions:  paigevickers
+LatrelHeron        mentions:  RMabo
+Quinn-Stocker      mentions:  Salvin-George
+aksasusanalias     mentions:  SpyrosPolemis
+eric-roy05         mentions:  LatrelHeron
+marys003           mentions:  Quinn-Stocker
+RachelPierotti     mentions:  aksasusanalias
+```
+
+## Prac 8
+
+```
+qbouet             mentions:  aksasusanalias
+ElliotGram         mentions:  eric-roy05
+KittinanHart       mentions:  marys003
+NathanOrawi        mentions:  RachelPierotti
+johnedmer-ortiz    mentions:  qbouet
+McCabe2402         mentions:  ElliotGram
+15jwarde           mentions:  KittinanHart
+Camerondavidpalmer mentions:  NathanOrawi
+camrynlindsay      mentions:  johnedmer-ortiz
+Dylan-Perkins04    mentions:  McCabe2402
+JarredMuller       mentions:  15jwarde
+Mai-Vang51         mentions:  Camerondavidpalmer
+paigevickers       mentions:  camrynlindsay
+RMabo              mentions:  Dylan-Perkins04
+Salvin-George      mentions:  JarredMuller
+SpyrosPolemis      mentions:  Mai-Vang51
+LatrelHeron        mentions:  paigevickers
+Quinn-Stocker      mentions:  RMabo
+aksasusanalias     mentions:  Salvin-George
+eric-roy05         mentions:  SpyrosPolemis
+marys003           mentions:  LatrelHeron
+RachelPierotti     mentions:  Quinn-Stocker
+```
+
+## Prac 9
+
+```
+qbouet             mentions:  Quinn-Stocker
+ElliotGram         mentions:  aksasusanalias
+KittinanHart       mentions:  eric-roy05
+NathanOrawi        mentions:  marys003
+johnedmer-ortiz    mentions:  RachelPierotti
+McCabe2402         mentions:  qbouet
+15jwarde           mentions:  ElliotGram
+Camerondavidpalmer mentions:  KittinanHart
+camrynlindsay      mentions:  NathanOrawi
+Dylan-Perkins04    mentions:  johnedmer-ortiz
+JarredMuller       mentions:  McCabe2402
+Mai-Vang51         mentions:  15jwarde
+paigevickers       mentions:  Camerondavidpalmer
+RMabo              mentions:  camrynlindsay
+Salvin-George      mentions:  Dylan-Perkins04
+SpyrosPolemis      mentions:  JarredMuller
+LatrelHeron        mentions:  Mai-Vang51
+Quinn-Stocker      mentions:  paigevickers
+aksasusanalias     mentions:  RMabo
+eric-roy05         mentions:  Salvin-George
+marys003           mentions:  SpyrosPolemis
+RachelPierotti     mentions:  LatrelHeron
+```
+
+## Prac 10
+
+```
+qbouet             mentions:  LatrelHeron
+ElliotGram         mentions:  Quinn-Stocker
+KittinanHart       mentions:  aksasusanalias
+NathanOrawi        mentions:  eric-roy05
+johnedmer-ortiz    mentions:  marys003
+McCabe2402         mentions:  RachelPierotti
+15jwarde           mentions:  qbouet
+Camerondavidpalmer mentions:  ElliotGram
+camrynlindsay      mentions:  KittinanHart
+Dylan-Perkins04    mentions:  NathanOrawi
+JarredMuller       mentions:  johnedmer-ortiz
+Mai-Vang51         mentions:  McCabe2402
+paigevickers       mentions:  15jwarde
+RMabo              mentions:  Camerondavidpalmer
+Salvin-George      mentions:  camrynlindsay
+SpyrosPolemis      mentions:  Dylan-Perkins04
+LatrelHeron        mentions:  JarredMuller
+Quinn-Stocker      mentions:  Mai-Vang51
+aksasusanalias     mentions:  paigevickers
+eric-roy05         mentions:  RMabo
+marys003           mentions:  Salvin-George
+RachelPierotti     mentions:  SpyrosPolemis
+```
