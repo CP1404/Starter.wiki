@@ -28,9 +28,7 @@ Software development is a multi-stage process, and most of the hard work should 
 
 **Good**
 
-    tax = 0
-    if income > TAX_FREE_THRESHOLD
-        tax = income × TAX_RATE
+    tax = income * TAX_RATE
 
 ## 2. General concepts and conventions
 
