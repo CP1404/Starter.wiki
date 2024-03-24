@@ -44,6 +44,15 @@ Following these conventions means any Python programmer reading your code knows 
 - Do not include a variable's type in its name (known as "systems Hungarian notation"). E.g., don't use `name_list` (just `names`) or `str_name` (just `name`).
 - Avoid ambiguous names, including `check`. What does "check" mean? To get something valid? To check an existing value is valid (then it should sound Boolean)? To keep getting something until it's valid? To...? 
 
+### Our word choices
+Let's decide on some standards for use within CP1401 and CP1404 (and hopefully other IT@JCU subjects).  
+These are not world or PEP8 standards, but they are **our** style. Follow these standards like you would the internal style guide of the company you work for as a programmer.
+
+* `get` - to get input from the user. `get name` (pseudocode), `get_valid_number()`...
+* `calculate` - to perform calculations. `calculate_average()`, `calculate_bmi()`...
+* `determine` - to determine something without calculating (usually with a series of if decisions). `determine_result()`, `determine_penalty()`...
+* `number_of_x` - to store an integer count of something. `number_of_people`, `number_of_rows`...
+
 # Commenting
 As always, we follow the [official Python styles for comments](https://www.python.org/dev/peps/pep-0008/#id30).
 Comments are to help humans read your code - these should be simple and helpful, written for someone about your own level of understanding. Don't include comments if they don't help.
