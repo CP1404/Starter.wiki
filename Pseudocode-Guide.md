@@ -51,20 +51,20 @@ Pseudocode needs to be well-indented, well-spaced and be consistent in style, so
 **Bad**
 
     if a     >  B             # poorly spaced
-        display message       # unclear (what kind of message?)
+        print message       # unclear (what kind of message?)
         get x                 # poor variable name
         if this is "y"        # not explicit
         vent the gas          # not explicit, not indented 
-        display last message  # is this meant to be inside or outside the if?... we can't know
+        print last message  # is this meant to be inside or outside the if?... we can't know
 
 **Good**
 
     if pressure > CRITICAL_PRESSURE
-        display critical error message
+        print critical error message
         get ventGasChoice
         if ventGasChoice is "y"
             ventGas()
-        display farewell message
+        print farewell message
 
 You must not refer to things that don't exist or use different names for the same thing. **Consistency is required.**
 
@@ -72,7 +72,7 @@ You must not refer to things that don't exist or use different names for the sam
 
     get the user's choice
     if choice is 'Q'
-        display total
+        print total
 
 Above, one variable that _might_ be the same is referred to as `choice` and `the user's choice`. A programmer should never have to guess if this is the same or different. Be consistent.  
 `total` doesn't exist, so we can't use it. All variables must be introduced appropriately (as is also the case in code).  
@@ -83,7 +83,7 @@ NOTE that some of our examples here are only parts of full pseudocode, so you wi
     total = 0
     get choice
     if choice is 'Q'
-        display total
+        print total
 
 
 **Note:** variable names don't have to be in any specific style like camelCase or underscore_case (e.g. "ventGasChoice", "vent gas choice" or "vent_gas_choice" are all fine). This is part of being language independent – there is no fixed or language-related convention. Having said that, you may find it convenient to use the convention for the language you expect to implement in since you can copy and paste into code more easily.
@@ -177,11 +177,11 @@ There are no required words, so `print`, `display` or similar are all fine... bu
         price = price – seniorDiscount
 
     if temperature > 60
-        display "Too hot!"
+        print "Too hot!"
     else if temperature < 40
-        display "Too cold!"
+        print "Too cold!"
     else
-        display "Just right :)"
+        print "Just right :)"
 
 Strings like "Too hot!" are short enough that they don't detract from readability, and so can be directly included.
 Note that we can use "else if" or "otherwise if" but NOT "elif" because that is specific to Python and not normal English.
@@ -195,13 +195,13 @@ Note that we can use "else if" or "otherwise if" but NOT "elif" because that is 
         get price
 
     for count from 1 to 10
-        display count
+        print count
 
     for each grade in grades
-        display grade
+        print grade
 
     repeat n times
-        display horizontal line
+        print horizontal line
 
 ### Function definitions
 
@@ -231,11 +231,11 @@ Note that we can use "else if" or "otherwise if" but NOT "elif" because that is 
 
     try
         get number as integer
-        display some_list[number]
+        print some_list[number]
     catch invalid number error
-        display invalid number message
+        print invalid number message
     catch index error
-        display invalid index message
+        print invalid index message
 
 Don't worry about the exact values for your exception names; just make sure it's clear.
 
@@ -251,7 +251,7 @@ Don't worry about the exact values for your exception names; just make sure it's
     add price to prices
     prices[0] = 0.0
     if index < length of prices
-        display prices[index]
+        print prices[index]
 
 Note how similar pseudocode for lists/arrays looks to real code – that's fine. We don't need to make it harder, just to try and be less like code.
 
@@ -259,13 +259,13 @@ Note how similar pseudocode for lists/arrays looks to real code – that's fine.
 
     name_to_phone = empty dictionary
     name_to_phone[name] = number
-    display name_to_phone[name]
+    print name_to_phone[name]
 
     for each name in the keys of name_to_phone
-        display name
+        print name
 
     for each name:number in name_to_phone
-        display name, number
+        print name, number
 
 ### Classes
 
