@@ -215,15 +215,19 @@ Note that we can use "else if" or "otherwise if" but NOT "elif" because that is 
 ### File input
 
     open "info.txt" as file_in for reading
-    get name from file_in
-    get age from file_in
+    read name from file_in
+    read age from file_in
+    for each line in file_in
+        print line
     close file_in
+
+
 
 ### File output
 
     open "stats.dat" as file_out for writing
-    for each datum in data
-        write datum to file_out
+    for each value in values
+        write value to file_out
         write newline to file_out
     close file_out
 
