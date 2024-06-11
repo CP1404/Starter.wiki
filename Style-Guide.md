@@ -105,7 +105,7 @@ Where we refer to other style guides or conventions, these are for useful refere
 
 - "Optimise for readability, not conciseness." - [Comprehensions](https://google.github.io/styleguide/pyguide.html#274-decision)
 
-"Use default iterators and operators for types that support them, like lists, dictionaries, and files." E.g., `for line in file` [Iterators](https://google.github.io/styleguide/pyguide.html#28-default-iterators-and-operators)
+- "Use default iterators and operators for types that support them, like lists, dictionaries, and files." E.g., `for line in file` [Iterators](https://google.github.io/styleguide/pyguide.html#28-default-iterators-and-operators)
 
 - "Conditional expressions (sometimes called a 'ternary operator') are okay to use for simple cases. Each portion must fit on one line: true-expression, if-expression, else-expression. Use a complete if statement when things get more complicated." - [Conditional expressions](https://google.github.io/styleguide/pyguide.html#211-conditional-expressions)
 
