@@ -1,10 +1,4 @@
-# References - The official styles for Python
-In IT@JCU, we follow the official standards and conventions. Here are some useful references for Python style conventions, as expected in our subjects (PEP = Python Enhancement Proposal).
-
-* The main standard style guide for Python is described in PEP 8 https://www.python.org/dev/peps/pep-0008
-* PEP 257 for docstrings https://www.python.org/dev/peps/pep-0257
-* Here's an example demonstrating PEP 257 docstring styles http://dolphm.com/pep257-good-python-docstrings-by-example
-* This page is a useful collection of naming conventions in some detail https://visualgit.readthedocs.io/en/latest/pages/naming_convention.html
+This is the style guide for Python programming in IT@JCU, particularly the subjects CP1401 and CP1404 - Programming 1 and 2. It is based on [Python's PEP8 standard](https://www.python.org/dev/peps/pep-0008)
 
 # Identifier Naming
 
@@ -94,3 +88,30 @@ input_file = open('places.csv', 'r')
 ```
 
 * Don't create *maintenance burdens* with your comments. The above example has the actual filename in the code, so you'd have to change *both* the code *and* the comment if the filename changed.
+
+# References
+
+In IT@JCU, we follow the official standards and conventions. Here are some useful references for Python style conventions, as expected in our subjects (PEP = Python Enhancement Proposal).  
+
+Where we refer to other style guides or conventions, these are for useful reference and comparison. Anything prescribed by other standards are not necessarily applicable to us.
+
+* The main standard style guide for Python is described in [PEP 8 – Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008)
+* [PEP 257 for docstrings](https://www.python.org/dev/peps/pep-0257)
+* [This VisualGit page is a useful collection of naming conventions in some detail](https://visualgit.readthedocs.io/en/latest/pages/naming_convention.html)
+
+## Google Python Style Guide
+
+[Google's Python Style Guide](https://google.github.io/styleguide/pyguide.html) is great and has some useful explanations. While we do not follow everything it prescribes, here are some highlights to help understand "why".
+
+- "Optimise for readability, not conciseness." - [Comprehensions](https://google.github.io/styleguide/pyguide.html#274-decision)
+
+"Use default iterators and operators for types that support them, like lists, dictionaries, and files." E.g., `for line in file` [Iterators](https://google.github.io/styleguide/pyguide.html#28-default-iterators-and-operators)
+
+- "Conditional expressions (sometimes called a 'ternary operator') are okay to use for simple cases. Each portion must fit on one line: true-expression, if-expression, else-expression. Use a complete if statement when things get more complicated." - [Conditional expressions](https://google.github.io/styleguide/pyguide.html#211-conditional-expressions)
+
+- "Use the 'implicit' false if at all possible, e.g., `if values` instead of `if values != []` - [True/False evaluations](https://google.github.io/styleguide/pyguide.html#214-truefalse-evaluations)
+
+- "The final place to have comments is in tricky parts of the code. If you’re going to have to explain it at the next code review, you should comment it now. Complicated operations get a few lines of comments before the operations commence. Non-obvious ones get comments at the end of the line.
+Comments should be as readable as narrative text, with proper capitalisation and punctuation. In many cases, complete sentences are more readable than sentence fragments." - [Comments](https://google.github.io/styleguide/pyguide.html#385-block-and-inline-comments)
+
+- "Function names, variable names, and filenames should be descriptive; avoid abbreviation. In particular, do not use abbreviations that are ambiguous or unfamiliar to readers outside your project, and do not abbreviate by deleting letters within a word." - [Naming](https://google.github.io/styleguide/pyguide.html#316-naming)
