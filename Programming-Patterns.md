@@ -2,7 +2,7 @@ This page contains standard 'patterns' that you should get used to. When you nee
 
 Use the menu on the right to choose a section.
 
-[Go here for our style guide (things like naming and commenting)](https://github.com/CP1404/Starter/wiki/Styles-and-Conventions)
+[Go here for our Style Guide (things like naming and commenting)](https://github.com/CP1404/Starter/wiki/Style-Guide)
 
 For the most part, this guide is not language-specific, so many patterns are presented as *pseudocode*.  
 *Python 3* is used where actual code is provided... and Python is similar enough to pseudocode that this is usually suitable as a pattern.
