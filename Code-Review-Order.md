@@ -395,5 +395,64 @@ AlanWilson112114   mentions:  MinKhantKyawFreddy
 ElliotGram         mentions:  AlanWilson112114
 Shivprasad150204   mentions:  ElliotGram
 Dharshanaprasad    mentions:  Shivprasad150204
+HlyanWintAung  mentions:  Yerbuhbet
+JinyuanYang20D mentions:  HlyanWintAung
+Sithu223       mentions:  JinyuanYang20D
+38473          mentions:  Sithu223
+YihaoZhao0326  mentions:  38473
+Yerbuhbet      mentions:  YihaoZhao0326
 ```
 
+## Prac 6
+
+```
+Dreaki-1           mentions:  YihaoZhao0326
+simplejustmona     mentions:  Yerbuhbet
+ChenShuxiao20      mentions:  Dreaki-1
+yuyosa             mentions:  simplejustmona
+AlbertRequilme     mentions:  ChenShuxiao20
+KarryChuh          mentions:  yuyosa
+Dharshana prasad   mentions:  AlbertRequilme
+AlexWilliams1004   mentions:  KarryChuh
+kiruba132          mentions:  Dharshana prasad
+Li-Shuhan20        mentions:  AlexWilliams1004
+JinjingSun03       mentions:  kiruba132
+MinKhantKyawFreddy mentions:  Li-Shuhan20
+AlanWilson112114   mentions:  JinjingSun03
+ElliotGram         mentions:  MinKhantKyawFreddy
+Shivprasad150204   mentions:  AlanWilson112114
+Dharshanaprasad    mentions:  ElliotGram
+HlyanWintAung      mentions:  Shivprasad150204
+JinyuanYang20D     mentions:  Dharshanaprasad
+Sithu223           mentions:  HlyanWintAung
+38473              mentions:  JinyuanYang20D
+YihaoZhao0326      mentions:  Sithu223
+Yerbuhbet          mentions:  38473
+```
+
+## Prac 7
+
+```
+Dreaki-1           mentions:  38473
+simplejustmona     mentions:  YihaoZhao0326
+ChenShuxiao20      mentions:  Yerbuhbet
+yuyosa             mentions:  Dreaki-1
+AlbertRequilme     mentions:  simplejustmona
+KarryChuh          mentions:  ChenShuxiao20
+Dharshana prasad   mentions:  yuyosa
+AlexWilliams1004   mentions:  AlbertRequilme
+kiruba132          mentions:  KarryChuh
+Li-Shuhan20        mentions:  Dharshana prasad
+JinjingSun03       mentions:  AlexWilliams1004
+MinKhantKyawFreddy mentions:  kiruba132
+AlanWilson112114   mentions:  Li-Shuhan20
+ElliotGram         mentions:  JinjingSun03
+Shivprasad150204   mentions:  MinKhantKyawFreddy
+Dharshanaprasad    mentions:  AlanWilson112114
+HlyanWintAung      mentions:  ElliotGram
+JinyuanYang20D     mentions:  Shivprasad150204
+Sithu223           mentions:  Dharshanaprasad
+38473              mentions:  HlyanWintAung
+YihaoZhao0326      mentions:  JinyuanYang20D
+Yerbuhbet          mentions:  Sithu223
+```
