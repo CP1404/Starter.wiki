@@ -428,31 +428,10 @@ Sithu223           mentions:  HlyanWintAung
 38473              mentions:  JinyuanYang20D
 YihaoZhao0326      mentions:  Sithu223
 Yerbuhbet          mentions:  38473
+OTflY                          mentions:  JCULixinkai
+ChenShuxiao20                  mentions:  OTflY
+YichuanZhangthemostHANDSOMEone mentions:  ChenShuxiao20
+Liyilin66                      mentions:  YichuanZhangthemostHANDSOMEone
+JCULixinkai                    mentions:  Liyilin66
 ```
 
-## Prac 7
-
-```
-Dreaki-1           mentions:  38473
-simplejustmona     mentions:  YihaoZhao0326
-ChenShuxiao20      mentions:  Yerbuhbet
-yuyosa             mentions:  Dreaki-1
-AlbertRequilme     mentions:  simplejustmona
-KarryChuh          mentions:  ChenShuxiao20
-Dharshana prasad   mentions:  yuyosa
-AlexWilliams1004   mentions:  AlbertRequilme
-kiruba132          mentions:  KarryChuh
-Li-Shuhan20        mentions:  Dharshana prasad
-JinjingSun03       mentions:  AlexWilliams1004
-MinKhantKyawFreddy mentions:  kiruba132
-AlanWilson112114   mentions:  Li-Shuhan20
-ElliotGram         mentions:  JinjingSun03
-Shivprasad150204   mentions:  MinKhantKyawFreddy
-Dharshanaprasad    mentions:  AlanWilson112114
-HlyanWintAung      mentions:  ElliotGram
-JinyuanYang20D     mentions:  Shivprasad150204
-Sithu223           mentions:  Dharshanaprasad
-38473              mentions:  HlyanWintAung
-YihaoZhao0326      mentions:  JinyuanYang20D
-Yerbuhbet          mentions:  Sithu223
-```
