@@ -435,3 +435,138 @@ Liyilin66                      mentions:  YichuanZhangthemostHANDSOMEone
 JCULixinkai                    mentions:  Liyilin66
 ```
 
+## Prac 7
+
+```
+Dreaki-1                       mentions:  JCULixinkai
+simplejustmona                 mentions:  BrandinMartin
+ChenShuxiao20                  mentions:  MarcusThum
+yuyosa                         mentions:  Dreaki-1
+AlbertRequilme                 mentions:  simplejustmona
+KarryChuh                      mentions:  ChenShuxiao20
+Dharshana prasad               mentions:  yuyosa
+AlexWilliams1004               mentions:  AlbertRequilme
+kiruba132                      mentions:  KarryChuh
+Li-Shuhan20                    mentions:  Dharshana prasad
+JinjingSun03                   mentions:  AlexWilliams1004
+MinKhantKyawFreddy             mentions:  kiruba132
+AlanWilson112114               mentions:  Li-Shuhan20
+ElliotGram                     mentions:  JinjingSun03
+Shivprasad150204               mentions:  MinKhantKyawFreddy
+Dharshanaprasad                mentions:  AlanWilson112114
+HlyanWintAung                  mentions:  ElliotGram
+JinyuanYang20D                 mentions:  Shivprasad150204
+Sithu223                       mentions:  Dharshanaprasad
+38473                          mentions:  HlyanWintAung
+YihaoZhao0326                  mentions:  JinyuanYang20D
+Yerbuhbet                      mentions:  Sithu223
+OTflY                          mentions:  38473
+ChenShuxiao20                  mentions:  YihaoZhao0326
+YichuanZhangthemostHANDSOMEone mentions:  Yerbuhbet
+Liyilin66                      mentions:  OTflY
+JCULixinkai                    mentions:  ChenShuxiao20
+BrandinMartin                  mentions:  YichuanZhangthemostHANDSOMEone
+MarcusThum                     mentions:  Liyilin66
+```
+
+## Prac 8
+
+```
+Dreaki-1                       mentions:  Liyilin66
+simplejustmona                 mentions:  JCULixinkai
+ChenShuxiao20                  mentions:  BrandinMartin
+yuyosa                         mentions:  MarcusThum
+AlbertRequilme                 mentions:  Dreaki-1
+KarryChuh                      mentions:  simplejustmona
+Dharshana prasad               mentions:  ChenShuxiao20
+AlexWilliams1004               mentions:  yuyosa
+kiruba132                      mentions:  AlbertRequilme
+Li-Shuhan20                    mentions:  KarryChuh
+JinjingSun03                   mentions:  Dharshana prasad
+MinKhantKyawFreddy             mentions:  AlexWilliams1004
+AlanWilson112114               mentions:  kiruba132
+ElliotGram                     mentions:  Li-Shuhan20
+Shivprasad150204               mentions:  JinjingSun03
+Dharshanaprasad                mentions:  MinKhantKyawFreddy
+HlyanWintAung                  mentions:  AlanWilson112114
+JinyuanYang20D                 mentions:  ElliotGram
+Sithu223                       mentions:  Shivprasad150204
+38473                          mentions:  Dharshanaprasad
+YihaoZhao0326                  mentions:  HlyanWintAung
+Yerbuhbet                      mentions:  JinyuanYang20D
+OTflY                          mentions:  Sithu223
+ChenShuxiao20                  mentions:  38473
+YichuanZhangthemostHANDSOMEone mentions:  YihaoZhao0326
+Liyilin66                      mentions:  Yerbuhbet
+JCULixinkai                    mentions:  OTflY
+BrandinMartin                  mentions:  ChenShuxiao20
+MarcusThum                     mentions:  YichuanZhangthemostHANDSOMEone
+```
+
+## Prac 9
+
+```
+Dreaki-1                       mentions:  YichuanZhangthemostHANDSOMEone
+simplejustmona                 mentions:  Liyilin66
+ChenShuxiao20                  mentions:  JCULixinkai
+yuyosa                         mentions:  BrandinMartin
+AlbertRequilme                 mentions:  MarcusThum
+KarryChuh                      mentions:  Dreaki-1
+Dharshana prasad               mentions:  simplejustmona
+AlexWilliams1004               mentions:  ChenShuxiao20
+kiruba132                      mentions:  yuyosa
+Li-Shuhan20                    mentions:  AlbertRequilme
+JinjingSun03                   mentions:  KarryChuh
+MinKhantKyawFreddy             mentions:  Dharshana prasad
+AlanWilson112114               mentions:  AlexWilliams1004
+ElliotGram                     mentions:  kiruba132
+Shivprasad150204               mentions:  Li-Shuhan20
+Dharshanaprasad                mentions:  JinjingSun03
+HlyanWintAung                  mentions:  MinKhantKyawFreddy
+JinyuanYang20D                 mentions:  AlanWilson112114
+Sithu223                       mentions:  ElliotGram
+38473                          mentions:  Shivprasad150204
+YihaoZhao0326                  mentions:  Dharshanaprasad
+Yerbuhbet                      mentions:  HlyanWintAung
+OTflY                          mentions:  JinyuanYang20D
+ChenShuxiao20                  mentions:  Sithu223
+YichuanZhangthemostHANDSOMEone mentions:  38473
+Liyilin66                      mentions:  YihaoZhao0326
+JCULixinkai                    mentions:  Yerbuhbet
+BrandinMartin                  mentions:  OTflY
+MarcusThum                     mentions:  ChenShuxiao20
+```
+
+## Prac 10
+
+```
+Dreaki-1                       mentions:  ChenShuxiao20
+simplejustmona                 mentions:  YichuanZhangthemostHANDSOMEone
+ChenShuxiao20                  mentions:  Liyilin66
+yuyosa                         mentions:  JCULixinkai
+AlbertRequilme                 mentions:  BrandinMartin
+KarryChuh                      mentions:  MarcusThum
+Dharshana prasad               mentions:  Dreaki-1
+AlexWilliams1004               mentions:  simplejustmona
+kiruba132                      mentions:  ChenShuxiao20
+Li-Shuhan20                    mentions:  yuyosa
+JinjingSun03                   mentions:  AlbertRequilme
+MinKhantKyawFreddy             mentions:  KarryChuh
+AlanWilson112114               mentions:  Dharshana prasad
+ElliotGram                     mentions:  AlexWilliams1004
+Shivprasad150204               mentions:  kiruba132
+Dharshanaprasad                mentions:  Li-Shuhan20
+HlyanWintAung                  mentions:  JinjingSun03
+JinyuanYang20D                 mentions:  MinKhantKyawFreddy
+Sithu223                       mentions:  AlanWilson112114
+38473                          mentions:  ElliotGram
+YihaoZhao0326                  mentions:  Shivprasad150204
+Yerbuhbet                      mentions:  Dharshanaprasad
+OTflY                          mentions:  HlyanWintAung
+ChenShuxiao20                  mentions:  JinyuanYang20D
+YichuanZhangthemostHANDSOMEone mentions:  Sithu223
+Liyilin66                      mentions:  38473
+JCULixinkai                    mentions:  YihaoZhao0326
+BrandinMartin                  mentions:  Yerbuhbet
+MarcusThum                     mentions:  OTflY
+```
