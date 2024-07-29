@@ -101,7 +101,7 @@ Where we refer to other style guides or conventions, these are for useful refere
 
 ## Google Python Style Guide
 
-[Google's Python Style Guide](https://google.github.io/styleguide/pyguide.html) is great and has some useful explanations. While we do not follow everything it prescribes, here are some highlights to help understand "why".
+[Google's Python Style Guide](https://google.github.io/styleguide/pyguide.html) is great and has some useful explanations. While we do not follow everything it prescribes, here are some highlights that help us understand some of the "why" or reasons for style conventions.
 
 - "Optimise for readability, not conciseness." - [Comprehensions](https://google.github.io/styleguide/pyguide.html#274-decision)
 
