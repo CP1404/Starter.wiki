@@ -95,7 +95,7 @@ In IT@JCU, we follow the official standards and conventions. Here are some usefu
 
 Where we refer to other style guides or conventions, these are for useful reference and comparison. Anything prescribed by other standards are not necessarily applicable to us.
 
-* The main standard style guide for Python is described in [PEP 8 – Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008)
+* [PEP 8 – Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008) - The main standard style guide for Python
 * [PEP 257 for docstrings](https://www.python.org/dev/peps/pep-0257)
 * [This VisualGit page is a useful collection of naming conventions in some detail](https://visualgit.readthedocs.io/en/latest/pages/naming_convention.html)
 
