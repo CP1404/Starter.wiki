@@ -7,7 +7,7 @@ Students in **CP1401** ONLY need Python 3 and PyCharm:
 (Windows) Choose the option ​*Add Python to PATH*​ when you install.
 
 2. Install PyCharm
-* Download and install the free *Community* version of PyCharm: https://www.jetbrains.com/pycharm/download/index.html  
+* Download and install the free **Community** version of PyCharm. **Do NOT** install the *Professional* version unless you intend to follow the further instructions below to create a JetBrains account: https://www.jetbrains.com/pycharm/download  
 
 3. Stop. Do not install Kivy or Git.
 
@@ -20,8 +20,9 @@ Students in Programming 2 need the following installed:
 * Kivy (2.0+) - note that Kivy < 2.0 is not compatible with Python > 3.7
 * Git
 
-Each of these tools have their own instructions available online, but here I've attempted to compile all of the details you require in one place.  
-Things change and your system might be different, and sometimes you'll find a different/better way is needed. If so, please contact me and let me know what needs updating in this guide.
+Each of these tools have their own instructions available online, but this guide is an attempt to compile all of the basic details you require in one place.  
+Things change and your system might be different, and sometimes you'll find a different/better way is needed.  
+If so, please contact me and let Lindsay know what needs updating in this guide.
 
 
 ## GitHub:
@@ -55,12 +56,12 @@ Currently, JetBrains doesn't accept `my.jcu.edu.au` addresses as proof of studen
 
 * Sign up for a free JetBrains account at: https://www.jetbrains.com/shop/eform/students using your JCU email address.
 * Download and install the *Professional* version of PyCharm: https://www.jetbrains.com/pycharm/download/index.html  
-Please note that the community edition lacks Flask project support and so is not recommended.  
+Please note that the Community edition lacks Flask project support. You *can* still use this edition, but it is not recommended.    
 Enter your new account details when asked in PyCharm installation/setup.
 
 ## Kivy:
 
-Kivy is a Pthon package, and you can install it and any other packages via PyCharm. First, create a new PyCharm project and select the previously configured interpreter, NOT a virtual environment.
+Kivy is a Python package, and you can install it and any other packages via PyCharm. First, create a new PyCharm project and select the previously configured interpreter, NOT a virtual environment.
 
 ![Select Previously configured interpreter in the new project window](https://github.com/CP1404/Starter/blob/master/images/Python-Windows-Install-3-Project-1.png)  
 
@@ -70,8 +71,11 @@ Click the dots ("meatball menu") to choose a new interpreter and select the Syst
 When your new project loads, you can install the Kivy package as you would any Python package via PyCharm: File > Settings > Project > Interpreter (you should see your current, NON-Virtualenv! system interpreter), then click the + button, search for and install "Kivy").  
 ![Install Kivy package in the Settings window](https://github.com/CP1404/Starter/blob/master/images/Python-Windows-Install-5-Kivy-Package.png)
 
+Note: If you know what you're doing using a Virtual Environment, you are welcome to use one. The reason it is suggested to use the system interpreter instead of a virtualenv is due to students not understanding what venvs are and then not being able to access packages they installed. (Did you like how we used 3 different ways of referring to virtual environments in this paragraph?)
 
-Add KV language auto-completion and syntax highlighting (PyCharm does not know about KV language by default):
+
+Add KV language auto-completion and syntax highlighting. This is needed because PyCharm does not know about KV language by default:
+
 * Download this file https://github.com/Zen-CODE/kivybits/blob/master/IDE/PyCharm_kv_completion.jar?raw=true
 * On PyCharm’s File menu, import the settings: File > Manage IDE Settings > Import Settings... or File > Import (depending on your OS)
 * Select the .jar file you just downloaded and click OK on the dialog with file types ticked.
@@ -108,8 +112,7 @@ Enter your new account details when asked in PyCharm installation/setup.
 
 ## Kivy:
 
-First, create a new project - the Windows instructions above are similar enough to help you.  
-Make sure that you select **System Interpreter**, NOT a virtual environment, and choose the newly-installed Python 3.9+.  
+The Windows instructions above are similar enough to help you.  
 
 Install Kivy as you would any Python package via PyCharm: Preferences > Project > Interpreter (you should see your current, NON-Virtualenv! system interpreter), then click the + button, search for and install "Kivy").  
 Note: If you incorrectly selected a Virtualenv (venv, Virtual Environment) when you setup your project, then you must change your project to use the system interpreter, and select Python 3.9+, before installing Kivy. If you use a Virtualenv, then you need to install all packages again for each new project... and you don't want to do that.
