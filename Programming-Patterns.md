@@ -309,13 +309,13 @@ Note that you do not need else/elif after a return.
 
 ### Finding
 
-    function find(needle)
-        for each item in items
+    function find(needle, haystack)
+        for each item in haystack
             if item == needle (or however we compare to find the needle in the haystack)
-                return result, or set value and break
+                return item (or whatever is meant to happen)
         return None (since we did not find it)
 
-(note no need for else or continue, it will move to the next item)
+There's no need for `else` or `continue` since the loop will move to the next item.
 
 ### Filtering
 
@@ -325,7 +325,7 @@ Note that you do not need else/elif after a return.
         if item matches what we want
             add item to filtered_items
 
-(note no need for else or continue, it will move to the next item)
+There's no need for `else` or `continue` since the loop will move to the next item.
 
 Note that Python (and many languages) have neat shortcuts for filtering, e.g., using *list comprehensions*:
 
