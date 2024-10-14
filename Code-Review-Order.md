@@ -1,9 +1,9 @@
-This list is subject to change as more students submit their usernames.  
-If you are not listed here, please check what your lecturer has asked you to do and do that now.  
-For 2024 TR3, students at all campuses (JCUA, JCUB, JCUS) must [submit their username via this Google form](https://forms.gle/sL8Qtic7dqpigWkK8).  
-Only submit this once.  
-If your username is not on this page, submit the form now. You will later be added to the "Group B" list, after other late students have submitted their name. This list will only be updated once per week. If your name is not on the list when you need to do your pull request code review then you cannot get marks for the code review component of the practical. You have not followed the requirements as instructed.  
-Late? [Submit your username via this Google form now](https://forms.gle/sL8Qtic7dqpigWkK8).  
+Here are the code review order requirements for CP1404 practicals 5-10. Please ensure you correctly @mention the correct person. If you do not do this accurately, it will not work and you will not be marked correct. The username you mention will become a link to that student's GitHub profile if you do it correctly. Check this.
+
+**Late?**  
+If your username is not on this page: [Submit your username via this Google form now](https://forms.gle/sL8Qtic7dqpigWkK8).  
+You will later be added to the "Group B" list, after other late students have submitted their name.  
+The group B list will only be updated once per week. If your name is not on the list when you need to do your pull request code review then you cannot get marks for the code review component of the practical. You have not followed the requirements as requested.  
 
 # Group A
 
