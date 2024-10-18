@@ -789,4 +789,32 @@ triciajune12         mentions:  joyal-thomas
 
 # Group B
 
-This list will be updated as more students complete the form.  
+This list will be updated as more students complete the form. It will not update immediately, but about once per week during the rest of the subject.    
+
+## Prac 5
+
+```
+Dadlox              mentions:  PenguinCaptain
+St3v3n1320          mentions:  Dadlox
+Gurjas-R            mentions:  St3v3n1320
+MoeKhant7711        mentions:  Gurjas-R
+GeorgRPearce        mentions:  MoeKhant7711
+kaungshankham       mentions:  GeorgRPearce
+soeyadanaraung      mentions:  kaungshankham
+Jordan-Lam-wai-kiat mentions:  soeyadanaraung
+Chenxi219           mentions:  Jordan-Lam-wai-kiat
+Kailing09           mentions:  Chenxi219
+Farhan394826        mentions:  Kailing09
+Tarekrahaman931     mentions:  Farhan394826
+Guy-Kitoro          mentions:  Tarekrahaman931
+MuhtasimFerdaus     mentions:  Guy-Kitoro
+SilverICT           mentions:  MuhtasimFerdaus
+jaskaranbirsingh    mentions:  SilverICT
+Kamsiokwu           mentions:  jaskaranbirsingh
+KaungKhantKyaw1st   mentions:  Kamsiokwu
+JoyalJoyJcu         mentions:  KaungKhantKyaw1st
+AKM1117             mentions:  JoyalJoyJcu
+Matthew-Samaniego   mentions:  AKM1117
+KaungKhantKyaw1st   mentions:  Matthew-Samaniego
+PenguinCaptain      mentions:  KaungKhantKyaw1st
+```
