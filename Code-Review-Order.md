@@ -818,3 +818,38 @@ Matthew-Samaniego   mentions:  AKM1117
 KaungKhantKyaw1st   mentions:  Matthew-Samaniego
 PenguinCaptain      mentions:  KaungKhantKyaw1st
 ```
+
+## Prac 6
+
+```
+Dadlox              mentions:  BraedonRoss
+St3v3n1320          mentions:  AksaSusanAlias
+Gurjas-R            mentions:  Dadlox
+MoeKhant7711        mentions:  St3v3n1320
+GeorgRPearce        mentions:  Gurjas-R
+kaungshankham       mentions:  MoeKhant7711
+soeyadanaraung      mentions:  GeorgRPearce
+Jordan-Lam-wai-kiat mentions:  kaungshankham
+Chenxi219           mentions:  soeyadanaraung
+Kailing09           mentions:  Jordan-Lam-wai-kiat
+Farhan394826        mentions:  Chenxi219
+Tarekrahaman931     mentions:  Kailing09
+Guy-Kitoro          mentions:  Farhan394826
+MuhtasimFerdaus     mentions:  Tarekrahaman931
+SilverICT           mentions:  Guy-Kitoro
+jaskaranbirsingh    mentions:  MuhtasimFerdaus
+Kamsiokwu           mentions:  SilverICT
+KaungKhantKyaw1st   mentions:  jaskaranbirsingh
+JoyalJoyJcu         mentions:  Kamsiokwu
+AKM1117             mentions:  KaungKhantKyaw1st
+Matthew-Samaniego   mentions:  JoyalJoyJcu
+KaungKhantKyaw1st   mentions:  AKM1117
+PenguinCaptain      mentions:  Matthew-Samaniego
+phuongnam2709       mentions:  KaungKhantKyaw1st
+melandohubi         mentions:  PenguinCaptain
+JoeJCU              mentions:  phuongnam2709
+zhanghanzhi1        mentions:  melandohubi
+Chisel05            mentions:  JoeJCU
+BraedonRoss         mentions:  zhanghanzhi1
+AksaSusanAlias      mentions:  Chisel05
+```
