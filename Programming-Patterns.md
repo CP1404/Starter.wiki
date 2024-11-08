@@ -42,18 +42,18 @@ The examples below use scenarios where you want to print a *result* for a given 
 
 ### if, no else
 Use this if you want to do something when the condition is true, but do nothing when it's false. Like, if it's raining, take an umbrella. You don't need to say "else don't take an umbrella".   
-In this example, we don't want to print anything for the non-exceptional scores, so there's no else.
+In this example, we don't want to print anything for the non-outstanding scores, so there's no else.
     
 ```python
 if score >= 90:
-    print("That's exceptional!")
+    print("That's outstanding!")
 ```
 
 Some beginning programmers use else for no reason, like the following example... This is redundant and never of any value... Don't do it.
 
 ```python
 if score >= 90:
-    print("That's exceptional!")
+    print("That's outstanding!")
 else:
     pass  # Don't do this :( 
 ```
