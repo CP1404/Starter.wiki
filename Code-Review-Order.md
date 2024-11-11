@@ -894,3 +894,129 @@ martinezstyrofoam    mentions:  Sushmoy277
 AyeChanMoe-AlexiaMoe mentions:  Ornysha
 PMNGAMER             mentions:  Moekhant7711
 ```
+
+## Prac 8
+
+```
+Dadlox               mentions:  martinezstyrofoam
+St3v3n1320           mentions:  AyeChanMoe-AlexiaMoe
+Gurjas-R             mentions:  PMNGAMER
+MoeKhant7711         mentions:  PhyoTunPyae115835
+GeorgRPearce         mentions:  Dadlox
+kaungshankham        mentions:  St3v3n1320
+soeyadanaraung       mentions:  Gurjas-R
+Jordan-Lam-wai-kiat  mentions:  MoeKhant7711
+Chenxi219            mentions:  GeorgRPearce
+Kailing09            mentions:  kaungshankham
+Farhan394826         mentions:  soeyadanaraung
+Tarekrahaman931      mentions:  Jordan-Lam-wai-kiat
+Guy-Kitoro           mentions:  Chenxi219
+MuhtasimFerdaus      mentions:  Kailing09
+SilverICT            mentions:  Farhan394826
+jaskaranbirsingh     mentions:  Tarekrahaman931
+Kamsiokwu            mentions:  Guy-Kitoro
+KaungKhantKyaw1st    mentions:  MuhtasimFerdaus
+JoyalJoyJcu          mentions:  SilverICT
+AKM1117              mentions:  jaskaranbirsingh
+Matthew-Samaniego    mentions:  Kamsiokwu
+KaungKhantKyaw1st    mentions:  KaungKhantKyaw1st
+PenguinCaptain       mentions:  JoyalJoyJcu
+phuongnam2709        mentions:  AKM1117
+melandohubi          mentions:  Matthew-Samaniego
+JoeJCU               mentions:  KaungKhantKyaw1st
+zhanghanzhi1         mentions:  PenguinCaptain
+Chisel05             mentions:  phuongnam2709
+BraedonRoss          mentions:  melandohubi
+AksaSusanAlias       mentions:  JoeJCU
+Sushmoy277           mentions:  zhanghanzhi1
+Ornysha              mentions:  Chisel05
+Moekhant7711         mentions:  BraedonRoss
+martinezstyrofoam    mentions:  AksaSusanAlias
+AyeChanMoe-AlexiaMoe mentions:  Sushmoy277
+PMNGAMER             mentions:  Ornysha
+PhyoTunPyae115835    mentions:  Moekhant7711
+```
+
+## Prac 9
+
+```
+Dadlox               mentions:  Moekhant7711
+St3v3n1320           mentions:  martinezstyrofoam
+Gurjas-R             mentions:  AyeChanMoe-AlexiaMoe
+MoeKhant7711         mentions:  PMNGAMER
+GeorgRPearce         mentions:  PhyoTunPyae115835
+kaungshankham        mentions:  Dadlox
+soeyadanaraung       mentions:  St3v3n1320
+Jordan-Lam-wai-kiat  mentions:  Gurjas-R
+Chenxi219            mentions:  MoeKhant7711
+Kailing09            mentions:  GeorgRPearce
+Farhan394826         mentions:  kaungshankham
+Tarekrahaman931      mentions:  soeyadanaraung
+Guy-Kitoro           mentions:  Jordan-Lam-wai-kiat
+MuhtasimFerdaus      mentions:  Chenxi219
+SilverICT            mentions:  Kailing09
+jaskaranbirsingh     mentions:  Farhan394826
+Kamsiokwu            mentions:  Tarekrahaman931
+KaungKhantKyaw1st    mentions:  Guy-Kitoro
+JoyalJoyJcu          mentions:  MuhtasimFerdaus
+AKM1117              mentions:  SilverICT
+Matthew-Samaniego    mentions:  jaskaranbirsingh
+KaungKhantKyaw1st    mentions:  Kamsiokwu
+PenguinCaptain       mentions:  KaungKhantKyaw1st
+phuongnam2709        mentions:  JoyalJoyJcu
+melandohubi          mentions:  AKM1117
+JoeJCU               mentions:  Matthew-Samaniego
+zhanghanzhi1         mentions:  KaungKhantKyaw1st
+Chisel05             mentions:  PenguinCaptain
+BraedonRoss          mentions:  phuongnam2709
+AksaSusanAlias       mentions:  melandohubi
+Sushmoy277           mentions:  JoeJCU
+Ornysha              mentions:  zhanghanzhi1
+Moekhant7711         mentions:  Chisel05
+martinezstyrofoam    mentions:  BraedonRoss
+AyeChanMoe-AlexiaMoe mentions:  AksaSusanAlias
+PMNGAMER             mentions:  Sushmoy277
+PhyoTunPyae115835    mentions:  Ornysha
+```
+
+## Prac 10
+
+```
+Dadlox               mentions:  Ornysha
+St3v3n1320           mentions:  Moekhant7711
+Gurjas-R             mentions:  martinezstyrofoam
+MoeKhant7711         mentions:  AyeChanMoe-AlexiaMoe
+GeorgRPearce         mentions:  PMNGAMER
+kaungshankham        mentions:  PhyoTunPyae115835
+soeyadanaraung       mentions:  Dadlox
+Jordan-Lam-wai-kiat  mentions:  St3v3n1320
+Chenxi219            mentions:  Gurjas-R
+Kailing09            mentions:  MoeKhant7711
+Farhan394826         mentions:  GeorgRPearce
+Tarekrahaman931      mentions:  kaungshankham
+Guy-Kitoro           mentions:  soeyadanaraung
+MuhtasimFerdaus      mentions:  Jordan-Lam-wai-kiat
+SilverICT            mentions:  Chenxi219
+jaskaranbirsingh     mentions:  Kailing09
+Kamsiokwu            mentions:  Farhan394826
+KaungKhantKyaw1st    mentions:  Tarekrahaman931
+JoyalJoyJcu          mentions:  Guy-Kitoro
+AKM1117              mentions:  MuhtasimFerdaus
+Matthew-Samaniego    mentions:  SilverICT
+KaungKhantKyaw1st    mentions:  jaskaranbirsingh
+PenguinCaptain       mentions:  Kamsiokwu
+phuongnam2709        mentions:  KaungKhantKyaw1st
+melandohubi          mentions:  JoyalJoyJcu
+JoeJCU               mentions:  AKM1117
+zhanghanzhi1         mentions:  Matthew-Samaniego
+Chisel05             mentions:  KaungKhantKyaw1st
+BraedonRoss          mentions:  PenguinCaptain
+AksaSusanAlias       mentions:  phuongnam2709
+Sushmoy277           mentions:  melandohubi
+Ornysha              mentions:  JoeJCU
+Moekhant7711         mentions:  zhanghanzhi1
+martinezstyrofoam    mentions:  Chisel05
+AyeChanMoe-AlexiaMoe mentions:  BraedonRoss
+PMNGAMER             mentions:  AksaSusanAlias
+PhyoTunPyae115835    mentions:  Sushmoy277
+```
