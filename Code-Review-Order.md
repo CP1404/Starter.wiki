@@ -70,8 +70,7 @@ eslezer          mentions:  chenshen0623
 phuctran1806     mentions:  eslezer
 kyaesinmoehtet   mentions:  phuctran1806
 ratha21          mentions:  kyaesinmoehtet
-phuctran1806     mentions:  ratha21
-jc955806         mentions:  phuctran1806
+jc955806         mentions:  ratha21
 minthaw-phyo     mentions:  jc955806
 chidaya1185      mentions:  minthaw-phyo
 sinder38         mentions:  chidaya1185
