@@ -89,6 +89,13 @@ input_file = open('places.csv', 'r')
 
 * Don't create *maintenance burdens* with your comments. The above example has the actual filename in the code, so you'd have to change *both* the code *and* the comment if the filename changed.
 
+* Don't format comments in aligned blocks as this is a maintenance burden. Auto-formatting like PyCharm offers will change this, so you'll have to fix it again... and again. E.g., don't do this:
+
+```
+code       # comment
+more code  # more comments
+```
+
 # References
 
 In IT@JCU, we follow the official standards and conventions. Here are some useful references for Python style conventions, as expected in our subjects (PEP = Python Enhancement Proposal).  
