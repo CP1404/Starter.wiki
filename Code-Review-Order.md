@@ -463,6 +463,8 @@ UgyenChophel04     mentions:  MinKhantKyawFreddy
 LIN14263           mentions:  UgyenChophel04
 BuiTranDoan        mentions:  LIN14263
 PanHsuMyat         mentions:  BuiTranDoan
+sijanbhai mentions:  njeri23
+njeri23   mentions:  sijanbhai
 ```
 
 ## Prac 6
@@ -478,4 +480,74 @@ UgyenChophel04     mentions:  HeinHtetAung-123
 LIN14263           mentions:  MinKhantKyawFreddy
 BuiTranDoan        mentions:  UgyenChophel04
 PanHsuMyat         mentions:  LIN14263
+sijanbhai mentions:  njeri23
+njeri23   mentions:  sijanbhai
+```
+
+## Prac 7
+
+```
+Zaharuddin         mentions:  PanHsuMyat
+JiangJinsong       mentions:  sijanbhai
+jc970959           mentions:  njeri23
+MannimMond811      mentions:  Zaharuddin
+HeinHtetAung-123   mentions:  JiangJinsong
+MinKhantKyawFreddy mentions:  jc970959
+UgyenChophel04     mentions:  MannimMond811
+LIN14263           mentions:  HeinHtetAung-123
+BuiTranDoan        mentions:  MinKhantKyawFreddy
+PanHsuMyat         mentions:  UgyenChophel04
+sijanbhai          mentions:  LIN14263
+njeri23            mentions:  BuiTranDoan
+```
+
+## Prac 8
+
+```
+Zaharuddin         mentions:  BuiTranDoan
+JiangJinsong       mentions:  PanHsuMyat
+jc970959           mentions:  sijanbhai
+MannimMond811      mentions:  njeri23
+HeinHtetAung-123   mentions:  Zaharuddin
+MinKhantKyawFreddy mentions:  JiangJinsong
+UgyenChophel04     mentions:  jc970959
+LIN14263           mentions:  MannimMond811
+BuiTranDoan        mentions:  HeinHtetAung-123
+PanHsuMyat         mentions:  MinKhantKyawFreddy
+sijanbhai          mentions:  UgyenChophel04
+njeri23            mentions:  LIN14263
+```
+
+## Prac 9
+
+```
+Zaharuddin         mentions:  LIN14263
+JiangJinsong       mentions:  BuiTranDoan
+jc970959           mentions:  PanHsuMyat
+MannimMond811      mentions:  sijanbhai
+HeinHtetAung-123   mentions:  njeri23
+MinKhantKyawFreddy mentions:  Zaharuddin
+UgyenChophel04     mentions:  JiangJinsong
+LIN14263           mentions:  jc970959
+BuiTranDoan        mentions:  MannimMond811
+PanHsuMyat         mentions:  HeinHtetAung-123
+sijanbhai          mentions:  MinKhantKyawFreddy
+njeri23            mentions:  UgyenChophel04
+```
+
+## Prac 10
+
+```
+Zaharuddin         mentions:  UgyenChophel04
+JiangJinsong       mentions:  LIN14263
+jc970959           mentions:  BuiTranDoan
+MannimMond811      mentions:  PanHsuMyat
+HeinHtetAung-123   mentions:  sijanbhai
+MinKhantKyawFreddy mentions:  njeri23
+UgyenChophel04     mentions:  Zaharuddin
+LIN14263           mentions:  JiangJinsong
+BuiTranDoan        mentions:  jc970959
+PanHsuMyat         mentions:  MannimMond811
+sijanbhai          mentions:  HeinHtetAung-123
+njeri23            mentions:  MinKhantKyawFreddy
 ```
