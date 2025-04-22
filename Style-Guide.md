@@ -1,5 +1,9 @@
 This is the style guide for Python programming in IT@JCU, particularly the subjects CP1401 and CP1404 - Programming 1 and 2. It is based on [Python's PEP8 standard](https://www.python.org/dev/peps/pep-0008)
 
+Here's how you should think about this.  
+Most software companies and open-source projects have style guides that their developers are required to follow. If you were to get a job writing Ruby code for AirBnB, you would be expected to follow [their style guide](https://github.com/airbnb/ruby). You might work on open-source project Home Assistant in your spare time, and you'd need to follow the [Home Assistant style guide](https://developers.home-assistant.io/docs/development_guidelines/). Then, you might get a promotion and work at Google, where... they have [their own style guides](https://google.github.io/styleguide/).  
+So, you will need to learn to follow a style guide. In CP1401 and CP1404, this is our style guide and you are required to follow it.
+
 # Identifier Naming
 
 The main guideline for good identifier naming is that **100% of the identifiers in a program should be meaningful**.  
