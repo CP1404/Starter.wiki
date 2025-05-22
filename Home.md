@@ -1,6 +1,6 @@
 # Programming Guides for IT@JCU
 
-Created for Python-based subjects: CP1401/CP5639, CP1404/CP5632 (but relevant to most programming languages).
+These guides have been created for Python-based subjects at James Cook University: CP1401/CP5639 and CP1404 but will be relevant to most programming languages.
 
 One student of CP1401 had this to say about the value of these guides:
 
