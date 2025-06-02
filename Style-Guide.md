@@ -25,6 +25,7 @@ Following these conventions means any Python programmer reading your code knows 
 ## Best-practice suggestions:
 - Use words from the **problem domain**. If the question/problem uses a term like "tax rate", then `tax_rate` is probably a good variable name. If the problem states that you need to determine a grade, then `determine_grade` would probably be a good choice for a function.
 - Don't use abbreviations (What is `atm`?). `item_num` is not acceptable for "item number". Saving a few characters by abbreviation is not a goal; clarity and readability are goals.
+- Sometimes a small word can be left out; sometimes leaving it in makes a name more readable; the extra text is not a problem. `distance_in_miles` is better than `distance_miles` because it sounds better when you read it and think about it. `calculate_average()` is good; `calculate_the_average()` is unnecessary; the extra 'the' doesn't help.
 - Avoid names that imply something that isn't true (including: don't reuse names for different things); avoid "disinformation" and inconsistency. E.g., if you use the word "get" to mean "get from input", e.g. `age = get_age()` then don't _also_ use it to mean the thing you got, `get_name = "Monty"` or use the same verb to mean something else, like `bmi = get_bmi(height, weight)` (this should be more like `bmi = calculate_bmi(height, weight)` since we're not "getting").
 - Use pronounceable names (`modymdhms`?)
 - Avoid mental mapping (a = number, b = total). If an identifier name needs a comment to explain it, just improve the name.
