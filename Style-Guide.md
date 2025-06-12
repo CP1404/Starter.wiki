@@ -53,10 +53,16 @@ These are not world or PEP8 standards, but they are **our** style. Follow these 
 * `number_of_x` - to store an integer count of something. `number_of_people`, `number_of_rows`...
 
 # Commenting
-As always, we follow the [official Python styles for comments](https://www.python.org/dev/peps/pep-0008/#id30).
-Comments are to help humans read your code - these should be simple and helpful, written for someone about your own level of understanding. Don't include comments if they don't help.
+
+Commenting is a standard practice done by professionals; it's not just for markers, or busy work, or something only for beginners.
+Comments are to help humans read your code - these should be simple and helpful, written for someone about your own level of understanding.   
+As always, we follow the [official PEP8 Python styles for comments](https://www.python.org/dev/peps/pep-0008/#id30). Here are some further tips and expectations.  
+
+Comments as documentation are expected. Tools like `flake8` and `pylint` will complain about missing docstrings. We are trying to follow best practice and document code completely. If you run testing or coverage tools on undocumented code, they won't pass.  
+Many open source projects require that testing and linting tools pass. So, if your code is not commented properly, you won't be able to submit your code, even if it runs properly.
 
 ## Do
+
 * Add comments for anything that you think would likely be difficult to understand when you or someone else (of about your level) reads it. This is not a substitute for writing good clean code with meaningful variable names. If improving your names means you don't need comments, then do that!  
 Consider the following examples and decide which is easier to understand:
 ```python3
@@ -72,40 +78,80 @@ area = 2 * math.pi * radius
 area = calculate_circle_area(radius)
 ```
 
-* Write comments in the *imperative voice* (same as commit messages). E.g. `# Calculate chance of rain` not `# Calculates chance of rain`. 
+* Write comments in the *imperative mood* (same as commit messages). E.g., `# Calculate chance of rain` not `# Calculates chance of rain`. 
 
 * Remove old commented-out code when you're finished with it.
 
-* Put # inline comments above the code they refer to.  
-End-of-line comments are only acceptable if they are short and should not extend off to the right too far - put them above the line if they do. Again, it's about readability. Horizontal scrolling is not good.
+* Put # block comments above the code they refer to.  
+End-of-line comments are only acceptable if they are short and and don't extend off to the right too far - put them above the line if they do. Again, it's about readability. Horizontal scrolling is not good.
 
-* Write function comments at a general level, e.g. a function docstring that says how `main` will use the function is not appropriate. What if we want to use the function in a different way?
+* Write function comments at a general level. E.g., a function docstring that says how `main` will use that function is not appropriate. What if we want to use the function in a different way?
+
+* Comments about expected data or content outside your code, including library or API calls, can be helpful. E.g., if you load a file, the contents and format of that file are not in the code, but the reader needs to understand. A comment about the format or explanation of how you're processing data can be helpful. Good examples:
+
+```python3
+    column += 4  # Skip to next subject (4 pieces of data per assessment)
+
+    def reduce_data_to_days(data):
+        """Reduce all data to list of one aggregate entry per day."""
+        # data elements look like: [date, total_output, power, time]
+        day_data = []
+        current_date, total_output, peak_power, peak_time = data[0]
+
+    def print_for_pvoutput(day_data):
+        """Print output from nested list in pvoutput.org CSV format."""
+        # CSV sample data and format:
+        # 2011-05-27,13.836,,,2700,11:05
+        # date(yyyy-mm-dd),output(kwh),,,peak_power(w),time(HH:mm)
+        for single_day_data in day_data:
+            print("{},{},,,{},{}".format(*single_day_data))
+
+```
+
+* For larger programs and functions, comments can be like section headings. E.g., 
+
+```python3
+    # Make Slack API connection
+    ssl_context = ssl.create_default_context()
+    ssl_context.verify_mode = ssl.CERT_NONE
+    client = WebClient(token=SLACK_AUTH_TOKEN, ssl=ssl_context)
+
+    # Enable rate limited error retries (https://slack.dev/python-slack-sdk/web/index.html#retryhandler)
+    rate_limit_handler = RateLimitErrorRetryHandler(max_retry_count=1)
+    client.retry_handlers.append(rate_limit_handler)
+
+    # Get all students and subjects they do
+    student_details, all_subjects = get_student_data(STUDENT_FILE)
+```
 
 ## Don't
-* `"This function will..."` or similar is always redundant. 
 
-* Don't add comments that are completely obvious. These are considered "noise" because they make your code _harder_ to read. You're not writing a tutorial. E.g. `# initialise variables`, `# import statements`... say nothing useful.
-If your code has good names, it's probably already *self-documenting* and doesn't need commenting.  
+* `"This function will..."` or similar is always redundant. 
+Instead of: `This function calculates the area of a circle`, write `Calculate area of a circle.`
+
+* Avoid "noise" comments. Don't include comments unless they are helpful.  
+Don't add comments that are completely obvious. These are considered "noise" because they make your code _harder_ to read. You're not writing a tutorial. E.g., `# initialise variables`, `# import modules`... say nothing useful.
+If your code has good names and is well-structured, then these sorts of comments don't help.
 Consider the following example. What does the comment add that's not already said by the code?... Nothing. 
 ```python3
-# Opens 'places.csv' file for reading
+# Open 'places.csv' file for reading
 input_file = open('places.csv', 'r')
 ```
 
-* Don't create *maintenance burdens* with your comments. The above example has the actual filename in the code, so you'd have to change *both* the code *and* the comment if the filename changed.
+* Don't create *maintenance burdens* with your comments. The above example has the filename in the code, so you'd have to change *both* the code *and* the comment if the filename changed.
 
 * Don't format comments in aligned blocks as this is a maintenance burden. Auto-formatting like PyCharm offers will change this, so you'll have to fix it again... and again. E.g., don't do this:
 
 ```
-code       # comment
-more code  # more comments
+code       # Comment
+more code  # More comments
 ```
 
 # References
 
-In IT@JCU, we follow the official standards and conventions. Here are some useful references for Python style conventions, as expected in our subjects (PEP = Python Enhancement Proposal).  
+In IT@JCU, we follow the official standards and conventions. Here are some useful references for Python style conventions, as expected in our subjects.  
 
-Where we refer to other style guides or conventions, these are for useful reference and comparison. Anything prescribed by other standards are not necessarily applicable to us.
+Where we refer to other style guides or conventions, these are for useful reference and comparison. Anything prescribed by other standards are not necessarily applicable to us. (PEP = Python Enhancement Proposal)
 
 * [PEP 8 – Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008) - The main standard style guide for Python
 * [PEP 257 for docstrings](https://www.python.org/dev/peps/pep-0257)
