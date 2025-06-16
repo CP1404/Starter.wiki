@@ -72,3 +72,40 @@ Peter-Jones-G1t   mentions:  JDMjcu
 DanielNorman47    mentions:  1Magnesium1
 Persephone0682    mentions:  Peter-Jones-G1t
 ```
+
+Brisbane
+
+## Prac 5
+
+```
+Aadi58          mentions:  SilverICT
+Alex-M-K-Wong   mentions:  Aadi58
+alikramaliziik  mentions:  Alex-M-K-Wong
+armiahmeti      mentions:  alikramaliziik
+Dharshanaprasad mentions:  armiahmeti
+fabian101101    mentions:  Dharshanaprasad
+HKtomtom24      mentions:  fabian101101
+kotha125        mentions:  HKtomtom24
+Mukhamyedali    mentions:  kotha125
+pramitrajl      mentions:  Mukhamyedali
+rubaiyaroma     mentions:  pramitrajl
+SilverICT       mentions:  rubaiyaroma
+```
+
+## Prac 6
+
+```
+Aadi58          mentions:  rubaiyaroma
+Alex-M-K-Wong   mentions:  SilverICT
+alikramaliziik  mentions:  Aadi58
+armiahmeti      mentions:  Alex-M-K-Wong
+Dharshanaprasad mentions:  alikramaliziik
+fabian101101    mentions:  armiahmeti
+HKtomtom24      mentions:  Dharshanaprasad
+kotha125        mentions:  fabian101101
+Mukhamyedali    mentions:  HKtomtom24
+pramitrajl      mentions:  kotha125
+rubaiyaroma     mentions:  Mukhamyedali
+SilverICT       mentions:  pramitrajl
+```
+
