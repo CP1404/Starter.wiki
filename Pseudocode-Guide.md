@@ -188,18 +188,22 @@ Note that we can use "else if" or "otherwise if" but NOT "elif" because that is 
 
 ### Repetition Structures
 
+    # standard while loop
     total = 0
     get price
     while price > 0
         total = total + price
         get price
 
-    for count from 1 to 10
-        print count
-
+    # iterating through existing data
     for each grade in grades
         print grade
 
+    # iterating a number of times where we need the counter / current value
+    for i from 1 to n
+        print i
+
+    # iterating a number of times where we don't need the counter
     repeat n times
         print horizontal line
 
