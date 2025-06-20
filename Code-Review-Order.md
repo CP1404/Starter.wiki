@@ -1,8 +1,8 @@
 Here are the code review order requirements for CP1404 practicals 5-10. Please ensure you correctly @mention the correct person. If you do not do this accurately, it will not work and you will not be marked correct. The username you mention will become a link to that student's GitHub profile if you do it correctly. Check this.
 
 **Late?**  
-If your username is not on this page, you need to submit your username in LearnJCU and contact the subject coordinator by email containing all your details including campus, trimester, subject code, GitHub username.  
-You will later be added to the "Group B" list, after other late students have submitted their name.  
+If your username is not on this page, you need to submit your username in LearnJCU, under Assessment.  
+You will _later_ be added to the "Group B" list, after other late students have submitted their names.  
 The group B list will only be updated once per week. If your name is not on the list when you need to do your pull request code review then you cannot get marks for the code review component of the practical. You have not followed the requirements as requested.  
 
 2025 TR2
@@ -250,4 +250,27 @@ Amy-Ag               mentions:  BaoJiatao
 12qqwd               mentions:  Amy-Ag
 00079-wailinn        mentions:  167bohk
 MannimMond811        mentions:  12qqwd
+```
+
+# Group B (updated once per week only in weeks 5-7)
+
+## Prac 5
+
+```
+Shivptasad150204  mentions:  AmiePhyo
+Naimul16          mentions:  Shivptasad150204
+nir17roy          mentions:  Naimul16
+Jiawei990029      mentions:  nir17roy
+MO-CHONGJIE       mentions:  Jiawei990029
+YoungJCU          mentions:  MO-CHONGJIE
+PMNGAMER          mentions:  YoungJCU
+KaungKhantKyaw1st mentions:  PMNGAMER
+Huojyuan          mentions:  KaungKhantKyaw1st
+oakkar-cm         mentions:  Huojyuan
+HayashiDavid      mentions:  oakkar-cm
+BhoneKhantKyaw04  mentions:  HayashiDavid
+penghanchen       mentions:  BhoneKhantKyaw04
+Changyu-Li021230  mentions:  penghanchen
+NangLaungPhoung02 mentions:  Changyu-Li021230
+AmiePhyo          mentions:  NangLaungPhoung02
 ```
