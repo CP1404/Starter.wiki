@@ -276,3 +276,75 @@ AmiePhyo          mentions:  NangLaungPhoung02
 Chen-Junfei  mentions:  S13863709935
 S13863709935 mentions:  Chen-Junfei
 ```
+
+## Prac 6
+
+```
+Shivptasad150204  mentions:  saikokokyaw
+Naimul16          mentions:  KhantThutTaHan
+nir17roy          mentions:  Shivptasad150204
+Jiawei990029      mentions:  Naimul16
+MO-CHONGJIE       mentions:  nir17roy
+YoungJCU          mentions:  Jiawei990029
+PMNGAMER          mentions:  MO-CHONGJIE
+KaungKhantKyaw1st mentions:  YoungJCU
+Huojyuan          mentions:  PMNGAMER
+oakkar-cm         mentions:  KaungKhantKyaw1st
+HayashiDavid      mentions:  Huojyuan
+BhoneKhantKyaw04  mentions:  oakkar-cm
+penghanchen       mentions:  HayashiDavid
+Changyu-Li021230  mentions:  BhoneKhantKyaw04
+NangLaungPhoung02 mentions:  penghanchen
+AmiePhyo          mentions:  Changyu-Li021230
+S13863709935      mentions:  NangLaungPhoung02
+Chen-Junfei       mentions:  AmiePhyo
+iamjahid25        mentions:  S13863709935
+mukhamyedali      mentions:  Chen-Junfei
+ZhigangQiao       mentions:  iamjahid25
+CaiHangjie        mentions:  mukhamyedali
+NoctisLe          mentions:  ZhigangQiao
+bigdoglover678    mentions:  CaiHangjie
+wangwnag956       mentions:  NoctisLe
+ratha_21          mentions:  bigdoglover678
+YUHAOCHEN-JCU     mentions:  wangwnag956
+ZhihaoTang615     mentions:  ratha_21
+JoyWuST565        mentions:  YUHAOCHEN-JCU
+saikokokyaw       mentions:  ZhihaoTang615
+KhantThutTaHan    mentions:  JoyWuST565
+```
+
+## Prac 7
+
+```
+Shivptasad150204  mentions:  JoyWuST565
+Naimul16          mentions:  saikokokyaw
+nir17roy          mentions:  KhantThutTaHan
+Jiawei990029      mentions:  Shivptasad150204
+MO-CHONGJIE       mentions:  Naimul16
+YoungJCU          mentions:  nir17roy
+PMNGAMER          mentions:  Jiawei990029
+KaungKhantKyaw1st mentions:  MO-CHONGJIE
+Huojyuan          mentions:  YoungJCU
+oakkar-cm         mentions:  PMNGAMER
+HayashiDavid      mentions:  KaungKhantKyaw1st
+BhoneKhantKyaw04  mentions:  Huojyuan
+penghanchen       mentions:  oakkar-cm
+Changyu-Li021230  mentions:  HayashiDavid
+NangLaungPhoung02 mentions:  BhoneKhantKyaw04
+AmiePhyo          mentions:  penghanchen
+S13863709935      mentions:  Changyu-Li021230
+Chen-Junfei       mentions:  NangLaungPhoung02
+iamjahid25        mentions:  AmiePhyo
+mukhamyedali      mentions:  S13863709935
+ZhigangQiao       mentions:  Chen-Junfei
+CaiHangjie        mentions:  iamjahid25
+NoctisLe          mentions:  mukhamyedali
+bigdoglover678    mentions:  ZhigangQiao
+wangwnag956       mentions:  CaiHangjie
+ratha_21          mentions:  NoctisLe
+YUHAOCHEN-JCU     mentions:  bigdoglover678
+ZhihaoTang615     mentions:  wangwnag956
+JoyWuST565        mentions:  ratha_21
+saikokokyaw       mentions:  YUHAOCHEN-JCU
+KhantThutTaHan    mentions:  ZhihaoTang615
+```
