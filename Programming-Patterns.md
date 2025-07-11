@@ -513,6 +513,27 @@ Some good ways to understand function design include asking these questions abou
 * Same as above for if we wanted to write the output to a file instead of display it on the screen... the processing function shouldn't care where the data (input parameters) comes from, or where the results (return values) go, since that's not its job.
 * Functions designed like this are more **testable**. You can write test code that passes in inputs and compares outputs (returned values) to known correct results for those inputs (e.g., using Python's `assert` statement or `doctest` module). You really can't easily "test" functions in any automated way if they get user input or print results.
 
+### Note about functions that populate lists
+
+When you write a function to populate a list, such as a function that loads data from a file or gets user input, create the empty list inside the function. **Do not pass in an empty list** for the function to change.  
+Doing it this way is more common, easier to understand, easier to name, and makes the function more reusable.  
+If you did pass in a list, then you can't use the function without first creating a list.  
+An exception to this would be if you wanted to add to an existing list. However, this is easily overcome by returning a new list and then adding that to your existing list outside the function.  
+So...
+
+#### Do
+
+```python3
+    values = get_values()
+```
+
+#### Don't
+
+```python3
+    values = []
+    get_values(values)
+```
+
 ## Data storage
 Always store data in the best, most correct, format.  
 E.g., if you read a *price* from console or file input, it will initially be a `string`, but you should convert it and store it as a `float`.  
