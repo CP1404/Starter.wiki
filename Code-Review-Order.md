@@ -109,8 +109,75 @@ rubaiyaroma     mentions:  Mukhamyedali
 SilverICT       mentions:  pramitrajl
 ```
 
-Singapore
+## Prac 7
 
+```
+Aadi58          mentions:  pramitrajl
+Alex-M-K-Wong   mentions:  rubaiyaroma
+alikramaliziik  mentions:  SilverICT
+armiahmeti      mentions:  Aadi58
+Dharshanaprasad mentions:  Alex-M-K-Wong
+fabian101101    mentions:  alikramaliziik
+HKtomtom24      mentions:  armiahmeti
+kotha125        mentions:  Dharshanaprasad
+Mukhamyedali    mentions:  fabian101101
+pramitrajl      mentions:  HKtomtom24
+rubaiyaroma     mentions:  kotha125
+SilverICT       mentions:  Mukhamyedali
+```
+
+## Prac 8
+
+```
+Aadi58          mentions:  Mukhamyedali
+Alex-M-K-Wong   mentions:  pramitrajl
+alikramaliziik  mentions:  rubaiyaroma
+armiahmeti      mentions:  SilverICT
+Dharshanaprasad mentions:  Aadi58
+fabian101101    mentions:  Alex-M-K-Wong
+HKtomtom24      mentions:  alikramaliziik
+kotha125        mentions:  armiahmeti
+Mukhamyedali    mentions:  Dharshanaprasad
+pramitrajl      mentions:  fabian101101
+rubaiyaroma     mentions:  HKtomtom24
+SilverICT       mentions:  kotha125
+```
+
+## Prac 9
+
+```
+Aadi58          mentions:  kotha125
+Alex-M-K-Wong   mentions:  Mukhamyedali
+alikramaliziik  mentions:  pramitrajl
+armiahmeti      mentions:  rubaiyaroma
+Dharshanaprasad mentions:  SilverICT
+fabian101101    mentions:  Aadi58
+HKtomtom24      mentions:  Alex-M-K-Wong
+kotha125        mentions:  alikramaliziik
+Mukhamyedali    mentions:  armiahmeti
+pramitrajl      mentions:  Dharshanaprasad
+rubaiyaroma     mentions:  fabian101101
+SilverICT       mentions:  HKtomtom24
+```
+
+## Prac 10
+
+```
+Aadi58          mentions:  HKtomtom24
+Alex-M-K-Wong   mentions:  kotha125
+alikramaliziik  mentions:  Mukhamyedali
+armiahmeti      mentions:  pramitrajl
+Dharshanaprasad mentions:  rubaiyaroma
+fabian101101    mentions:  SilverICT
+HKtomtom24      mentions:  Aadi58
+kotha125        mentions:  Alex-M-K-Wong
+Mukhamyedali    mentions:  alikramaliziik
+pramitrajl      mentions:  armiahmeti
+rubaiyaroma     mentions:  Dharshanaprasad
+SilverICT       mentions:  fabian101101
+```
+
+Singapore
 
 ## Prac 5
 
