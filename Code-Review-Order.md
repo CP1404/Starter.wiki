@@ -73,6 +73,134 @@ DanielNorman47    mentions:  1Magnesium1
 Persephone0682    mentions:  Peter-Jones-G1t
 ```
 
+## Prac 7
+
+```
+JeremyJCU         mentions:  Peter-Jones-G1t
+sphteven          mentions:  DanielNorman47
+haydenw98         mentions:  Persephone0682
+jc463272          mentions:  JeremyJCU
+Mayongjin1404     mentions:  sphteven
+amieneill         mentions:  haydenw98
+kiruba132         mentions:  jc463272
+ron991            mentions:  Mayongjin1404
+MichaelB-G        mentions:  amieneill
+meganwakefield138 mentions:  kiruba132
+EdwardMorse       mentions:  ron991
+Gharma-P          mentions:  MichaelB-G
+SamuelWoodcock    mentions:  meganwakefield138
+AlanWilson112114  mentions:  EdwardMorse
+Sakshi200416      mentions:  Gharma-P
+AT-UNDERMINER     mentions:  SamuelWoodcock
+ThomasEdge0401    mentions:  AlanWilson112114
+Miss-Tired-Ghost  mentions:  Sakshi200416
+sophieherrera     mentions:  AT-UNDERMINER
+jd113131          mentions:  ThomasEdge0401
+jd115406          mentions:  Miss-Tired-Ghost
+ErinMayMassingham mentions:  sophieherrera
+JDMjcu            mentions:  jd113131
+1Magnesium1       mentions:  jd115406
+Peter-Jones-G1t   mentions:  ErinMayMassingham
+DanielNorman47    mentions:  JDMjcu
+Persephone0682    mentions:  1Magnesium1
+```
+
+## Prac 8
+
+```
+JeremyJCU         mentions:  1Magnesium1
+sphteven          mentions:  Peter-Jones-G1t
+haydenw98         mentions:  DanielNorman47
+jc463272          mentions:  Persephone0682
+Mayongjin1404     mentions:  JeremyJCU
+amieneill         mentions:  sphteven
+kiruba132         mentions:  haydenw98
+ron991            mentions:  jc463272
+MichaelB-G        mentions:  Mayongjin1404
+meganwakefield138 mentions:  amieneill
+EdwardMorse       mentions:  kiruba132
+Gharma-P          mentions:  ron991
+SamuelWoodcock    mentions:  MichaelB-G
+AlanWilson112114  mentions:  meganwakefield138
+Sakshi200416      mentions:  EdwardMorse
+AT-UNDERMINER     mentions:  Gharma-P
+ThomasEdge0401    mentions:  SamuelWoodcock
+Miss-Tired-Ghost  mentions:  AlanWilson112114
+sophieherrera     mentions:  Sakshi200416
+jd113131          mentions:  AT-UNDERMINER
+jd115406          mentions:  ThomasEdge0401
+ErinMayMassingham mentions:  Miss-Tired-Ghost
+JDMjcu            mentions:  sophieherrera
+1Magnesium1       mentions:  jd113131
+Peter-Jones-G1t   mentions:  jd115406
+DanielNorman47    mentions:  ErinMayMassingham
+Persephone0682    mentions:  JDMjcu
+```
+
+## Prac 9
+
+```
+JeremyJCU         mentions:  JDMjcu
+sphteven          mentions:  1Magnesium1
+haydenw98         mentions:  Peter-Jones-G1t
+jc463272          mentions:  DanielNorman47
+Mayongjin1404     mentions:  Persephone0682
+amieneill         mentions:  JeremyJCU
+kiruba132         mentions:  sphteven
+ron991            mentions:  haydenw98
+MichaelB-G        mentions:  jc463272
+meganwakefield138 mentions:  Mayongjin1404
+EdwardMorse       mentions:  amieneill
+Gharma-P          mentions:  kiruba132
+SamuelWoodcock    mentions:  ron991
+AlanWilson112114  mentions:  MichaelB-G
+Sakshi200416      mentions:  meganwakefield138
+AT-UNDERMINER     mentions:  EdwardMorse
+ThomasEdge0401    mentions:  Gharma-P
+Miss-Tired-Ghost  mentions:  SamuelWoodcock
+sophieherrera     mentions:  AlanWilson112114
+jd113131          mentions:  Sakshi200416
+jd115406          mentions:  AT-UNDERMINER
+ErinMayMassingham mentions:  ThomasEdge0401
+JDMjcu            mentions:  Miss-Tired-Ghost
+1Magnesium1       mentions:  sophieherrera
+Peter-Jones-G1t   mentions:  jd113131
+DanielNorman47    mentions:  jd115406
+Persephone0682    mentions:  ErinMayMassingham
+```
+
+## Prac 10
+
+```
+JeremyJCU         mentions:  ErinMayMassingham
+sphteven          mentions:  JDMjcu
+haydenw98         mentions:  1Magnesium1
+jc463272          mentions:  Peter-Jones-G1t
+Mayongjin1404     mentions:  DanielNorman47
+amieneill         mentions:  Persephone0682
+kiruba132         mentions:  JeremyJCU
+ron991            mentions:  sphteven
+MichaelB-G        mentions:  haydenw98
+meganwakefield138 mentions:  jc463272
+EdwardMorse       mentions:  Mayongjin1404
+Gharma-P          mentions:  amieneill
+SamuelWoodcock    mentions:  kiruba132
+AlanWilson112114  mentions:  ron991
+Sakshi200416      mentions:  MichaelB-G
+AT-UNDERMINER     mentions:  meganwakefield138
+ThomasEdge0401    mentions:  EdwardMorse
+Miss-Tired-Ghost  mentions:  Gharma-P
+sophieherrera     mentions:  SamuelWoodcock
+jd113131          mentions:  AlanWilson112114
+jd115406          mentions:  Sakshi200416
+ErinMayMassingham mentions:  AT-UNDERMINER
+JDMjcu            mentions:  ThomasEdge0401
+1Magnesium1       mentions:  Miss-Tired-Ghost
+Peter-Jones-G1t   mentions:  sophieherrera
+DanielNorman47    mentions:  jd113131
+Persephone0682    mentions:  jd115406
+```
+
 Brisbane
 
 ## Prac 5
