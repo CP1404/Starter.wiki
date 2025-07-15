@@ -252,6 +252,287 @@ Amy-Ag               mentions:  BaoJiatao
 MannimMond811        mentions:  12qqwd
 ```
 
+## Prac 7
+
+```
+zzc030612            mentions:  12qqwd
+zhuangzhuangchenjcu  mentions:  00079-wailinn
+ZhouYuyang123987     mentions:  MannimMond811
+ZhongSihan           mentions:  zzc030612
+ZhaoYouyang-jd115933 mentions:  zhuangzhuangchenjcu
+zhaofangxunjcu       mentions:  ZhouYuyang123987
+ZHANGJIALELLLLL      mentions:  ZhongSihan
+zh-z-x               mentions:  ZhaoYouyang-jd115933
+ZawLattNaung         mentions:  zhaofangxunjcu
+yy077                mentions:  ZHANGJIALELLLLL
+yutong119            mentions:  zh-z-x
+yunchenli375         mentions:  ZawLattNaung
+YumingGuo666         mentions:  yy077
+yufei-leo            mentions:  yutong119
+YuanXin425           mentions:  yunchenli375
+Yuanbo111            mentions:  YumingGuo666
+Younghoo cheon       mentions:  yufei-leo
+YijieLiScott         mentions:  YuanXin425
+Yangzijing16         mentions:  Yuanbo111
+xiejinyu-jcu         mentions:  Younghoo cheon
+WuJiawei25           mentions:  YijieLiScott
+wintwah-lwin         mentions:  Yangzijing16
+WhiteDarkTarot       mentions:  xiejinyu-jcu
+Wang-Peijie          mentions:  WuJiawei25
+unvde                mentions:  wintwah-lwin
+Sithu223             mentions:  WhiteDarkTarot
+Sin-98               mentions:  Wang-Peijie
+shenshijie666        mentions:  unvde
+ratha21              mentions:  Sithu223
+QingQing1013         mentions:  Sin-98
+PhyoTunPyae115835    mentions:  shenshijie666
+PengPai88            mentions:  ratha21
+Peiqiao-Xin          mentions:  QingQing1013
+nictan11             mentions:  PhyoTunPyae115835
+MyoMinMin-Paing007   mentions:  PengPai88
+Mojun                mentions:  Peiqiao-Xin
+MinThihaKhine        mentions:  nictan11
+lzhpeng              mentions:  MyoMinMin-Paing007
+luchuanjun           mentions:  Mojun
+liushuoming          mentions:  MinThihaKhine
+lisapham05           mentions:  lzhpeng
+lidan-chen           mentions:  luchuanjun
+kyumin7697           mentions:  liushuoming
+kyler123             mentions:  lisapham05
+J14625543            mentions:  lidan-chen
+Isaac-wsh            mentions:  kyumin7697
+Huang-sencai         mentions:  kyler123
+HaziqYusri           mentions:  J14625543
+Harshini14783719     mentions:  Isaac-wsh
+hao-wang7            mentions:  Huang-sencai
+Gimhyunwoo           mentions:  HaziqYusri
+EkaTiuJCU            mentions:  Harshini14783719
+DarwinJo05           mentions:  hao-wang7
+cp1404-askhatov-amir mentions:  Gimhyunwoo
+Chu-Junjie           mentions:  EkaTiuJCU
+CelineAngelina       mentions:  DarwinJo05
+Cailiangzhe          mentions:  cp1404-askhatov-amir
+c-clement23          mentions:  Chu-Junjie
+BaoJiatao            mentions:  CelineAngelina
+Asu-ka520            mentions:  Cailiangzhe
+Amy-Ag               mentions:  c-clement23
+167bohk              mentions:  BaoJiatao
+12qqwd               mentions:  Asu-ka520
+00079-wailinn        mentions:  Amy-Ag
+MannimMond811        mentions:  167bohk
+```
+
+## Prac 8
+
+```
+zzc030612            mentions:  167bohk
+zhuangzhuangchenjcu  mentions:  12qqwd
+ZhouYuyang123987     mentions:  00079-wailinn
+ZhongSihan           mentions:  MannimMond811
+ZhaoYouyang-jd115933 mentions:  zzc030612
+zhaofangxunjcu       mentions:  zhuangzhuangchenjcu
+ZHANGJIALELLLLL      mentions:  ZhouYuyang123987
+zh-z-x               mentions:  ZhongSihan
+ZawLattNaung         mentions:  ZhaoYouyang-jd115933
+yy077                mentions:  zhaofangxunjcu
+yutong119            mentions:  ZHANGJIALELLLLL
+yunchenli375         mentions:  zh-z-x
+YumingGuo666         mentions:  ZawLattNaung
+yufei-leo            mentions:  yy077
+YuanXin425           mentions:  yutong119
+Yuanbo111            mentions:  yunchenli375
+Younghoo cheon       mentions:  YumingGuo666
+YijieLiScott         mentions:  yufei-leo
+Yangzijing16         mentions:  YuanXin425
+xiejinyu-jcu         mentions:  Yuanbo111
+WuJiawei25           mentions:  Younghoo cheon
+wintwah-lwin         mentions:  YijieLiScott
+WhiteDarkTarot       mentions:  Yangzijing16
+Wang-Peijie          mentions:  xiejinyu-jcu
+unvde                mentions:  WuJiawei25
+Sithu223             mentions:  wintwah-lwin
+Sin-98               mentions:  WhiteDarkTarot
+shenshijie666        mentions:  Wang-Peijie
+ratha21              mentions:  unvde
+QingQing1013         mentions:  Sithu223
+PhyoTunPyae115835    mentions:  Sin-98
+PengPai88            mentions:  shenshijie666
+Peiqiao-Xin          mentions:  ratha21
+nictan11             mentions:  QingQing1013
+MyoMinMin-Paing007   mentions:  PhyoTunPyae115835
+Mojun                mentions:  PengPai88
+MinThihaKhine        mentions:  Peiqiao-Xin
+lzhpeng              mentions:  nictan11
+luchuanjun           mentions:  MyoMinMin-Paing007
+liushuoming          mentions:  Mojun
+lisapham05           mentions:  MinThihaKhine
+lidan-chen           mentions:  lzhpeng
+kyumin7697           mentions:  luchuanjun
+kyler123             mentions:  liushuoming
+J14625543            mentions:  lisapham05
+Isaac-wsh            mentions:  lidan-chen
+Huang-sencai         mentions:  kyumin7697
+HaziqYusri           mentions:  kyler123
+Harshini14783719     mentions:  J14625543
+hao-wang7            mentions:  Isaac-wsh
+Gimhyunwoo           mentions:  Huang-sencai
+EkaTiuJCU            mentions:  HaziqYusri
+DarwinJo05           mentions:  Harshini14783719
+cp1404-askhatov-amir mentions:  hao-wang7
+Chu-Junjie           mentions:  Gimhyunwoo
+CelineAngelina       mentions:  EkaTiuJCU
+Cailiangzhe          mentions:  DarwinJo05
+c-clement23          mentions:  cp1404-askhatov-amir
+BaoJiatao            mentions:  Chu-Junjie
+Asu-ka520            mentions:  CelineAngelina
+Amy-Ag               mentions:  Cailiangzhe
+167bohk              mentions:  c-clement23
+12qqwd               mentions:  BaoJiatao
+00079-wailinn        mentions:  Asu-ka520
+MannimMond811        mentions:  Amy-Ag
+```
+
+## Prac 9
+
+```
+zzc030612            mentions:  Amy-Ag
+zhuangzhuangchenjcu  mentions:  167bohk
+ZhouYuyang123987     mentions:  12qqwd
+ZhongSihan           mentions:  00079-wailinn
+ZhaoYouyang-jd115933 mentions:  MannimMond811
+zhaofangxunjcu       mentions:  zzc030612
+ZHANGJIALELLLLL      mentions:  zhuangzhuangchenjcu
+zh-z-x               mentions:  ZhouYuyang123987
+ZawLattNaung         mentions:  ZhongSihan
+yy077                mentions:  ZhaoYouyang-jd115933
+yutong119            mentions:  zhaofangxunjcu
+yunchenli375         mentions:  ZHANGJIALELLLLL
+YumingGuo666         mentions:  zh-z-x
+yufei-leo            mentions:  ZawLattNaung
+YuanXin425           mentions:  yy077
+Yuanbo111            mentions:  yutong119
+Younghoo cheon       mentions:  yunchenli375
+YijieLiScott         mentions:  YumingGuo666
+Yangzijing16         mentions:  yufei-leo
+xiejinyu-jcu         mentions:  YuanXin425
+WuJiawei25           mentions:  Yuanbo111
+wintwah-lwin         mentions:  Younghoo cheon
+WhiteDarkTarot       mentions:  YijieLiScott
+Wang-Peijie          mentions:  Yangzijing16
+unvde                mentions:  xiejinyu-jcu
+Sithu223             mentions:  WuJiawei25
+Sin-98               mentions:  wintwah-lwin
+shenshijie666        mentions:  WhiteDarkTarot
+ratha21              mentions:  Wang-Peijie
+QingQing1013         mentions:  unvde
+PhyoTunPyae115835    mentions:  Sithu223
+PengPai88            mentions:  Sin-98
+Peiqiao-Xin          mentions:  shenshijie666
+nictan11             mentions:  ratha21
+MyoMinMin-Paing007   mentions:  QingQing1013
+Mojun                mentions:  PhyoTunPyae115835
+MinThihaKhine        mentions:  PengPai88
+lzhpeng              mentions:  Peiqiao-Xin
+luchuanjun           mentions:  nictan11
+liushuoming          mentions:  MyoMinMin-Paing007
+lisapham05           mentions:  Mojun
+lidan-chen           mentions:  MinThihaKhine
+kyumin7697           mentions:  lzhpeng
+kyler123             mentions:  luchuanjun
+J14625543            mentions:  liushuoming
+Isaac-wsh            mentions:  lisapham05
+Huang-sencai         mentions:  lidan-chen
+HaziqYusri           mentions:  kyumin7697
+Harshini14783719     mentions:  kyler123
+hao-wang7            mentions:  J14625543
+Gimhyunwoo           mentions:  Isaac-wsh
+EkaTiuJCU            mentions:  Huang-sencai
+DarwinJo05           mentions:  HaziqYusri
+cp1404-askhatov-amir mentions:  Harshini14783719
+Chu-Junjie           mentions:  hao-wang7
+CelineAngelina       mentions:  Gimhyunwoo
+Cailiangzhe          mentions:  EkaTiuJCU
+c-clement23          mentions:  DarwinJo05
+BaoJiatao            mentions:  cp1404-askhatov-amir
+Asu-ka520            mentions:  Chu-Junjie
+Amy-Ag               mentions:  CelineAngelina
+167bohk              mentions:  Cailiangzhe
+12qqwd               mentions:  c-clement23
+00079-wailinn        mentions:  BaoJiatao
+MannimMond811        mentions:  Asu-ka520
+```
+
+## Prac 10
+
+```
+zzc030612            mentions:  Asu-ka520
+zhuangzhuangchenjcu  mentions:  Amy-Ag
+ZhouYuyang123987     mentions:  167bohk
+ZhongSihan           mentions:  12qqwd
+ZhaoYouyang-jd115933 mentions:  00079-wailinn
+zhaofangxunjcu       mentions:  MannimMond811
+ZHANGJIALELLLLL      mentions:  zzc030612
+zh-z-x               mentions:  zhuangzhuangchenjcu
+ZawLattNaung         mentions:  ZhouYuyang123987
+yy077                mentions:  ZhongSihan
+yutong119            mentions:  ZhaoYouyang-jd115933
+yunchenli375         mentions:  zhaofangxunjcu
+YumingGuo666         mentions:  ZHANGJIALELLLLL
+yufei-leo            mentions:  zh-z-x
+YuanXin425           mentions:  ZawLattNaung
+Yuanbo111            mentions:  yy077
+Younghoo cheon       mentions:  yutong119
+YijieLiScott         mentions:  yunchenli375
+Yangzijing16         mentions:  YumingGuo666
+xiejinyu-jcu         mentions:  yufei-leo
+WuJiawei25           mentions:  YuanXin425
+wintwah-lwin         mentions:  Yuanbo111
+WhiteDarkTarot       mentions:  Younghoo cheon
+Wang-Peijie          mentions:  YijieLiScott
+unvde                mentions:  Yangzijing16
+Sithu223             mentions:  xiejinyu-jcu
+Sin-98               mentions:  WuJiawei25
+shenshijie666        mentions:  wintwah-lwin
+ratha21              mentions:  WhiteDarkTarot
+QingQing1013         mentions:  Wang-Peijie
+PhyoTunPyae115835    mentions:  unvde
+PengPai88            mentions:  Sithu223
+Peiqiao-Xin          mentions:  Sin-98
+nictan11             mentions:  shenshijie666
+MyoMinMin-Paing007   mentions:  ratha21
+Mojun                mentions:  QingQing1013
+MinThihaKhine        mentions:  PhyoTunPyae115835
+lzhpeng              mentions:  PengPai88
+luchuanjun           mentions:  Peiqiao-Xin
+liushuoming          mentions:  nictan11
+lisapham05           mentions:  MyoMinMin-Paing007
+lidan-chen           mentions:  Mojun
+kyumin7697           mentions:  MinThihaKhine
+kyler123             mentions:  lzhpeng
+J14625543            mentions:  luchuanjun
+Isaac-wsh            mentions:  liushuoming
+Huang-sencai         mentions:  lisapham05
+HaziqYusri           mentions:  lidan-chen
+Harshini14783719     mentions:  kyumin7697
+hao-wang7            mentions:  kyler123
+Gimhyunwoo           mentions:  J14625543
+EkaTiuJCU            mentions:  Isaac-wsh
+DarwinJo05           mentions:  Huang-sencai
+cp1404-askhatov-amir mentions:  HaziqYusri
+Chu-Junjie           mentions:  Harshini14783719
+CelineAngelina       mentions:  hao-wang7
+Cailiangzhe          mentions:  Gimhyunwoo
+c-clement23          mentions:  EkaTiuJCU
+BaoJiatao            mentions:  DarwinJo05
+Asu-ka520            mentions:  cp1404-askhatov-amir
+Amy-Ag               mentions:  Chu-Junjie
+167bohk              mentions:  CelineAngelina
+12qqwd               mentions:  Cailiangzhe
+00079-wailinn        mentions:  c-clement23
+MannimMond811        mentions:  BaoJiatao
+```
+
+
 # Group B (updated once per week only in weeks 5-7)
 
 ## Prac 5
