@@ -940,3 +940,11 @@ KhantThutTaHan    mentions:  wangwnag956
 melandohubi       mentions:  ratha_21
 Uting888          mentions:  YUHAOCHEN-JCU
 ```
+
+## Others
+
+The students below need to organise their own code reviews, preferably rotating through other students who did not get their names on this list.
+
+```
+KwokchunYi
+```
