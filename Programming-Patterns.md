@@ -258,7 +258,7 @@ while age < 0:
 print("You are {} years old".format(age))
 ```
 
-### Exception-based error checking
+### Exception-based error checking (CP1404 only; not used in CP1401)
 
 You can't have a 'normal' priming read since it might crash before you get to the condition, so you need your try/except _inside_ a loop that you control.
 
