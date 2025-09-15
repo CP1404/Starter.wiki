@@ -46,26 +46,29 @@ The Windows default location can be hard to find, so I recommend changing this t
 ![Choose a simple folder location for your Python installation](https://github.com/CP1404/Starter/blob/master/images/Python-Windows-Install-2.png)
 
 ## PyCharm:
+
 *After* you have installed Python...  
 
-Currently, JetBrains doesn't accept `my.jcu.edu.au` addresses as proof of student status. If you would like the Pro versions of JetBrains software, you will probably need to provide official documentation, not just your email address: 
+* Download and install PyCharm: https://www.jetbrains.com/pycharm/download/index.html  
+
+If you would like the Pro subscription for JetBrains software:  
+At last check, JetBrains doesn't accept `my.jcu.edu.au` addresses as proof of student status, so you will probably need to provide official documentation, not just your email address.
 
 * Sign up for a free JetBrains account at: https://www.jetbrains.com/shop/eform/students using your JCU email address.
-* Download and install PyCharm: https://www.jetbrains.com/pycharm/download/index.html  
-Enter your new account details when asked in PyCharm installation/setup.
+* Get the Pro subscription using your new account details.
 
 ## Kivy:
 
-Kivy is a Python package, and you can install it and any other packages via PyCharm. First, create a new PyCharm project and select the previously configured interpreter, NOT a virtual environment.  
+Kivy is a Python package, and you can install it and any other packages via PyCharm.  
 
-Note: If you know what you're doing using a Virtual Environment, or are keen to learn, then you are welcome to use one. The reason it is suggested to use the system interpreter instead of a virtualenv is due to students not understanding what venvs are and then not being able to access packages they installed.
+> [!IMPORTANT]
+> You must use the same interpreter for your projects as you install packages in. 
+> If you know what you're doing using a Virtual Environment, or are keen to learn, then you are welcome to use one.  
+> If you always use the existing system interpreter instead of a virtualenv, you may find this easier. 
 
-![Select Previously configured interpreter in the new project window](https://github.com/CP1404/Starter/blob/master/images/Python-Windows-Install-3-Project-1.png)  
-
-Click the dots ("meatball menu") to choose a new interpreter and select the System Interpreter you installed earlier. (This is why it's useful to install Python in a directory you can find.)  
-![Select the System Interpreter you installed](https://github.com/CP1404/Starter/blob/master/images/Python-Windows-Install-4-Project-2.png)
-
-When your new project loads, you can install the Kivy package as you would any Python package via PyCharm: File > Settings > Project > Interpreter (you should see your current system interpreter), then click the + button, search for and install "Kivy").  
+With a PyCharm project open, you can install the Kivy package as you would any Python package via PyCharm:  
+File > Settings > Project > Interpreter (you should see your current interpreter)  
+Click the + button, search for and install "Kivy").  
 ![Install Kivy package in the Settings window](https://github.com/CP1404/Starter/blob/master/images/Python-Windows-Install-5-Kivy-Package.png)
 
 Add KV language auto-completion and syntax highlighting. This is needed because PyCharm does not know about KV language by default:
