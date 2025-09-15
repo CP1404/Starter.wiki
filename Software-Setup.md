@@ -67,9 +67,13 @@ Kivy is a Python package, and you can install it and any other packages via PyCh
 > If you always use the existing system interpreter instead of a virtualenv, you may find this easier. 
 
 With a PyCharm project open, you can install the Kivy package as you would any Python package via PyCharm:  
-File > Settings > Project > Interpreter (you should see your current interpreter)  
-Click the + button, search for and install "Kivy").  
-![Install Kivy package in the Settings window](https://github.com/CP1404/Starter/blob/master/images/Python-Windows-Install-5-Kivy-Package.png)
+
+* Windows: File > Settings > Python > Interpreter  
+Mac: PyCharm > Settings > Python > Interpreter)  
+* Click the + button to install 
+* Search for "Kivy" and click Install Package
+  
+![Install Kivy package in the Settings window](https://github.com/CP1404/Starter/blob/master/images/Python-Install-Kivy-Package.png)
 
 Add KV language auto-completion and syntax highlighting. This is needed because PyCharm does not know about KV language by default:
 
