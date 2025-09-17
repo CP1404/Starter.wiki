@@ -51,11 +51,60 @@ The Windows default location can be hard to find, so I recommend changing this t
 
 * Download and install PyCharm: https://www.jetbrains.com/pycharm/download/index.html  
 
-If you would like the Pro subscription for JetBrains software:  
+**If you would like the Pro subscription for JetBrains software:**  
 At last check, JetBrains doesn't accept `my.jcu.edu.au` addresses as proof of student status, so you will probably need to provide official documentation, not just your email address.
 
 * Sign up for a free JetBrains account at: https://www.jetbrains.com/shop/eform/students using your JCU email address.
 * Get the Pro subscription using your new account details.
+
+### PyCharm Project & Configuration
+
+> [!NOTE]  
+> Your version of PyCharm may look different from our images and instructions below,
+> but hopefully they are close enough for you to follow.
+
+A PyCharm **project** is a folder on the computer that contains Python source code files and related resource files to make your
+program run... but it's more than that.  
+**Always do your coding in files that are part of a project - NOT just individual files you open.**
+
+To make a new PyCharm project, click on **Create New Project** (not notebook) and choose **Pure Python**.  
+PyCharm lets you choose where to store your new project and what interpreter to use.
+
+- the **location** can be changed to any place you have access to. Use a folder that you will be able to find later
+
+- the **interpreter** is the version of Python used to run our code.  
+Select *"Custom environment"* and *"Select existing"* for Python 3.
+
+![New project window - select existing interpreter](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Project-Custom-Environment.png)
+
+To add a source code file to the project:  
+**Right-click** on the project name and select  
+**New > Python File**  
+![New file](https://github.com/CP1404/Starter/blob/master/images/PyCharm-New-Python-File.png)
+
+To **run** a program, **right-click** in the code editor window and select the **run** option.  
+![Run Program](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Run-Right-Click.png)
+
+If you see an underline, move your mouse over it (**but don't click!**) to see what the issue is, and look at the action PyCharm suggests to fix it for you. Example:  
+![Highlight suggestion in PyCharm](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Formatting-Warning.png)
+
+If you don't see underlines for formatting warnings, change the following setting:  
+**File (or PyCharm on Mac) > Settings > Editor > Inspections**  
+Search for "PEP" and select "PEP 8 Coding Style Violation" then change the severity to "Weak Warning" as in this
+screenshot:
+![Inspections settings in PyCharm](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Inspections.png)
+
+> [!WARNING]
+> We love being productive, and we don't want you to waste time, BUT...  
+> We're not just trying to get through this work as quickly as possible. What we really want is to **learn**.  
+> With this in mind, we are purposely choosing NOT to use AI in this subject at all.  
+> So, turn off PyCharm's very handy AI full line completion now.
+
+Open the settings:  
+**File (or PyCharm on Mac) > Settings > Editor > General > Inline Completion**  
+**Untick** "Enable local Full Line completion suggestions"
+
+![PyCharm Full Line completion settings](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Full-Line-Completion.png)
 
 ## Kivy:
 
