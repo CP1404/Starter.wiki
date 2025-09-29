@@ -24,8 +24,7 @@ Following these conventions means any Python programmer reading your code knows 
 
 ## Best-practice suggestions:
 - Use words from the **problem domain**. If the question/problem uses a term like "tax rate", then `tax_rate` is probably a good variable name. If the problem states that you need to determine a grade, then `determine_grade` would probably be a good choice for a function.
-- Don't use abbreviations (What is `atm`?). `item_num` is not acceptable for "item number". Saving a few characters by abbreviation is not a goal; clarity and readability are goals.
-- When there are "world standard" abbreviations like `i` for index, `n` for the number of elements in a set, or `x` for an x-axis coordinate, we're OK with those provided that they suit the context of the program. Since these single-character names have been used in mathematics for hundreds of years, we can safely assume that most readers will understand them.
+- Don't use abbreviations (What is `atm`?). `item_num` is not acceptable for "item number"; `num_items` is harder to understand and sounds silly compared to `number_of_items`. Saving a few characters by abbreviation is not a goal; clarity and readability are goals.
 - Sometimes a small word can be left out; sometimes leaving it in makes a name more readable; the extra text is not a problem. `distance_in_miles` is better than `distance_miles` because it sounds better when you read it and think about it. `calculate_average()` is good; `calculate_the_average()` is unnecessary; the extra 'the' doesn't help.
 - Avoid names that imply something that isn't true (including: don't reuse names for different things); avoid "disinformation" and inconsistency. E.g., if you use the word "get" to mean "get from input", e.g. `age = get_age()` then don't _also_ use it to mean the thing you got, `get_name = "Monty"` or use the same verb to mean something else, like `bmi = get_bmi(height, weight)` (this should be more like `bmi = calculate_bmi(height, weight)` since we're not "getting").
 - Use pronounceable names (`modymdhms`?)
@@ -43,6 +42,18 @@ Following these conventions means any Python programmer reading your code knows 
 - Never use built-in names like `min`, `sum`, `print`, etc. for your own names as this will override the existing names and prevent you from using them. It's also confusing to the reader. This also goes for module names - don't use `os.py` or `random.py` or other names that are existing Python modules.
 - Do not include a variable's type in its name (known as "systems Hungarian notation"). E.g., don't use `name_list` (just `names`) or `str_name` (just `name`).
 - Avoid ambiguous names, including `check`. What does "check" mean? To get something valid? To check an existing value is valid (then it should sound Boolean)? To keep getting something until it's valid? To...? 
+
+### Single-character names?
+
+In general, we like readable unambiguous names like `number_of_stars` and avoid abbreviations.  
+When there are "world standard" abbreviations like `i` for index, `n` for the number of elements in a set, or `x` for an x-axis coordinate, we're OK with those provided that they suit the context of the program. Since these single-character names have been used in mathematics for hundreds of years, we can safely assume that most readers will understand them.
+
+![Mathematics summation showing i, n, x](https://github.com/CP1404/Starter/blob/master/images/summation_n_i_x.svg)
+
+But this is not licence to use terse names!  
+Using `a` for age or `x` for number of chickens is not OK.  
+It's not about blindly following arbitrary rules, but about learning what will work well for an appropriate audience.  
+If in doubt, choose the more descriptive name.
 
 ### Our word choices
 Let's decide on some standards for use within CP1401 and CP1404 (and hopefully other IT@JCU subjects).  
