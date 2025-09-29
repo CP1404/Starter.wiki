@@ -46,10 +46,8 @@ Following these conventions means any Python programmer reading your code knows 
 ### Single-character names?
 
 In general, we like readable unambiguous names like `number_of_stars` and avoid abbreviations.  
-When there are "world standard" abbreviations like `i` for index, `n` for the number of elements in a set, or `x` for an x-axis coordinate, we're OK with those provided that they suit the context of the program. Since these single-character names have been used in mathematics for hundreds of years, we can safely assume that most readers will understand them.
-
-![Mathematics summation showing i, n, x](https://github.com/CP1404/Starter/blob/master/images/summation_n_i_x.svg)
-
+When there are "world standard" abbreviations like `i` for index, `n` for the number of elements in a set, or `x` for an x-axis coordinate, we're OK with those provided that they suit the context of the program. Since these single-character names have been used in mathematics for hundreds of years, we can safely assume that most readers will understand them.  
+<img src="https://github.com/CP1404/Starter/blob/master/images/summation_n_i_x.svg" alt="Mathematics summation showing i, n, x" height="100" style="float:right">  
 But this is not licence to use terse names!  
 Using `a` for age or `x` for number of chickens is not OK.  
 It's not about blindly following arbitrary rules, but about learning what will work well for an appropriate audience.  
