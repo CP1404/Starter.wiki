@@ -855,3 +855,9 @@ HuBohong                 mentions:  Li-Zhengyuan
 KyawZinThant-edu         mentions:  elijahangJCU
 LauTszTsun               mentions:  Li-Haoyao
 ```
+
+# Group B
+
+If your username is not on this page, you need to [submit your username via this Google form](https://forms.gle/eeANnQLUYZHhJRn17).  
+
+Group B will be updated around Thursday.
