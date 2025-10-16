@@ -861,3 +861,13 @@ LauTszTsun               mentions:  Li-Haoyao
 If your username is not on this page, you need to [submit your username via this Google form](https://forms.gle/eeANnQLUYZHhJRn17).  
 
 Group B will be updated around Thursday.
+
+## Prac 5
+
+```
+Sean-lim-8 mentions:  UlasU123
+jsr-2002   mentions:  Sean-lim-8
+Guanyu-Lu  mentions:  jsr-2002
+raaro1     mentions:  Guanyu-Lu
+UlasU123   mentions:  raaro1
+```
