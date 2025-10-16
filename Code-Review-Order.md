@@ -3,7 +3,7 @@ Here are the code review order requirements for CP1404 practicals 5-9. Please en
 ### Late?
 
 If your username is not on this page, you need to [submit your username via this Google form](https://forms.gle/eeANnQLUYZHhJRn17).  
-You will _later_ be added to the "Group B" list, after other late students have submitted their names.  
+You will _later_ be added to the [Group B](https://github.com/CP1404/Starter/wiki/Code-Review-Order#group-b) list, after other late students have submitted their names.  
 The group B list will only be updated once per week. If your name is not on the list when you need to do your pull request code review then you cannot get marks for the code review component of the practical. You have not followed the requirements as requested.  
 
 2025 TR3
