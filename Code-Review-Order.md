@@ -2,9 +2,8 @@ Here are the code review order requirements for CP1404 practicals 5-9. Please en
 
 ### Late?
 
-If your username is not on this page, you need to [submit your username via this Google form](https://forms.gle/eeANnQLUYZHhJRn17).  
-You will _later_ be added to the [Group B](https://github.com/CP1404/Starter/wiki/Code-Review-Order#group-b) list, after other late students have submitted their names.  
-The group B list will only be updated once per week. If your name is not on the list when you need to do your pull request code review then you cannot get marks for the code review component of the practical. You have not followed the requirements as requested.  
+If your username is not on this page, you missed several weeks of opportunity and repeated requests to submit your username.  
+If your name is not on the list when you need to do your pull request code review then you cannot get marks for the code review component of the practical.
 
 2025 TR3
 
@@ -870,4 +869,60 @@ jsr-2002   mentions:  Sean-lim-8
 Guanyu-Lu  mentions:  jsr-2002
 raaro1     mentions:  Guanyu-Lu
 UlasU123   mentions:  raaro1
+```
+
+## Prac 6
+
+```
+Sean-lim-8      mentions:  marysvineeta
+jsr-2002        mentions:  mrmahfuz7013
+Guanyu-Lu       mentions:  Sean-lim-8
+raaro1          mentions:  jsr-2002
+UlasU123        mentions:  Guanyu-Lu
+chidaya1903     mentions:  raaro1
+patiencenjeri99 mentions:  UlasU123
+marysvineeta    mentions:  chidaya1903
+mrmahfuz7013    mentions:  patiencenjeri99
+```
+
+## Prac 7
+
+```
+Sean-lim-8      mentions:  patiencenjeri99
+jsr-2002        mentions:  marysvineeta
+Guanyu-Lu       mentions:  mrmahfuz7013
+raaro1          mentions:  Sean-lim-8
+UlasU123        mentions:  jsr-2002
+chidaya1903     mentions:  Guanyu-Lu
+patiencenjeri99 mentions:  raaro1
+marysvineeta    mentions:  UlasU123
+mrmahfuz7013    mentions:  chidaya1903
+```
+
+## Prac 8
+
+```
+Sean-lim-8      mentions:  chidaya1903
+jsr-2002        mentions:  patiencenjeri99
+Guanyu-Lu       mentions:  marysvineeta
+raaro1          mentions:  mrmahfuz7013
+UlasU123        mentions:  Sean-lim-8
+chidaya1903     mentions:  jsr-2002
+patiencenjeri99 mentions:  Guanyu-Lu
+marysvineeta    mentions:  raaro1
+mrmahfuz7013    mentions:  UlasU123
+```
+
+## Prac 9
+
+```
+Sean-lim-8      mentions:  UlasU123
+jsr-2002        mentions:  chidaya1903
+Guanyu-Lu       mentions:  patiencenjeri99
+raaro1          mentions:  marysvineeta
+UlasU123        mentions:  mrmahfuz7013
+chidaya1903     mentions:  Sean-lim-8
+patiencenjeri99 mentions:  jsr-2002
+marysvineeta    mentions:  Guanyu-Lu
+mrmahfuz7013    mentions:  raaro1
 ```
