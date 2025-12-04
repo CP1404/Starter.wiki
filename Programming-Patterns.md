@@ -167,24 +167,33 @@ Using a while loop and maintaining your own counter (e.g., using a while loop to
 Using a for loop and maintaining your own counter (e.g., iterating through elements in a list and manually using +1 for the index) would also be poor, since for loops can do this for you.  
 
 ### For loops (definite iteration)
-For loops are mostly used when you want to do something with each item in a sequence.   
-In Python, if you want a sequence of numbers, this can be generated with `range`.
-One tip for variable naming... you will _very often_ end up with loops of the form:
+For loops are mostly used when you want to do something with each item in a sequence. Let's consider three common scenarios.
+
+#### Sequence of numbers
+ 
+Sequences of numbers can be generated with `range`.  
+
+    for i in range(10):
+        # do something with i
+
+#### Collection of values
+
+When you have a variable or expression containing items, you could iterate over the range of indexes (`sequence[i]`), but this would be unnecessary and not very 'Pythonic'.  
+We want to use the standard convention:
+
+    for item in sequence:
+        # do something with item
+
+Note that we will _very often_ end up with loops of the form:
 
     for singular in plural:
         ...
 
-Example, `for dog in dogs`, `for number in numbers`, `for book in books`...
-If you find yourself writing something that doesn't match this, you might be in trouble.  
-Example:
+Example, `for dog in dogs`, `for number in numbers`, `for book in books`...  
 
-```python
-names = ["Barry", "Tux", "Ada", "Maggie"]
-for i in names:
-    print(i, " - ")  # WAIT, what's i? A name?!?
-```
+#### Both index and element
 
-In Python, if you need _both_ the index and the element, use the function `enumerate`, e.g.
+Use `enumerate` when you want _both_ the index and the element. Example:  
 
 ```python
 names = ["Barry", "Tux", "Ada", "Maggie"]
