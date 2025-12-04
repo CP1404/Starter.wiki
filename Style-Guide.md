@@ -171,6 +171,20 @@ code       # Comment
 more code  # More comments
 ```
 
+# Code Choices
+
+This Style Guide is mostly focused on naming, commenting, and similar, but you should also take note that we expect you to **"do what we teach"** and its partner, **"do not do what we do not teach"**. This will apply in many ways, but here are some, based on the things we've seen students do... that they should not do.
+
+Use list comprehensions, not `lambda`. 
+See [the official Python tutorial](https://docs.python.org/2/tutorial/datastructures.html#list-comprehensions) that includes:  
+
+`squares = [x**2 for x in range(10)]`
+This is also equivalent to `squares = map(lambda x: x**2, range(10))`, but it’s more concise and readable. 
+
+We prefer "more concise and readable" and so should you.
+
+Similarly, we teach the use of `itemgetter` and `attrgetter` for sorting lists of sequences and lists of objects respectively. You _could_ use `lambda` for this, but it would be slower and less readable. Do not do what you find on random Internet or AI-based searches... do what we teach. Usually, what we teach has been chosen instead of these other things because it's better.  
+In this example, we know that `itemgetter` is more efficient (faster) than `lambda` and it's easier to read and write.
 
 # References
 
