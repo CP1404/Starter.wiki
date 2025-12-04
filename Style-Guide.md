@@ -34,11 +34,12 @@ Following these conventions means any Python programmer reading your code knows 
 - Use **nouns for variables** and **verbs for functions**. E.g., `age = get_age()` (`noun = verb()`). `get_result = result()` is confusing.
 - Use the phrase "This function will..." to help you name functions, e.g., "This function will determine_status()" is a valid sentence, but "This function will status()" is not. 
 - Use the phrase "This variable stores..." to help you name variables, e.g., "This variable stores a `name`" is a valid sentence, but "This variable stores a `get_name`" is not.
-- Use plurals for collections like lists and avoid plurals for singular values. `for child in children` or `for name in names` works, but if we read `names = "Monty"` or `name = ["Monty", "Python"]`, that's confusing. If you iterate over a collection, the naming should usually match the pattern, `for singular in plural`.
+- Use plurals for collections like lists and avoid plurals for singular values. `for child in children` or `for name in names` works, but if we read `names = "Monty"` or `name = ["Monty", "Python"]`, that's confusing. 
+- If you iterate over a collection, the naming should usually match the pattern: `for singular in plural`. If you find yourself writing something that doesn't match the pattern, there is likely a problem. `for i in names` cannot be correct. Either `names` is not an iterable collection of strings, or `i` is a very misleading name for a name.
 - `number_of_` is a good common prefix for variables that represent a number of something. Don't use plurals, like `people`, to store singular values. The "number of people" variable would be better as `number_of_people`. It's unambiguous and no, it's not too long.
 - Boolean variables and functions should be named so conditions are readable and usually start with `is_` or `has_` or similar. E.g., `if is_winner:` is readable, but `if status:` is not.
 - A reasonable way to name dictionaries (aka maps) is the `key_to_value` pattern, e.g., `name_to_phone` or `level_to_reward` (using something like `phones` or `levels` here would imply they are lists/sets/tuples/etc. not dictionaries).
-- There are a number of commonly-used names that you should avoid using for anything else. E.g., `i` is usually an index for a list or similar. `for i in range(n)` makes sense; `for i in children` does not.
+- There are some commonly-used names that you should avoid using for anything else. E.g., `i` is usually an index for a list or similar. `for i in range(n)` makes sense; `for i in children` does not.
 - Never use built-in names like `min`, `sum`, `print`, etc. for your own names as this will override the existing names and prevent you from using them. It's also confusing to the reader. This also goes for module names - don't use `os.py` or `random.py` or other names that are existing Python modules.
 - Do not include a variable's type in its name (known as "systems Hungarian notation"). E.g., don't use `name_list` (just `names`) or `str_name` (just `name`).
 - Avoid ambiguous names, including `check`. What does "check" mean? To get something valid? To check an existing value is valid (then it should sound Boolean)? To keep getting something until it's valid? To...? 
@@ -64,11 +65,11 @@ These are not world or PEP8 standards, but they are **our** style. Follow these 
 
 # Commenting
 
-Commenting is a standard practice done by professionals; it's not just for markers, or busy work, or something only for beginners.
+Commenting is a standard practice done by professionals; it's not just to make the markers happy, or something only for beginners.
 Comments are to help humans read your code - these should be simple and helpful, written for someone about your own level of understanding.   
 As always, we follow the [official PEP8 Python styles for comments](https://www.python.org/dev/peps/pep-0008/#id30). Here are some further tips and expectations.  
 
-Comments as documentation are expected. Tools like `flake8` and `pylint` will complain about missing docstrings. We are trying to follow best practice and document code completely. If you run testing or coverage tools on undocumented code, they won't pass.  
+Comments as documentation are expected. Tools like `flake8` and `pylint` will complain about missing docstrings. We aim to follow best practice and document code completely. If you run testing or coverage tools on undocumented code, they won't pass.  
 Many open source projects require that testing and linting tools pass. So, if your code is not commented properly, you won't be able to submit your code, even if it runs properly.
 
 ## Do
@@ -134,6 +135,19 @@ End-of-line comments are only acceptable if they are short and and don't extend 
     student_details, all_subjects = get_student_data(STUDENT_FILE)
 ```
 
+### Example Docstrings
+
+Sometimes it can be hard to write good docstrings for very simple functions because they just say what the function name says. This is fine, but see if you can add something helpful beyond repeating the function name.  
+Here are some examples of good docstrings for common types of functions. 
+
+"Determine if" is good wording for Boolean-returning functions.
+
+```python3
+def __lt__(self, other):
+    """Determine if this Guitar is considered less than the other object based on year (older is less than younger)."""
+    return self.year < other.year
+```
+
 ## Don't
 
 * `"This function will..."` or similar is always redundant. 
@@ -156,6 +170,7 @@ input_file = open('places.csv', 'r')
 code       # Comment
 more code  # More comments
 ```
+
 
 # References
 
