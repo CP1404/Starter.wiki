@@ -1,4 +1,4 @@
-This is the style guide for Python programming in IT@JCU, particularly the subjects CP1401 and CP1404 - Programming 1 and 2. It is based on [Python's PEP8 standard](https://www.python.org/dev/peps/pep-0008)
+This is the style guide for Python programming in IT@JCU, particularly the subjects CP1401 and CP1404 - Programming 1 and 2. It is based on the starting point of [Python's official PEP 8 standard](https://www.python.org/dev/peps/pep-0008)
 
 Here's how you should think about this.  
 Most software companies and open-source projects have style guides that their developers are required to follow. If you were to get a job writing Ruby code for AirBnB, you would be expected to follow [AirBnB's style guide](https://github.com/airbnb/ruby). You might work on open-source project Home Assistant in your spare time, and you'd need to follow the [Home Assistant style guide](https://developers.home-assistant.io/docs/development_guidelines/). If you didn't follow their guide, your contributions would be rejected until your code was compliant. Then, you might get a promotion and work at Google, where... they have [their own style guides](https://google.github.io/styleguide/).  
@@ -15,10 +15,10 @@ Good naming is also a good habit and attitude to get into for increased code qua
 
 ## Conventions for Python names
 
-- `module_name` or `modulename` depending on readability - use the `_` to separate words especially if leaving it out is confusing
+- `function_name`, `variable_name` (known as snake_case or lowercase_with_underscores)
 - `ClassName` (known as PascalCase or CapWords or upper CamelCase)
-- `function_name`, `variable_name` (lowercase_with_underscores)
 - `CONSTANT_NAME` (all CAPS with underscores)
+- `module_name` or `modulename` depending on readability - use the `_` to separate words especially if leaving it out is confusing ("denisland" could be "den_island" or "denis_land")
 
 Following these conventions means any Python programmer reading your code knows when they see a name like `THIS_THING` it must be a constant, and `ThisThing` must be a class. If they see `ThisThing = 3`, that's just wrong... confusing... takes more work to read and see what's different/wrong.
 
