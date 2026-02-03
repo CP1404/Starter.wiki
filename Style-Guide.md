@@ -15,7 +15,7 @@ Good naming is also a good habit and attitude to get into for increased code qua
 
 ## Conventions for Python names
 
-- `function_name`, `variable_name` (known as snake_case or lowercase_with_underscores)
+- `variable_name`, `function_name` (known as snake_case or lowercase_with_underscores)
 - `ClassName` (known as PascalCase or CapWords or upper CamelCase)
 - `CONSTANT_NAME` (all CAPS with underscores)
 - `module_name` or `modulename` depending on readability - use the `_` to separate words especially if leaving it out is confusing ("denisland" could be "den_island" or "denis_land")
