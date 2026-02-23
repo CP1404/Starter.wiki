@@ -178,8 +178,8 @@ This Style Guide is mostly focused on naming, commenting, and similar, but you s
 Use list comprehensions, not `lambda`. 
 See [the official Python tutorial](https://docs.python.org/2/tutorial/datastructures.html#list-comprehensions) that includes:  
 
-`squares = [x**2 for x in range(10)]`
-This is also equivalent to `squares = map(lambda x: x**2, range(10))`, but it’s more concise and readable. 
+`squares = [x ** 2 for x in range(10)]`
+This is also equivalent to `squares = map(lambda x: x ** 2, range(10))`, but it’s more concise and readable. 
 
 We prefer "more concise and readable" and so should you.
 
