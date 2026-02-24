@@ -51,22 +51,23 @@ Pseudocode needs to be well-indented, well-spaced and be consistent in style, so
 **Bad**
 
     if a     >  B             # poorly spaced
-        print message       # unclear (what kind of message?)
+        print message         # unclear (what kind of message?)
         get x                 # poor variable name
-        if this is "y"        # not explicit
-        vent the gas          # not explicit, not indented 
-        print last message  # is this meant to be inside or outside the if?... we can't know
+        if this is "y"        # not explicit, what is "this"?
+        vent the gas          # not explicit
+      print last message  # is this meant to be inside or outside the if?... we can't be sure
 
 **Good**
 
     if pressure > CRITICAL_PRESSURE
         print critical error message
-        get ventGasChoice
-        if ventGasChoice is "y"
-            ventGas()
-        print farewell message
+        get vent_gas_choice
+        if vent_gas_choice == "y"
+            vent_gas()
+    print farewell message
 
-You must not refer to things that don't exist or use different names for the same thing. **Consistency is required.**
+You must not refer to things that don't exist or use different names for the same thing.  
+**Consistency is required.**
 
 **Bad**
 
@@ -74,7 +75,8 @@ You must not refer to things that don't exist or use different names for the sam
     if choice is 'Q'
         print total
 
-Above, one variable that _might_ be the same is referred to as `choice` and `the user's choice`. A programmer should never have to guess if this is the same or different. Be consistent.  
+Above, one variable that _might_ be the same is referred to as `choice` and `the user's choice`.  
+A programmer should never have to guess if this is the same or different. Be consistent.  
 `total` doesn't exist, so we can't use it. All variables must be introduced appropriately (as is also the case in code).  
 NOTE that some of our examples here are only parts of full pseudocode, so you will see places where we do refer to non-existent names, but this is not a mistake; only an incomplete example to focus on the bit we're concerned with.
 
@@ -82,11 +84,14 @@ NOTE that some of our examples here are only parts of full pseudocode, so you wi
 
     total = 0
     get choice
-    if choice is 'Q'
+    if choice == 'Q'
         print total
 
 
-**Note:** variable names don't have to be in any specific style like camelCase or underscore_case (e.g. "ventGasChoice", "vent gas choice" or "vent_gas_choice" are all fine). This is part of being language independent – there is no fixed or language-related convention. Having said that, you may find it convenient to use the convention for the language you expect to implement in since you can copy and paste into code more easily.
+> [!NOTE] 
+> In pseudocode, variable names do not have to be in any specific style like camelCase or underscore_case (e.g., "ventGasChoice", "vent gas choice" or "vent_gas_choice" are all fine).  
+> This is part of being language independent – there is no fixed or language-related convention.  
+> However, it is convenient to use the convention for the language you expect to implement in since you can copy and paste into code more easily. So, for CP1401 & CP1404, use python_conventions.
 
 ## 4. Concise expression
 
@@ -96,7 +101,7 @@ Pseudocode should be concise. Write instructions as simply as you can without sa
 
     get input from the user and store it in a variable called "value"
     store the number one in a variable called "value"
-    make c equal to the sum of a and b
+    calculate the sum of a and b and store it in c
 
 **Good**
 
@@ -104,7 +109,9 @@ Pseudocode should be concise. Write instructions as simply as you can without sa
     value = 1
     c = a + b
 
-Note that the "good" example looks a lot like code, and that's OK. You don't have to go out of your way to make pseudocode look unlike code. Just be simple, conventional and clear.
+The "Good" example looks a lot like Python code, and that's OK.  
+You don't have to go out of your way to make pseudocode look unlike code.  
+Just be simple, conventional and clear.
 
 ## 5. Parsimony
 
@@ -117,7 +124,6 @@ Pseudocode should solve the problem, but that's it! There should be no superfluo
 
 **Good**
 
-    (check if the train is about to derail and stop it)
     if x < LEFT_BOUND or x > RIGHT_BOUND
         haltTrain()
 
@@ -127,13 +133,17 @@ There should be no instructions that don't achieve anything.
 
     Define the constants
 
-"Define the constants" is bad because the programmer knows she has to define variables! Such a statement adds no information. Statements like the above often occur when software developers work backwards from the code when writing their pseudocode.
+"Define the constants" is bad because the programmer knows she has to define these. Such a statement adds no information. Statements like the above often occur when software developers work backwards from the code when writing their pseudocode. What we would need, are the actual CONSTANT definitions.
+
+**Good**
+
+    TAX_RATE = 0.1
 
 ## 6. Good organisation
 
-Pseudocode should be organised into appropriate functions, as is the case for code. There should be a one-to-one mapping between functions in pseudocode and functions in code. I.e. if _do_something_ is a function in pseudocode, then it should appear as a function in the code, and vice versa.
+Pseudocode should be organised into appropriate functions, as is the case for code. There should be a one-to-one mapping between functions in pseudocode and functions in code. I.e., if `do_something` is a function in pseudocode, then it should appear as a function in the code, and vice versa.
 
-The pseudocode within functions should have the five quality attributes already discussed. Each individual function should be specified separately; the pseudocode for a function should not be written where it is called.
+The pseudocode within functions should have the quality attributes already discussed. Each individual function should be specified separately; the pseudocode for a function should not be written where it is called.  
 When writing pseudocode for functions, make sure to include any parameters (see examples below).
 
 ## Pseudocode Patterns
@@ -148,7 +158,7 @@ If comments are really necessary, write them on their own lines, surrounded by p
     get name
     get age
 
-If you need to get multiple inputs, just put them together on one like:
+If you need to get multiple inputs, you can put them together on one like:
 
     get name, age, salary
 
@@ -162,14 +172,18 @@ If you need to print multiple outputs, just put them together on one like:
 
     print name, salary, bonus
 
-**Note:** it is not necessary to replicate the interface in pseudocode by writing the details. The programmer should have access to that part of the planning, and so will know what the "venting gas message" is. Including large quotes makes pseudocode harder to read.  
-There are no required words, so `print`, `display` or similar are all fine... but be consistent within one program.
+
+> [!NOTE] 
+> It is not necessary to replicate the interface in pseudocode by writing the details.  
+> The programmer should have access to that part of the planning, and so will know what the "venting gas message" is. Including large quotes makes pseudocode harder to read.  
+
+There are no required words, so `print`, `display` or similar are all fine... but be consistent within one program and always follow the style presented here.
 
 ### Arithmetic
 
     gross = hours * rate
     nett = gross – tax
-    average = total / count (use floating point arithmetic)
+    average = total / count
 
 ### Decision Structures
 
@@ -183,8 +197,8 @@ There are no required words, so `print`, `display` or similar are all fine... bu
     else
         print "Just right :)"
 
-Strings like "Too hot!" are short enough that they don't detract from readability, and so can be directly included.
-Note that we can use "else if" or "otherwise if" but NOT "elif" because that is specific to Python and not normal English.
+Strings like "Too hot!" are short enough that they don't detract from readability, and so can be directly included.  
+Note that we can use `else if` but NOT `elif` because that is specific to Python and not normal English.
 
 ### Repetition Structures
 
@@ -214,6 +228,8 @@ Note that we can use "else if" or "otherwise if" but NOT "elif" because that is 
 
 ### Function calls
 
+In most cases, function calls look exactly like Python code.
+
     result = do_something(azimuth, altitude)
 
 ### File input
@@ -225,8 +241,6 @@ Note that we can use "else if" or "otherwise if" but NOT "elif" because that is 
         print line
     close file_in
 
-
-
 ### File output
 
     open "stats.dat" as file_out for writing
@@ -234,6 +248,16 @@ Note that we can use "else if" or "otherwise if" but NOT "elif" because that is 
         write value to file_out
         write newline to file_out
     close file_out
+
+### String manipulation
+
+    response = response in uppercase
+    words = split sentence on whitespace
+    comma_position = find first comma in sentence
+
+> [!NOTE]
+> The more solution-focused and specific your pseudocode is, the more it will look like actual code, which is OK.  
+> E.g., it's not helpful to find a different way to refer to list indexing when the code is clear enough.
 
 ### Exception handling
 
@@ -246,12 +270,6 @@ Note that we can use "else if" or "otherwise if" but NOT "elif" because that is 
         print invalid index message
 
 Don't worry about the exact values for your exception names; just make sure it's clear.
-
-### String manipulation
-
-    response = response in uppercase
-    words = split sentence on whitespace
-    comma_position = find first comma in sentence
 
 ### Lists
 
@@ -293,12 +311,13 @@ Note how similar pseudocode for lists/arrays looks to real code – that's fine.
             instance.gender = gender
 
 **Note:** get_name() etc. are so simple that it's only necessary to specify that they will exist
-(e.g. **basic getters for name, age, gender** ), rather than writing pseudocode.
+(e.g., **basic getters for name, age, gender** ), rather than writing pseudocode.
 
 
 ## Complete example with Python code implementation
 
 ### Pseudocode
+
     function main()
         get name
         while name is not blank
@@ -314,6 +333,7 @@ Note how similar pseudocode for lists/arrays looks to real code – that's fine.
 
 
 ### Python
+
 ```python
     def main():
         print("Welcome to the name & age program that brings happiness.")
@@ -337,12 +357,13 @@ Some things to note:
 - Minor details like the welcome message and how to display the output strings are excluded.
 - Obvious things like the need to call main to run the program and that age should be an integer are excluded. It's not wrong to include these, but they're mostly unnecessary.
 - "while name is not blank" could be implemented in lots of different ways in different languages... this pseudocode clearly says what to do, not how to do it.
-- It looks like simple code. (Python looks a lot like good pseudocode.)
+- It looks like simple code. Python looks a lot like good pseudocode.
 - Very common "syntax" characters like brackets for functions are included, but not language-specific things like colons after else (that's only in some languages).
 
 ## Another Example
 
 ### Pseudocode
+
 ```
 DISCOUNT_THRESHOLD = 5
 ITEM_PRICE = 32.5
@@ -359,6 +380,7 @@ print number_of_products, ITEM_PRICE, total
 ```
 
 ### Python
+
 ```python
 DISCOUNT_THRESHOLD = 5
 ITEM_PRICE = 32.5
