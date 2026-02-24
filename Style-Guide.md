@@ -77,7 +77,6 @@ Many open source projects require that testing and linting tools pass. So, if yo
 
 * Add comments for anything that you think would likely be difficult to understand when you or someone else (of about your level) reads it later. Imagine yourself 6 months from now. Comments can help you understand the intent of your code quickly.  
 This is not a substitute for writing good clean code with meaningful variable names. If improving your names means you don't need comments, then do that!  
-
 Consider the following examples and decide which is easier to understand:
 
 ```python3
@@ -93,7 +92,7 @@ area = 2 * math.pi * radius
 area = calculate_circle_area(radius)
 ```
 
-Comments can help you understand values or units of measurement if the variable name does not otherwise need to specify these.
+* Comments can help you understand values or units of measurement if the variable name does not otherwise need to specify these.
 
 ```python3
 TAX_RATE = 0.14  # 14 %
