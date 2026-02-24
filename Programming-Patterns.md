@@ -246,7 +246,7 @@ Sometimes inexperienced coders use a `while True` or `while Boolean` loop for me
 and handle the quit option with an extra if, which makes it less readable than our standard pattern 
 since it doesn't clearly indicate how the loop stops.  
 With a readable (meaningful) condition you know without having to read the rest of the code how the loop will end.  
-Also, by having the "final thing" _outside_ the loop, you have less indenting (a Zen of Python value) 
+Also, by having the "final thing" _outside_ the loop, you have less indenting (a [Zen of Python](https://peps.python.org/pep-0020/) value) 
 and it's easier to see that this code runs after the menu loop quits.
 
 ### Error checking
