@@ -226,7 +226,7 @@ print("You got it!")
 ### Menus
 Use the if/elif.../else pattern in Python (switch statements in other languages) inside a while loop that handles the quit option.
 
-    display menu
+    print menu
     get choice
     while choice != <quit option>
         if choice == <first option>
@@ -237,8 +237,8 @@ Use the if/elif.../else pattern in Python (switch statements in other languages)
         else if choice == <n-th option>
             <do n-th task>
         else
-            display invalid input error message
-        display menu
+            print invalid input error message
+        print menu
         get choice
     <do final thing, if needed>
 
@@ -253,7 +253,7 @@ and it's easier to see that this code runs after the menu loop quits.
 
     <priming read - get some input>
     while <input is bad>
-        display error message
+        print error message
         <same as the priming read again - get some input>
     do next thing now that you know the input is valid
 
@@ -296,10 +296,10 @@ Example structure:
 
     function do_task(input)
         if input has error 1
-            display error message 1
+            print error message 1
             return
         if input has error 2
-            display error message 2
+            print error message 2
             return
         do task (knowing we don't have any of the above errors)
 
@@ -519,7 +519,7 @@ That is:
 Some good ways to understand function design include asking these questions about function *reuse*:  
 * What if we wanted to rewrite the program's interface in French or Farsi? We should not have to change the processing function, because it should not do any user interface things (input or output on the screen).  
 * What if we wanted to get our input from a file instead of the user? We should not have to change the processing function because it should not get any user input. A well-designed function *can* be used with input either from the user or a file (or anywhere), because it takes in the input as parameters.
-* Same as above for if we wanted to write the output to a file instead of display it on the screen... the processing function shouldn't care where the data (input parameters) comes from, or where the results (return values) go, since that's not its job.
+* Same as above for if we wanted to write the output to a file instead of printing it on the screen... the processing function shouldn't care where the data (input parameters) comes from, or where the results (return values) go, since that's not its job.
 * Functions designed like this are more **testable**. You can write test code that passes in inputs and compares outputs (returned values) to known correct results for those inputs (e.g., using Python's `assert` statement or `doctest` module). You really can't easily "test" functions in any automated way if they get user input or print results.
 
 ### Note about functions that populate lists
