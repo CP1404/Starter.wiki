@@ -38,7 +38,7 @@ Following these conventions means any Python programmer reading your code knows 
 - If you iterate over a collection, the naming should usually match the pattern: `for singular in plural`. If you find yourself writing something that doesn't match the pattern, there is likely a problem. `for i in names` cannot be correct. Either `names` is not an iterable collection of strings, or `i` is a very misleading name for a name.
 - `number_of_` is a good common prefix for variables that represent a number of something. Don't use plurals, like `people`, to store singular values. The "number of people" variable would be better as `number_of_people`. It's unambiguous and no, it's not too long.
 - Boolean variables and functions should be named so conditions are readable and usually start with `is_` or `has_` or similar. E.g., `if is_winner:` is readable, but `if status:` is not.
-- A reasonable way to name dictionaries (aka maps) is the `key_to_value` pattern, e.g., `name_to_phone` or `level_to_reward` (using something like `phones` or `levels` here would imply they are lists/sets/tuples/etc. not dictionaries).
+- A good way to name dictionaries (aka maps) is the `key_to_value` pattern, e.g., `name_to_phone` or `level_to_reward` (using something like `phones` or `levels` here would imply they are lists/sets/tuples/etc. not dictionaries).
 - There are some commonly-used names that you should avoid using for anything else. E.g., `i` is usually an index for a list or similar. `for i in range(n)` makes sense; `for i in children` does not.
 - Never use built-in names like `min`, `sum`, `print`, etc. for your own names as this will override the existing names and prevent you from using them. It's also confusing to the reader. This also goes for module names - don't use `os.py` or `random.py` or other names that are existing Python modules.
 - Do not include a variable's type in its name (known as "systems Hungarian notation"). E.g., don't use `name_list` (just `names`) or `str_name` (just `name`).
@@ -55,6 +55,7 @@ It's not about blindly following arbitrary rules, but about learning what will w
 If in doubt, choose the more descriptive name.
 
 ### Our word choices
+
 Let's decide on some standards for use within CP1401 and CP1404 (and hopefully other IT@JCU subjects).  
 These are not world or PEP8 standards, but they are **our** style. Follow these standards like you would the internal style guide of the company you work for as a programmer.
 
@@ -65,17 +66,20 @@ These are not world or PEP8 standards, but they are **our** style. Follow these 
 
 # Commenting
 
-Commenting is a standard practice done by professionals; it's not just to make the markers happy, or something only for beginners.
-Comments are to help humans read your code - these should be simple and helpful, written for someone about your own level of understanding.   
+Commenting is a standard practice done by professionals; it's not just to make the markers happy, or something only for beginners.  
+Comments are to help humans read your code - these should be simple and helpful, written for someone about your own level of understanding.  
 As always, we follow the [official PEP8 Python styles for comments](https://www.python.org/dev/peps/pep-0008/#id30). Here are some further tips and expectations.  
 
-Comments as documentation are expected. Tools like `flake8` and `pylint` will complain about missing docstrings. We aim to follow best practice and document code completely. If you run testing or coverage tools on undocumented code, they won't pass.  
+Comments as documentation are expected. Tools like `flake8` and `pylint` will complain about missing docstrings. We aim to follow best practice and document code completely. If you run testing or coverage tools on undocumented code, the tests will fail.  
 Many open source projects require that testing and linting tools pass. So, if your code is not commented properly, you won't be able to submit your code, even if it runs properly.
 
 ## Do
 
-* Add comments for anything that you think would likely be difficult to understand when you or someone else (of about your level) reads it. This is not a substitute for writing good clean code with meaningful variable names. If improving your names means you don't need comments, then do that!  
+* Add comments for anything that you think would likely be difficult to understand when you or someone else (of about your level) reads it later. Imagine yourself 6 months from now. Comments can help you understand the intent of your code quickly.  
+This is not a substitute for writing good clean code with meaningful variable names. If improving your names means you don't need comments, then do that!  
+
 Consider the following examples and decide which is easier to understand:
+
 ```python3
 # Calculate area of circle by multiplying radius (user_float) by 2 * PI
 result = 2 * constant * user_float
@@ -89,16 +93,29 @@ area = 2 * math.pi * radius
 area = calculate_circle_area(radius)
 ```
 
-* Write comments in the *imperative mood* (same as commit messages). E.g., `# Calculate chance of rain` not `# Calculates chance of rain`. 
+Comments can help you understand values or units of measurement if the variable name does not otherwise need to specify these.
+
+```python3
+TAX_RATE = 0.14  # 14 %
+COST_PER_UNIT = 0.42  # 42 cents
+
+# Include 0.5% margin when determining pass
+if score >= 49.5:
+    print("Pass")
+```
+
+* Write comments in the *imperative mood* (same as commit messages). E.g., `# Calculate chance of rain` not `# Calculates chance of rain`.  
 
 * Remove old commented-out code when you're finished with it.
 
-* Put # block comments above the code they refer to.  
+* Put # inline comments **above** the code they refer to.  
 End-of-line comments are only acceptable if they are short and and don't extend off to the right too far - put them above the line if they do. Again, it's about readability. Horizontal scrolling is not good.
 
 * Write function comments at a general level. E.g., a function docstring that says how `main` will use that function is not appropriate. What if we want to use the function in a different way?
 
-* Comments about expected data or content outside your code, including library or API calls, can be helpful. E.g., if you load a file, the contents and format of that file are not in the code, but the reader needs to understand. A comment about the format or explanation of how you're processing data can be helpful. Good examples:
+* Comments about expected data or content outside your code, including library or API calls, can be helpful.   
+E.g., if you load a file, the contents and format of that file are not in the code, but the reader needs to understand. A comment about the format or explanation of how you're processing data can be helpful.  
+Good examples:
 
 ```python3
     column += 4  # Skip to next subject (4 pieces of data per assessment)
