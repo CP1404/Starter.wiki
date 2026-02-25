@@ -5,7 +5,7 @@ A programmer should be able to implement (code) a solution from a well-written a
 
 There are no *rules* to produce "perfect" pseudocode, since it doesn't have to compile, but this document provides guidelines for writing *good* pseudocode.
 
-## Attributes of Good Pseudocode
+# Attributes of Good Pseudocode
 
 1. Completeness as a solution
 2. General concepts and conventions
@@ -41,9 +41,11 @@ Pseudocode should not be specific to a particular programming language; it shoul
 
     temperature = random integer between LOW and HIGH inclusive
 
-Why is "import random module" bad? Not every language has a random module, and even if they all did, importing that module is not an essential part of the algorithm. You're not telling the programmer how to write a program, you're telling her how to solve a problem. You can assume that the programmer who implements your pseudocode has enough intelligence and knowledge to use the tools available in her programming language.
+Why is `import random module` bad?  
+Not every language has a random module, and even if they all did, importing that module is not an essential part of the algorithm. You're not telling the programmer how to write a program, you're telling her how to solve a problem. You can assume that the programmer who implements your pseudocode has enough intelligence and knowledge to use the tools available in her programming language.
 
 ## 3. Clarity, explicitness, and good formatting
+
 Pseudocode needs to be well-indented, well-spaced and be consistent in style, so that it doesn't confuse or annoy the programmer who reads it. Variable names must be consistent and clear, and be used explicitly.
 
 **Bad**
@@ -73,9 +75,8 @@ You must not refer to things that don't exist or use different names for the sam
     if choice is 'Q'
         print total
 
-Above, one variable that _might_ be the same is referred to as `choice` and `the user's choice`.  
-A programmer should never have to guess if this is the same or different. Be consistent.  
-`total` doesn't exist, so we can't use it. All variables must be introduced appropriately (as is also the case in code).  
+In the bad example above, we refer to `choice`, which doesn't exist. It _might_ be the same as `the user's choice` but we can't be sure. A programmer should never have to guess if this is the same or different. **Be consistent**.  
+`total` doesn't exist, so we can't use it. All variables, including CONSTANTS, must be introduced appropriately (as is also the case in code).  
 NOTE that some of our examples here are only parts of full pseudocode, so you will see places where we do refer to non-existent names, but this is not a mistake; only an incomplete example to focus on the bit we're concerned with.
 
 **Good**
@@ -144,14 +145,14 @@ Pseudocode should be organised into appropriate functions, as is the case for co
 The pseudocode within functions should have the quality attributes already discussed. Each individual function should be specified separately; the pseudocode for a function should not be written where it is called.  
 When writing pseudocode for functions, make sure to include any parameters (see examples below).
 
-## Pseudocode Patterns
+# Pseudocode Patterns
 
-### Comments
+## Comments
 If comments are really necessary, write them on their own lines, surrounded by parentheses.
 
     (check if the train is about to derail and stop it)
 
-### Terminal input: how to get data into a variable
+## Console input: how to get data into a variable
 
     get name
     get age
@@ -160,7 +161,7 @@ If you need to get multiple inputs, you can put them together on one like:
 
     get name, age, salary
 
-### Terminal output: how to display a variable or message
+## Console output: how to display a variable or message
 
     print "Hello world"
     print name
@@ -177,13 +178,13 @@ If you need to print multiple outputs, just put them together on one like:
 
 There are no required words, so `print`, `display` or similar are all fine... but be consistent within one program and always follow the style presented here.
 
-### Arithmetic
+## Arithmetic
 
     gross = hours * rate
     nett = gross – tax
     average = total / count
 
-### Decision Structures
+## Decision Structures
 
     if age >= 65
         price = price – seniorDiscount
@@ -198,7 +199,7 @@ There are no required words, so `print`, `display` or similar are all fine... bu
 Strings like "Too hot!" are short enough that they don't detract from readability, and so can be directly included.  
 Note that we can use `else if` but NOT `elif` because that is specific to Python and not normal English.
 
-### Repetition Structures
+## Repetition Structures
 
     # standard while loop
     total = 0
@@ -219,18 +220,18 @@ Note that we can use `else if` but NOT `elif` because that is specific to Python
     repeat n times
         print horizontal line
 
-### Function definitions
+## Function definitions
 
     function do_something(x, y)
         return (x + y) * (y – x)
 
-### Function calls
+## Function calls
 
 In most cases, function calls look exactly like Python code.
 
     result = do_something(azimuth, altitude)
 
-### File input
+## File input
 
     open "info.txt" as file_in for reading
     read name from file_in
@@ -239,7 +240,7 @@ In most cases, function calls look exactly like Python code.
         print line
     close file_in
 
-### File output
+## File output
 
     open "stats.dat" as file_out for writing
     for each value in values
@@ -247,7 +248,7 @@ In most cases, function calls look exactly like Python code.
         write newline to file_out
     close file_out
 
-### String manipulation
+## String manipulation
 
     response = response in uppercase
     words = split sentence on whitespace
@@ -257,7 +258,7 @@ In most cases, function calls look exactly like Python code.
 > The more solution-focused and specific your pseudocode is, the more it will look like actual code, which is OK.  
 > E.g., it's not helpful to find a different way to refer to list indexing when the code is clear enough.
 
-### Exception handling
+## Exception handling
 
     try
         get number as integer
@@ -269,7 +270,7 @@ In most cases, function calls look exactly like Python code.
 
 Don't worry about the exact values for your exception names; just make sure it's clear.
 
-### Lists
+## Lists
 
     prices = empty list
     add price to prices
@@ -279,7 +280,7 @@ Don't worry about the exact values for your exception names; just make sure it's
 
 Note how similar pseudocode for lists/arrays looks to real code – that's fine. We don't need to make it harder, just to try and be less like code.
 
-### Dictionaries (a.k.a. maps or associative arrays)
+## Dictionaries (a.k.a. maps or associative arrays)
 
     name_to_phone = empty dictionary
     name_to_phone[name] = number
@@ -291,7 +292,7 @@ Note how similar pseudocode for lists/arrays looks to real code – that's fine.
     for each name:number in name_to_phone
         print name, number
 
-### Classes
+## Classes
 
     class Person
         constructor(name, age, gender)
@@ -312,7 +313,11 @@ Note how similar pseudocode for lists/arrays looks to real code – that's fine.
 (e.g., **basic getters for name, age, gender** ), rather than writing pseudocode.
 
 
-## Complete example with Python code implementation
+# Examples
+
+## Example 1
+
+Here's a complete example with Python code implementation.
 
 ### Pseudocode
 
@@ -358,7 +363,7 @@ Some things to note:
 - It looks like simple code. Python looks a lot like good pseudocode.
 - Very common "syntax" characters like brackets for functions are included, but not language-specific things like colons after else (that's only in some languages).
 
-## Another Example
+## Example 2
 
 ### Pseudocode
 
