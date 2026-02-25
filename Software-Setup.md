@@ -1,6 +1,4 @@
-# Software Setup
-
-## CP1401/5639 - Programming 1 
+# CP1401/CP5639 - Programming 1 
 Students in **CP1401** ONLY need Python 3 and PyCharm:
 
 1. Download and install Python 3 ​from: https://www.python.org/downloads/  
@@ -8,11 +6,12 @@ Students in **CP1401** ONLY need Python 3 and PyCharm:
 
 2. Install PyCharm
 * Download and install PyCharm. You do not need the Pro subscription.  
+[Follow the process below to configure PyCharm and your first project](#PyCharm)
 
-3. That's it. You do not need to install Kivy or Git.
+3. That's it. Do not install Kivy or Git.
 
 
-## CP1404 - Programming 2 
+# CP1404/CP5632 - Programming 2 
 
 Students in Programming 2 need the following installed: 
 * Python (3.9+)
@@ -23,7 +22,7 @@ Students in Programming 2 need the following installed:
 Each of these tools have their own instructions available online, but this guide is an attempt to compile all of the basic details you require in one place.  
 Things change and your system might be different, and sometimes you'll find a different/better way is needed.  
 
-## GitHub:
+# GitHub
 
 If you do not have one already, create a GitHub account.  
 Go to https://github.com and sign up with your JCU email address. *Be sure to use a username that easily identifies you.*  
@@ -33,11 +32,12 @@ Go to https://github.com and sign up with your JCU email address. *Be sure to us
 
 Go to https://education.github.com/discount_requests/new and enter your details so you can get free private repositories and your GitHub 'pack' with a bunch of free bonuses: http://education.github.com/pack
 
-## Git:
+# Git
 Download and install git from https://git-scm.com/download  
 There are a number of options for things like git-bash and what console you want to use... All of the defaults should be fine.
 
-## Python:
+# Python
+
 Download and install Python 3 ​from: https://www.python.org/downloads/  
 Choose the option ​*Add Python to PATH*​ when you install.  
 The Windows default location can be hard to find, so I recommend changing this to something more obvious and memorable like `C:\Python`. Choose to customise your installation:
@@ -45,7 +45,7 @@ The Windows default location can be hard to find, so I recommend changing this t
 ![Choose to customise your Python installation and add to PATH](https://github.com/CP1404/Starter/blob/master/images/Python-Windows-Install-1.png)
 ![Choose a simple folder location for your Python installation](https://github.com/CP1404/Starter/blob/master/images/Python-Windows-Install-2.png)
 
-## PyCharm:
+# PyCharm
 
 *After* you have installed Python...  
 
@@ -57,7 +57,7 @@ At last check, JetBrains doesn't accept `my.jcu.edu.au` addresses as proof of st
 * Sign up for a free JetBrains account at: https://www.jetbrains.com/shop/eform/students using your JCU email address.
 * Get the Pro subscription using your new account details.
 
-### PyCharm Project & Configuration
+## PyCharm Project & Configuration
 
 > [!NOTE]  
 > Your version of PyCharm may look different from our images and instructions below,
@@ -85,7 +85,7 @@ To add a source code file to the project:
 To **run** a program, **right-click** in the code editor window and select the **run** option.  
 ![Run Program](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Run-Right-Click.png)
 
-If you see an underline, move your mouse over it (**but don't click!**) to see what the issue is, and look at the action PyCharm suggests to fix it for you. Example:  
+If you see an underline in your code, move your mouse over it (**but don't click!**) to see what the issue is, and look at the action PyCharm suggests to fix it for you. Example:  
 ![Highlight suggestion in PyCharm](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Formatting-Warning.png)
 
 If you don't see underlines for formatting warnings, change the following setting:  
@@ -93,6 +93,8 @@ If you don't see underlines for formatting warnings, change the following settin
 Search for "PEP" and select "PEP 8 Coding Style Violation" then change the severity to "Weak Warning" as in this
 screenshot:
 ![Inspections settings in PyCharm](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Inspections.png)
+
+### Turn GenAI Off
 
 > [!WARNING]
 > We love being productive, and we don't want you to waste time, BUT...  
@@ -106,7 +108,7 @@ Open the settings:
 
 ![PyCharm Full Line completion settings](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Full-Line-Completion.png)
 
-## Kivy:
+# Kivy
 
 Kivy is a Python package, and you can install it and any other packages via PyCharm.  
 
