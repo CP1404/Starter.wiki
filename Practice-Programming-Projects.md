@@ -1,6 +1,4 @@
-# Projects for Programming Practice
-
-Here is a collection of projects for you to practise your programming with, arranged by topic.
+Here is a collection of projects for you to practise your programming with, arranged by topic. No solutions are provided for these projects. 
 
 - [Decision](#decision)
 - [Repetition](#repetition)
@@ -137,7 +135,7 @@ If we were able to use lists, we could store each score for later and our GPA fu
 
 ## Lists and Dictionaries
 
-1. Let's see if you can cheat on multiple-choice exams... Write a program to determine which answers appear most frequently (a, b, c, d...). The tutorial solutions contain some multiple-choice answers, so store these in a text file, then write a program that prints the answers (sorted) and how frequently they occur.   
+1. Let's see if you can cheat on multiple-choice exams ;) ... Write a program to determine which answers appear most frequently (a, b, c, d...). Store multiple-choice answers in a text file, then write a program that prints the answers (sorted) and how frequently they occur.   
 E.g. it might print: B: 13, C: 12, D: 9, A: 4
 2. Modify the price checker program from the functions section so that product information is stored in a list - the checking function will take two parameters - lists that each contain description, quantity and price.
 3. Modify the word-counting program (from File I/O) so that the user can enter an arbitrary number of words and it prints the number of times each of those words occurs.
