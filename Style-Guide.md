@@ -98,6 +98,8 @@ area = calculate_circle_area(radius)
 TAX_RATE = 0.14  # 14 %
 COST_PER_UNIT = 0.42  # 42 cents
 
+air_pollution = read_air_pollution()  # Stored as parts per million (ppm)
+
 # Include 0.5% margin when determining pass
 if score >= 49.5:
     print("Pass")
