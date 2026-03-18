@@ -90,7 +90,7 @@ NOTE that some of our examples here are only parts of full pseudocode, so you wi
 > [!NOTE] 
 > In pseudocode, variable names do not have to be in any specific style like camelCase or underscore_case (e.g., "ventGasChoice", "vent gas choice" or "vent_gas_choice" are all fine).  
 > This is part of being language independent – there is no fixed or language-related convention.  
-> However, it is convenient to use the convention for the language you expect to implement in since you can copy and paste into code more easily. So, for CP1401 & CP1404, use python_conventions.
+> However, it is convenient to use the convention for the language you expect to implement in since you can copy and paste into code more easily. So, for CP1401 & CP1404, use `python_conventions`.
 
 ## 4. Concise expression
 
@@ -171,12 +171,24 @@ If you need to print multiple outputs, just put them together on one like:
 
     print name, salary, bonus
 
+**Do not** write pseudocode with specific details about print formatting, because that's not the focus of an algorithm.
+
+**Bad**
+
+    print "Thank you", name, "." 
+    print "Your salary is ${salary}" (formatted as currency to 2 decimal places)
+
+**Good**
+
+    print name, salary
 
 > [!NOTE] 
-> It is not necessary to replicate the interface in pseudocode by writing the details.  
-> The programmer should have access to that part of the planning, and so will know what the "venting gas message" is. Including large quotes makes pseudocode harder to read.  
+> It is not necessary to replicate the interface details in pseudocode.  
+> The programmer should have access to that part of the planning, and so will know what the "venting gas message" is, or how to to format currency values.  
+> Including large quotes or details for formatting makes pseudocode harder to read.  
 
-There are no required words, so `print`, `display` or similar are all fine... but be consistent within one program and always follow the style presented here.
+There are no required words, so `print`, `display` or similar are all acceptable, but be consistent within one program and always follow the style presented here.  
+`print` is preferred because it's universally understood and it matches our most common language, Python.
 
 ## Arithmetic
 
@@ -201,22 +213,22 @@ Note that we can use `else if` but NOT `elif` because that is specific to Python
 
 ## Repetition Structures
 
-    # standard while loop
+    # Standard while loop
     total = 0
     get price
     while price > 0
         total = total + price
         get price
 
-    # iterating through existing data
+    # Iterating through a collection of existing data
     for each grade in grades
         print grade
 
-    # iterating a number of times where we need the counter / current value
+    # Iterating a number of times where we need the counter / current value, like `for i in range(1, n+1)`
     for i from 1 to n
         print i
 
-    # iterating a number of times where we don't need the counter
+    # Iterating a number of times where we don't need the counter, like `for i in range(n)` where we don't use i
     repeat n times
         print horizontal line
 
@@ -357,7 +369,7 @@ Here's a complete example with Python code implementation.
 
 Some things to note:
 
-- Minor details like the welcome message and how to display the output strings are excluded.
+- We do not include minor details like the welcome message and how to format the output strings.
 - Obvious things like the need to call main to run the program and that age should be an integer are excluded. It's not wrong to include these, but they're mostly unnecessary.
 - "while name is not blank" could be implemented in lots of different ways in different languages... this pseudocode clearly says what to do, not how to do it.
 - It looks like simple code. Python looks a lot like good pseudocode.
