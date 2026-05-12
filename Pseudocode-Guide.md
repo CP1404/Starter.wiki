@@ -148,9 +148,10 @@ When writing pseudocode for functions, make sure to include any parameters (see 
 # Pseudocode Patterns
 
 ## Comments
-If comments are really necessary, write them on their own lines, surrounded by parentheses.
 
-    (check if the train is about to derail and stop it)
+Comments are almost never needed, but if you feel they are really helpful, write them on their own lines, surrounded by parentheses.
+
+    (Check if the train is about to derail and stop it)
 
 ## Console input: how to get data into a variable
 
@@ -410,6 +411,36 @@ total = number_of_products * ITEM_PRICE
 if number_of_products > DISCOUNT_THRESHOLD:
     total -= total * DISCOUNT_RATE
 print(f"{number_of_products} x ${ITEM_PRICE:.2f} products = ${total:.2f}")
+```
+
+# DO NOT
+
+Sometimes students write pseudocode that doesn't match our teaching. Perhaps they learned a different way in high school or they found something online... While pseudocode is not a fixed language, we require that students follow the teaching in this subject explicitly, and other styles of pseudocode are unacceptable.  
+
+We could go through a list of many wrong things that you should not do, but here is an example to illustrate the point.  
+Notice that we **do not** use CAPITALS, use extraneous lines like endif or endwhile (indenting handles that logic), or use verbose explanations for things like function calls.
+
+## Bad
+
+```
+SET x to 0
+WHILE x is less than 10
+   increment x by 1
+   PRINT x
+ENDWHILE
+call function calculate passing x and store result in y
+PRINT y
+```
+
+## Good
+
+```
+x = 0
+while x < 10
+  x = x + 1
+  print x
+y = calculate(x)
+print y
 ```
 
 This document was developed by Trevor Andersen and Lindsay Ward, Discipline of IT, James Cook University.
