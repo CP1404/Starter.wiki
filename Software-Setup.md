@@ -14,9 +14,9 @@ Students in **CP1401** ONLY need Python 3 and PyCharm:
 # CP1404/CP5632 - Programming 2 
 
 Students in Programming 2 need the following installed: 
-* Python (3.9+)
+* Python (3.10 - 3.13) (Please check [https://kivy.org/doc/stable/gettingstarted/installation.html](Kivy installation requirements) to ensure you pick a supported Python version.
 * PyCharm
-* Kivy (2.0+) - note that Kivy < 2.0 is not compatible with Python > 3.7
+* Kivy (2.0+)
 * Git
 
 Each of these tools have their own instructions available online, but this guide is an attempt to compile all of the basic details you require in one place.  
