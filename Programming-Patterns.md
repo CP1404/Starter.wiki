@@ -291,7 +291,7 @@ print("Next year you will be", age + 1)
 
 Suppose you have a function that should do a task only there are no errors, like adding a value to a collection if it's valid.  
 In this case, you can check for errors first, then do the task if there are no errors... instead of first checking it's valid and doing the task if it's valid.   
-The difference is in the nesting level. In general, ("flat is better than nested")[https://peps.python.org/pep-0020/]. You want your main task to be at the outermost level, not inside an if/else. The checks at the beginning are referred to as "guard clauses".  
+The difference is in the nesting level. In general, ["flat is better than nested"](https://peps.python.org/pep-0020/). You want your main task to be at the outermost level, not inside an if/else. The checks at the beginning are referred to as "guard clauses".  
 Example structure:  
 
     function do_task(value)
