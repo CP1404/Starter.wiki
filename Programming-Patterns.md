@@ -290,15 +290,15 @@ print("Next year you will be", age + 1)
 ### Function with error checking
 
 Suppose you have a function that should do a task only there are no errors, like adding a value to a collection if it's valid.  
-In this case, you can check for errors first, then do the task if there are no errors... instead of checking it's valid and doing the task if it's valid.   
-The difference is in the nesting level. You want your main task to be at the highest (outermost) level, not inside an if/else.  
+In this case, you can check for errors first, then do the task if there are no errors... instead of first checking it's valid and doing the task if it's valid.   
+The difference is in the nesting level. In general, ("flat is better than nested")[https://peps.python.org/pep-0020/]. You want your main task to be at the outermost level, not inside an if/else. The checks at the beginning are referred to as "guard clauses".  
 Example structure:  
 
-    function do_task(input)
-        if input has error 1
+    function do_task(value)
+        if value has error 1
             print error message 1
             return
-        if input has error 2
+        if value has error 2
             print error message 2
             return
         do task (knowing we don't have any of the above errors)
