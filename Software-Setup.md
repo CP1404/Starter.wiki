@@ -94,8 +94,8 @@ Search for "PEP" and select "PEP 8 Coding Style Violation" then change the sever
 screenshot:
 ![Inspections settings in PyCharm](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Inspections.png)
 
-One more check for formatting warnings...  
-When we mark your assignments, we count the number of lines that PyCharm's auto-format has to reformat. So, let's test this together.  
+**Do this now to get full marks for formatting...**  
+When we mark your assignments, we count the number of lines that PyCharm's "Reformat Code" has to reformat. So, let's test this together.  
 Write some code with some formatting problems, like missing spaces around operators and extra blank lines:
 
 ```python
@@ -106,10 +106,14 @@ value=3
 
 print( value)
 ```
+![Highlighted warnings in PyCharm](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Formatting-Warnings-1.png)
 
 Now press the shortcut key (Ctrl+Alt+L), or choose the menu option `Code > Reformat Code`.  
 Look at the number it shows. In this case, you should see: `Formatted 5 lines`.  
+![Lines Reformatted message in PyCharm](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Formatting-Warnings-2.png)
+
 Now press it again. You should see: `No lines changed: content is already properly formatted`.  
+![No Lines Reformatted message in PyCharm](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Formatting-Warnings-3.png)
 
 Make sure you always fix your formatting!
 
