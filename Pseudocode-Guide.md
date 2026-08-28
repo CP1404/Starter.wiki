@@ -3,7 +3,11 @@ Pseudocode is a useful early step in designing and planning computer programs. T
 Writing code _after_ writing pseudocode should be a simple translation process – converting the algorithm to a program in a specific language. The exact implementation will depend on the language, which is why pseudocode should be "language agnostic".  
 A programmer should be able to implement (code) a solution from a well-written algorithm (pseudocode) without having to solve any more problems (only trivial ones).
 
-There are no *rules* to produce "perfect" pseudocode, since it doesn't have to compile, but this document provides guidelines for writing *good* pseudocode.
+Here is one student's reflection about the value they found in writing pseudocode:
+
+> The pseudocode helped me more than I expected. In the past I have sometimes thought of pseudocode as something you write because the assignment asks for it, rather than something that actually helps with programming. With this assignment, I started to see how it can help me work out the logic before worrying about getting the Python exactly right.
+
+There are no *rules* to produce "perfect" pseudocode, since it doesn't have to compile, but this document provides guidelines for writing *good* pseudocode. You are expected and required to follow this guide in CP1401/CP5639 at JCU.
 
 # Attributes of Good Pseudocode
 
