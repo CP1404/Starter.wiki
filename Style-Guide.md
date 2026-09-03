@@ -68,7 +68,7 @@ These are not world or PEP8 standards, but they are **our** style. Follow these 
 
 Commenting is a standard practice done by professionals; it's not just to make the markers happy, or something only for beginners.  
 Comments are to help humans read your code - these should be simple and helpful, written for someone about your own level of understanding.  
-As always, we follow the [official PEP8 Python styles for comments](https://www.python.org/dev/peps/pep-0008/#id30). Here are some further tips and expectations.  
+As always, we follow the [official PEP8 Python styles for comments](https://peps.python.org/pep-0008/#comments). Here are some further tips and expectations.  
 
 Comments as documentation are expected. Tools like `flake8` and `pylint` will complain about missing docstrings. We aim to follow best practice and document code completely. If you run testing or coverage tools on undocumented code, the tests will fail.  
 Many open source projects require that testing and linting tools pass. So, if your code is not commented properly, you won't be able to submit your code, even if it runs properly.
@@ -105,12 +105,13 @@ if score >= 49.5:
     print("Pass")
 ```
 
-* Write comments in the *imperative mood* (same as commit messages). E.g., `# Calculate chance of rain` not `# Calculates chance of rain`.  
+* Write comments in the *imperative mood* starting with a capital (same as commit messages). E.g., `# Calculate chance of rain` not `# Calculates chance of rain`.  
 
 * Remove old commented-out code when you're finished with it.
 
-* Put # inline comments **above** the code they refer to.  
-End-of-line comments are only acceptable if they are short and and don't extend off to the right too far - put them above the line if they do. Again, it's about readability. Horizontal scrolling is not good.
+* Put # block comments **above** the code they refer to, with the same level of indenting.  
+
+* Inline (end-of-line) comments are only acceptable if they are short and and don't extend off to the right too far - put them above the line if they do. Again, it's about readability. Horizontal scrolling is not good. [PEP8](https://peps.python.org/pep-0008/#inline-comments) says, "Use inline comments sparingly."
 
 * Write function comments at a general level. E.g., a function docstring that says how `main` will use that function is not appropriate. What if we want to use the function in a different way?
 
