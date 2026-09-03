@@ -135,8 +135,16 @@ Good examples:
         # date(yyyy-mm-dd),output(kwh),,,peak_power(w),time(HH:mm)
         for single_day_data in day_data:
             print("{},{},,,{},{}".format(*single_day_data))
-
 ```
+
+Notice the following comment again. It explains **why** we are adding 4 to `column`.  
+A poor comment here would be something like `# Add 4 to column` or `# increment da column variable bro`  
+
+```python3
+    column += 4  # Skip to next subject (4 pieces of data per assessment)
+```
+
+
 
 * For larger programs and functions, comments can be like section headings. E.g., 
 
@@ -146,7 +154,7 @@ Good examples:
     ssl_context.verify_mode = ssl.CERT_NONE
     client = WebClient(token=SLACK_AUTH_TOKEN, ssl=ssl_context)
 
-    # Enable rate limited error retries (https://slack.dev/python-slack-sdk/web/index.html#retryhandler)
+    # Enable rate-limited error retries (https://slack.dev/python-slack-sdk/web/index.html#retryhandler)
     rate_limit_handler = RateLimitErrorRetryHandler(max_retry_count=1)
     client.retry_handlers.append(rate_limit_handler)
 
