@@ -170,9 +170,9 @@ Here are some examples of good docstrings for common types of functions.
 "Determine if" is good wording for Boolean-returning functions.
 
 ```python3
-def __lt__(self, other):
-    """Determine if this Guitar is considered less than the other object based on year (older is less than younger)."""
-    return self.year < other.year
+def is_younger(self, other):
+    """Determine if this object is younger than the other object based on year (lower year is older)."""
+    return self.year > other.year
 ```
 
 ## Don't
