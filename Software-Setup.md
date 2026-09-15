@@ -30,7 +30,7 @@ Go to https://github.com and sign up with your JCU email address. *Be sure to us
 **Note:** GitHub do not accept our my.jcu.edu.au addresses as student proof because non-student alumni also have these addresses.  
 **So, in the following step, please choose the option that lets you upload proof, and upload a photo of your current student ID card with the date on it.**
 
-Go to https://github.com/settings/education/benefits signup to GitHub Education Student, and get your GitHub 'Developer Pack' with a bunch of free bonuses: http://education.github.com/pack
+Go to https://github.com/education/students and Join GitHub Education (as a student) for free upgrades and get your GitHub 'Developer Pack' with a bunch of free bonuses: http://education.github.com/pack
 
 # Git
 Download and install git from https://git-scm.com/download  
