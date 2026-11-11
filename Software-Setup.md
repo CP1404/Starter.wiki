@@ -94,7 +94,8 @@ Search for "PEP" and select "PEP 8 Coding Style Violation" then change the sever
 screenshot:
 ![Inspections settings in PyCharm](https://github.com/CP1404/Starter/blob/master/images/PyCharm-Inspections.png)
 
-**Do this now to get full marks for formatting...**  
+### Do this now to get full marks for formatting...
+
 When we mark your assignments, we count the number of lines that PyCharm's "Reformat Code" has to reformat. So, let's test this together.  
 Write some code with some formatting problems, like missing spaces around operators and extra blank lines:
 
