@@ -284,7 +284,9 @@ while not is_valid_input:
             is_valid_input = True
     except ValueError:
         print("Invalid (not an integer)")
+# Safe to ignore PyCharm's warning about "age can be undefined"
 print("Next year you will be", age + 1)
+
 ```
 
 ### Function with error checking
